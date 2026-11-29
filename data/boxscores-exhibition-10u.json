@@ -795,6 +795,238 @@
     "stars": [],
     "note": "Played outdoors. Goals reported by the team; assists, penalties and saves weren’t recorded."
    }
+  },
+  {
+   "id": "2026-11-28-long-island-kings",
+   "url": "",
+   "date": "Nov 28, 2026",
+   "opponent": "Long Island Kings",
+   "detail": {
+    "league": "Exhibition",
+    "info": [
+     "Exhibition game",
+     "",
+     "Nov 28, 2026, 2:10 PM",
+     "Superior Ice Rink, Kings Park, NY"
+    ],
+    "status": "Final",
+    "dateLong": "Saturday, November 28, 2026",
+    "isoDate": "2026-11-28",
+    "time": "2:10 PM",
+    "venue": "Superior Ice Rink, Kings Park, NY",
+    "periodLabels": [],
+    "teams": [
+     {
+      "name": "Rinx",
+      "total": "9",
+      "periods": [],
+      "skaters": [
+       {
+        "number": "75",
+        "name": "Matthew Grosskurth",
+        "g": "3",
+        "a": "1",
+        "pts": "4",
+        "pim": ""
+       },
+       {
+        "number": "18",
+        "name": "Sean Fox",
+        "g": "3",
+        "a": "0",
+        "pts": "3",
+        "pim": ""
+       },
+       {
+        "number": "19",
+        "name": "Ari Mazzarone",
+        "g": "1",
+        "a": "0",
+        "pts": "1",
+        "pim": ""
+       },
+       {
+        "number": "5",
+        "name": "Declan Nimmo",
+        "g": "1",
+        "a": "0",
+        "pts": "1",
+        "pim": ""
+       },
+       {
+        "number": "11",
+        "name": "Donald Pierre Canel",
+        "g": "1",
+        "a": "0",
+        "pts": "1",
+        "pim": ""
+       },
+       {
+        "number": "98",
+        "name": "Aiden Brown",
+        "g": "0",
+        "a": "1",
+        "pts": "1",
+        "pim": ""
+       },
+       {
+        "number": "23",
+        "name": "Conor Wilkens",
+        "g": "0",
+        "a": "1",
+        "pts": "1",
+        "pim": ""
+       }
+      ],
+      "goalies": [],
+      "totals": {
+       "g": "9",
+       "a": "3",
+       "pts": "12",
+       "pim": ""
+      }
+     },
+     {
+      "name": "Long Island Kings",
+      "logo": "/images/opponents/long-island-kings-0f97c1fb.webp",
+      "total": "1",
+      "periods": [],
+      "skaters": [],
+      "goalies": []
+     }
+    ],
+    "leaders": [],
+    "stars": [],
+    "goals": [
+     {
+      "period": "",
+      "time": "",
+      "tags": [],
+      "team": "Rinx",
+      "scorer": {
+       "number": "11",
+       "name": "Donald Pierre Canel",
+       "count": "1"
+      },
+      "assists": [
+       {
+        "number": "98",
+        "name": "Aiden Brown",
+        "count": "1"
+       }
+      ]
+     },
+     {
+      "period": "",
+      "time": "",
+      "tags": [],
+      "team": "Rinx",
+      "scorer": {
+       "number": "75",
+       "name": "Matthew Grosskurth",
+       "count": "1"
+      },
+      "assists": []
+     },
+     {
+      "period": "",
+      "time": "",
+      "tags": [],
+      "team": "Rinx",
+      "scorer": {
+       "number": "75",
+       "name": "Matthew Grosskurth",
+       "count": "2"
+      },
+      "assists": [
+       {
+        "number": "23",
+        "name": "Conor Wilkens",
+        "count": "1"
+       }
+      ]
+     },
+     {
+      "period": "",
+      "time": "",
+      "tags": [],
+      "team": "Rinx",
+      "scorer": {
+       "number": "18",
+       "name": "Sean Fox",
+       "count": "1"
+      },
+      "assists": []
+     },
+     {
+      "period": "",
+      "time": "",
+      "tags": [],
+      "team": "Rinx",
+      "scorer": {
+       "number": "18",
+       "name": "Sean Fox",
+       "count": "2"
+      },
+      "assists": []
+     },
+     {
+      "period": "",
+      "time": "",
+      "tags": [],
+      "team": "Rinx",
+      "scorer": {
+       "number": "5",
+       "name": "Declan Nimmo",
+       "count": "1"
+      },
+      "assists": []
+     },
+     {
+      "period": "",
+      "time": "",
+      "tags": [],
+      "team": "Rinx",
+      "scorer": {
+       "number": "19",
+       "name": "Ari Mazzarone",
+       "count": "1"
+      },
+      "assists": []
+     },
+     {
+      "period": "",
+      "time": "",
+      "tags": [],
+      "team": "Rinx",
+      "scorer": {
+       "number": "18",
+       "name": "Sean Fox",
+       "count": "3"
+      },
+      "assists": [
+       {
+        "number": "75",
+        "name": "Matthew Grosskurth",
+        "count": "1"
+       }
+      ]
+     },
+     {
+      "period": "",
+      "time": "",
+      "tags": [],
+      "team": "Rinx",
+      "scorer": {
+       "number": "75",
+       "name": "Matthew Grosskurth",
+       "count": "3"
+      },
+      "assists": []
+     }
+    ],
+    "note": "Goals and assists reported by the team, Rinx goals in the order they were scored. Periods, the Kings’ goal, penalties and saves weren’t recorded."
+   }
   }
  ]
 }
