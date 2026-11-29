@@ -3,11 +3,21 @@
  "cards": [
   {
    "age": "10U",
+   "iso": "2026-11-28",
+   "time": "14:10",
+   "date": "November 28, 2026",
+   "title": "Grosskurth's Hat Trick Leads 10U Past Long Island Kings",
+   "body": "Matthew Grosskurth and Sean Fox each had a hat trick and Louie Savola made 8 saves as the 10U Squirts beat Long Island Kings 9-1 in an exhibition at Superior Ice Rink, Kings Park, NY.",
+   "link": "/box-score?event=exhibition-10u&game=2026-11-28-long-island-kings",
+   "source": "exhibition"
+  },
+  {
+   "age": "10U",
    "iso": "2026-11-21",
    "time": "",
    "date": "November 21, 2026",
-   "title": "10U Wins 10-0 Over North Park (Lewis)",
-   "body": "A 10-0 win for the 10U Squirts over North Park (Lewis) at The Rinx.",
+   "title": "10U Beats North Park (Lewis)",
+   "body": "The 10U Squirts beat North Park (Lewis) 10-0 at The Rinx.",
    "link": "",
    "source": "fallback"
   },
@@ -26,8 +36,8 @@
    "iso": "2026-11-14",
    "time": "",
    "date": "November 14, 2026",
-   "title": "14U Beats DIX HILL Hawks (Karbot)",
-   "body": "The 14U Bantams beat DIX HILL Hawks (Karbot) 7-2 at Dix Hills Ice Rink.",
+   "title": "14U Gets Past DIX HILL Hawks (Karbot)",
+   "body": "DIX HILL Hawks (Karbot) fell to the 14U Bantams 7-2 at Dix Hills Ice Rink.",
    "link": "",
    "source": "fallback"
   },
@@ -36,8 +46,8 @@
    "iso": "2026-11-08",
    "time": "19:10",
    "date": "November 8, 2026",
-   "title": "14U Beats North Park Hockey (Pala)",
-   "body": "The 14U Bantams beat North Park Hockey (Pala) 6-1 at City Ice Pavilion.",
+   "title": "14U Gets Past North Park Hockey (Pala)",
+   "body": "North Park Hockey (Pala) fell to the 14U Bantams 6-1 at City Ice Pavilion.",
    "link": "/box-score?team=14u&game=6089",
    "source": "lihockey"
   },
