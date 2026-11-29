@@ -878,7 +878,18 @@
         "pim": ""
        }
       ],
-      "goalies": [],
+      "goalies": [
+       {
+        "number": "35",
+        "name": "Louie Savola",
+        "min": "",
+        "sa": "9",
+        "ga": "1",
+        "sv": "8",
+        "svpct": ".889",
+        "wl": "W"
+       }
+      ],
       "totals": {
        "g": "9",
        "a": "3",
@@ -1025,7 +1036,7 @@
       "assists": []
      }
     ],
-    "note": "Goals and assists reported by the team, Rinx goals in the order they were scored. Periods, the Kings’ goal, penalties and saves weren’t recorded."
+    "note": "Goals, assists and saves reported by the team, Rinx goals in the order they were scored. Periods, the Kings’ goal and penalties weren’t recorded."
    }
   }
  ]
