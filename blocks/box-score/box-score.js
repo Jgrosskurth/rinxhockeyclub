@@ -222,7 +222,8 @@ function who2(p) {
 // Goals by period (GameSheet): time, scorer, assists, team.
 function scoringSummary(d, key) {
   if (!d.goals?.length) return '';
-  // every period gets a heading (OT only when there was an OT goal)
+  // every period gets a heading (OT only when there was an OT goal); goals the
+  // team reported without a period are one list, in the order they were scored
   const byPeriod = [...new Set([...d.periodLabels, ...d.goals.map((g) => g.period)])]
     .map((p) => [p, d.goals.filter((g) => g.period === p)]);
   const feedLogo = (name) => d.teams.find((t) => t.name === name)?.logo || '';
@@ -230,7 +231,7 @@ function scoringSummary(d, key) {
     <section class="bx-section" aria-labelledby="bx-goals-h">
       <h2 id="bx-goals-h" class="bx-h2">Scoring Summary</h2>
       ${byPeriod.map(([p, goals]) => `
-        <h3 class="bx-period">${esc(p)} period</h3>
+        ${p ? `<h3 class="bx-period">${esc(p)} period</h3>` : ''}
         ${goals.length ? `<ol class="bx-events">${goals.map((g) => `
           <li class="bx-event${isRinx(g.team) ? ' bx-event-rinx' : ''}">
             <span class="bx-ev-time">${esc(g.time)}</span>
