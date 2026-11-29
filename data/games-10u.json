@@ -424,6 +424,16 @@
       "ot": false,
       "type": "Regular Season",
       "gameId": "2992375"
+    },
+    {
+      "date": "Nov 29, 2026",
+      "visitor": "NYH0017-010 Rinx Travel 10U O'Donoghue",
+      "home": "NYH0124-002 Iceworks Islanders 10U Fortunato",
+      "visitorScore": 13,
+      "homeScore": 0,
+      "ot": false,
+      "type": "Regular Season",
+      "gameId": "2989475"
     }
   ]
 }
