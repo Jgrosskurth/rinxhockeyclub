@@ -209,9 +209,10 @@ UID:gamesheet-sheet-10u-20261128-long-island-kings@rinxhockeyclub.com
 DTSTAMP:20261128T141000Z
 DTSTART;TZID=America/New_York:20261128T141000
 DTEND;TZID=America/New_York:20261128T154000
-SUMMARY:Rinx 10U at Long Island Kings · Exhibition
+SUMMARY:Rinx 10U at Long Island Kings · Exhibition (W 9-1)
 LOCATION:Superior Ice Rink\, Kings Park\, NY
-DESCRIPTION:Exhibition\nSchedule: https://www.rinxhockeyclub.com/schedule
+DESCRIPTION:Exhibition\nFinal: W 9-1\nSchedule: https://www.rinxhockeyclub.
+ com/schedule
 URL:https://www.rinxhockeyclub.com/schedule
 END:VEVENT
 BEGIN:VEVENT
