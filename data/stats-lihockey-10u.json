@@ -3,16 +3,16 @@
  "source": "lihockey.com",
  "team": "10u",
  "teamPage": "https://lihockey.com/teams/1162/",
- "updated": "2026-11-29T21:38:42+00:00",
+ "updated": "2026-11-30T01:10:50+00:00",
  "players": [
   {
    "name": "Matthew Grosskurth",
    "number": "",
    "pos": "",
    "gp": "8",
-   "g": "16",
+   "g": "18",
    "a": "0",
-   "pts": "16",
+   "pts": "18",
    "plusminus": "0",
    "pim": "2"
   },
@@ -31,10 +31,10 @@
    "name": "Sean Fox",
    "number": "",
    "pos": "",
-   "gp": "6",
-   "g": "10",
+   "gp": "7",
+   "g": "11",
    "a": "0",
-   "pts": "10",
+   "pts": "11",
    "plusminus": "0",
    "pim": "0"
   },
@@ -94,29 +94,18 @@
    "pim": "1"
   },
   {
-   "name": "Ari Mazzarone",
+   "name": "Conor Wilkens",
    "number": "",
    "pos": "",
-   "gp": "1",
-   "g": "3",
+   "gp": "2",
+   "g": "2",
    "a": "0",
-   "pts": "3",
+   "pts": "2",
    "plusminus": "0",
    "pim": "0"
   },
   {
    "name": "Evan Martin",
-   "number": "",
-   "pos": "",
-   "gp": "2",
-   "g": "3",
-   "a": "0",
-   "pts": "3",
-   "plusminus": "0",
-   "pim": "0"
-  },
-  {
-   "name": "Conor Wilkens",
    "number": "",
    "pos": "",
    "gp": "2",
@@ -158,6 +147,17 @@
    "pts": "2",
    "plusminus": "0",
    "pim": "1"
+  },
+  {
+   "name": "Ari Mazzarone",
+   "number": "",
+   "pos": "",
+   "gp": "1",
+   "g": "1",
+   "a": "0",
+   "pts": "1",
+   "plusminus": "0",
+   "pim": "0"
   },
   {
    "name": "Connor Hassett",
@@ -242,9 +242,9 @@
       "id": "9069",
       "name": "Ari Mazzarone",
       "number": "",
-      "g": 3,
+      "g": 1,
       "a": 0,
-      "pts": 3,
+      "pts": 1,
       "pim": 0,
       "plusminus": 0,
       "sog": 0
@@ -253,9 +253,9 @@
       "id": "9066",
       "name": "Evan Martin",
       "number": "",
-      "g": 2,
+      "g": 1,
       "a": 0,
-      "pts": 2,
+      "pts": 1,
       "pim": 0,
       "plusminus": 0,
       "sog": 0
@@ -264,9 +264,9 @@
       "id": "7088",
       "name": "Matthew Grosskurth",
       "number": "",
-      "g": 1,
+      "g": 3,
       "a": 0,
-      "pts": 1,
+      "pts": 3,
       "pim": 0,
       "plusminus": 0,
       "sog": 0
@@ -347,6 +347,16 @@
       "pim": 0,
       "plusminus": 0,
       "sog": 0
+     },
+     {
+      "name": "Sean Fox",
+      "number": "",
+      "g": 1,
+      "a": 0,
+      "pts": 1,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
      }
     ],
     "goalies": []
@@ -373,9 +383,9 @@
       "total": "13",
       "skaters": [
        {
-        "name": "Ari Mazzarone",
+        "name": "Matthew Grosskurth",
         "number": "",
-        "badge": "Hat trick",
+        "badge": "",
         "g": "3",
         "a": "0",
         "pts": "3",
@@ -384,18 +394,18 @@
         "sog": "0"
        },
        {
-        "name": "Evan Martin",
+        "name": "Ari Mazzarone",
         "number": "",
-        "badge": "",
-        "g": "2",
+        "badge": "Hat trick",
+        "g": "1",
         "a": "0",
-        "pts": "2",
+        "pts": "1",
         "pim": "0",
         "plusminus": "0",
         "sog": "0"
        },
        {
-        "name": "Matthew Grosskurth",
+        "name": "Evan Martin",
         "number": "",
         "badge": "",
         "g": "1",
@@ -475,6 +485,16 @@
         "name": "Jorge Leonardo",
         "number": "",
         "badge": "",
+        "g": "1",
+        "a": "0",
+        "pts": "1",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Sean Fox",
+        "number": "",
         "g": "1",
         "a": "0",
         "pts": "1",
@@ -603,7 +623,8 @@
     "dateLong": "Sunday, November 29, 2026",
     "venue": "Northwell Health Ice Center",
     "isoDate": "2026-11-29",
-    "recap": null
+    "recap": null,
+    "correction": "Corrected by the team: Matthew Grosskurth scored 3 goals, Ari Mazzarone 1, Evan Martin 1 and Sean Fox 1 (LIHockey had 3 for Ari, 2 for Evan, 1 for Matthew and none for Sean)."
    },
    "url": "https://lihockey.com/games/6206/"
   },
