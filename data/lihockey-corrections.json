@@ -7,6 +7,15 @@
     "Matthew Grosskurth": { "g": 2 },
     "Jorge Leonardo": { "g": 0 }
    }
+  },
+  "6206": {
+   "note": "Corrected by the team: Matthew Grosskurth scored 3 goals, Ari Mazzarone 1, Evan Martin 1 and Sean Fox 1 (LIHockey had 3 for Ari, 2 for Evan, 1 for Matthew and none for Sean).",
+   "skaters": {
+    "Matthew Grosskurth": { "g": 3 },
+    "Ari Mazzarone": { "g": 1 },
+    "Evan Martin": { "g": 1 },
+    "Sean Fox": { "g": 1 }
+   }
   }
  }
 }
