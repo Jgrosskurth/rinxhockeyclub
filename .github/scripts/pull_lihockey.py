@@ -302,8 +302,42 @@ def apply_corrections(game, fixes):
             fix_line(line, change, as_text)
     if rinx:
         rinx['skaters'].sort(key=lambda r: (-num(str(r.get('pts'))), -num(str(r.get('g')))))
+        fix_highlights(game['detail'], rinx, {who(n) for n in fix.get('skaters', {})})
     if game.get('detail') is not None:
         game['detail']['correction'] = fix.get('note', 'Corrected by the team.')
+
+
+def fix_highlights(detail, rinx, fixed):
+    """Bring LIHockey's hat-trick badges, three stars and game leaders in line
+    with corrected stats. Stars keep LIHockey's picks, re-ranked by the
+    corrected line; leaders are worked out again from both box scores."""
+    for row in rinx['skaters']:
+        if who(row['name']) in fixed:
+            hat = num(str(row.get('g'))) >= 3
+            if hat and not row.get('badge'):
+                row['badge'] = 'Hat trick'
+            elif not hat and (row.get('badge') or '').lower() == 'hat trick':
+                row['badge'] = ''
+    lines = {who(r['name']): r for r in rinx['skaters']}
+    stars = detail.get('stars') or []
+    if any(who(st.get('name', '')) in fixed for st in stars):
+        for st in stars:
+            row = lines.get(who(st.get('name', '')))
+            if row and who(st['name']) in fixed:
+                g, a = num(str(row.get('g'))), num(str(row.get('a')))
+                st['line'] = ' '.join(f'{v}{k}' for k, v in (('G', g), ('A', a)) if v) or '0G'
+        score = lambda st: lines.get(who(st.get('name', '')))
+        stars.sort(key=lambda st: (-num(str((score(st) or {}).get('pts', -1))), -num(str((score(st) or {}).get('g', -1)))))
+        for i, st in enumerate(stars, 1):
+            st['rank'] = str(i)
+    skaters = [r for t in detail.get('teams', []) for r in t.get('skaters', [])]
+    for lead in detail.get('leaders') or []:
+        key = {'goals': 'g', 'points': 'pts', 'assists': 'a'}.get(lead.get('cat', '').lower())
+        if not key or not skaters:
+            continue
+        best = max(skaters, key=lambda r: num(str(r.get(key))))
+        if num(str(best.get(key))) > 0:
+            lead['name'], lead['val'] = best['name'], str(best.get(key))
 
 
 def pull(key, team_id):
