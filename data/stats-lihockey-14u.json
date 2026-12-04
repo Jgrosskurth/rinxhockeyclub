@@ -3,7 +3,7 @@
  "source": "lihockey.com",
  "team": "14u",
  "teamPage": "https://lihockey.com/teams/1182/",
- "updated": "2026-11-28T03:03:03+00:00",
+ "updated": "2026-12-04T02:50:13+00:00",
  "players": [
   {
    "name": "Luka Mazzarone",
@@ -161,7 +161,7 @@
   },
   {
    "name": "Samuel Meyer",
-   "number": "",
+   "number": "32",
    "pos": "",
    "gp": "5",
    "g": "0",
@@ -172,7 +172,7 @@
   },
   {
    "name": "Daniel Cesa",
-   "number": "",
+   "number": "16",
    "pos": "",
    "gp": "5",
    "g": "1",
@@ -194,7 +194,7 @@
   },
   {
    "name": "Connor Scully",
-   "number": "",
+   "number": "94",
    "pos": "",
    "gp": "5",
    "g": "0",
@@ -205,7 +205,7 @@
   },
   {
    "name": "Bradley Skillman",
-   "number": "",
+   "number": "46",
    "pos": "G",
    "gp": "4",
    "g": "0",
@@ -229,7 +229,7 @@
  "goalies": [
   {
    "name": "Bradley Skillman",
-   "number": "",
+   "number": "46",
    "gp": 4,
    "sa": 44,
    "ga": 8,
@@ -272,17 +272,6 @@
       "sog": 0
      },
      {
-      "id": "7351",
-      "name": "Ryan Ohliger",
-      "number": "",
-      "g": 1,
-      "a": 1,
-      "pts": 2,
-      "pim": 0,
-      "plusminus": 0,
-      "sog": 0
-     },
-     {
       "id": "605",
       "name": "Luka Mazzarone",
       "number": "94",
@@ -294,12 +283,12 @@
       "sog": 0
      },
      {
-      "id": "92",
-      "name": "Jake Totans",
-      "number": "27",
+      "id": "7351",
+      "name": "Ryan Ohliger",
+      "number": "",
       "g": 1,
-      "a": 0,
-      "pts": 1,
+      "a": 1,
+      "pts": 2,
       "pim": 0,
       "plusminus": 0,
       "sog": 0
@@ -308,6 +297,17 @@
       "id": "930",
       "name": "Thomas Klingensmith",
       "number": "53",
+      "g": 1,
+      "a": 0,
+      "pts": 1,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "92",
+      "name": "Jake Totans",
+      "number": "27",
       "g": 1,
       "a": 0,
       "pts": 1,
@@ -327,17 +327,6 @@
       "sog": 0
      },
      {
-      "id": "6928",
-      "name": "Dylan Lashuk",
-      "number": "",
-      "g": 0,
-      "a": 1,
-      "pts": 1,
-      "pim": 0,
-      "plusminus": 0,
-      "sog": 0
-     },
-     {
       "id": "612",
       "name": "Charlie Remsen",
       "number": "94",
@@ -349,19 +338,19 @@
       "sog": 0
      },
      {
-      "id": "9088",
-      "name": "Daniel Cesa",
+      "id": "6928",
+      "name": "Dylan Lashuk",
       "number": "",
       "g": 0,
-      "a": 0,
-      "pts": 0,
+      "a": 1,
+      "pts": 1,
       "pim": 0,
       "plusminus": 0,
       "sog": 0
      },
      {
-      "id": "9095",
-      "name": "Connor Scully",
+      "id": "11042",
+      "name": "Camden Collins",
       "number": "",
       "g": 0,
       "a": 0,
@@ -393,17 +382,6 @@
       "sog": 0
      },
      {
-      "id": "11042",
-      "name": "Camden Collins",
-      "number": "",
-      "g": 0,
-      "a": 0,
-      "pts": 0,
-      "pim": 0,
-      "plusminus": 0,
-      "sog": 0
-     },
-     {
       "id": "160",
       "name": "Luke Ventura",
       "number": "88",
@@ -415,9 +393,20 @@
       "sog": 0
      },
      {
-      "id": "262",
-      "name": "Nicholas Pulice",
-      "number": "11",
+      "id": "1408",
+      "name": "Connor Scully",
+      "number": "94",
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "192",
+      "name": "Daniel Cesa",
+      "number": "16",
       "g": 0,
       "a": 0,
       "pts": 0,
@@ -433,6 +422,17 @@
       "a": 0,
       "pts": 0,
       "pim": 1,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "262",
+      "name": "Nicholas Pulice",
+      "number": "11",
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "pim": 0,
       "plusminus": 0,
       "sog": 0
      }
@@ -488,17 +488,6 @@
         "sog": "0"
        },
        {
-        "name": "Ryan Ohliger",
-        "number": "",
-        "badge": "",
-        "g": "1",
-        "a": "1",
-        "pts": "2",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
         "name": "Luka Mazzarone",
         "number": "94",
         "badge": "",
@@ -510,8 +499,19 @@
         "sog": "0"
        },
        {
-        "name": "Jake Totans",
-        "number": "27",
+        "name": "Ryan Ohliger",
+        "number": "",
+        "badge": "",
+        "g": "1",
+        "a": "1",
+        "pts": "2",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Thomas Klingensmith",
+        "number": "53",
         "badge": "",
         "g": "1",
         "a": "0",
@@ -521,8 +521,8 @@
         "sog": "0"
        },
        {
-        "name": "Thomas Klingensmith",
-        "number": "53",
+        "name": "Jake Totans",
+        "number": "27",
         "badge": "",
         "g": "1",
         "a": "0",
@@ -543,17 +543,6 @@
         "sog": "0"
        },
        {
-        "name": "Dylan Lashuk",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "1",
-        "pts": "1",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
         "name": "Charlie Remsen",
         "number": "94",
         "badge": "",
@@ -565,18 +554,18 @@
         "sog": "0"
        },
        {
-        "name": "Daniel Cesa",
+        "name": "Dylan Lashuk",
         "number": "",
         "badge": "",
         "g": "0",
-        "a": "0",
-        "pts": "0",
+        "a": "1",
+        "pts": "1",
         "pim": "0",
         "plusminus": "0",
         "sog": "0"
        },
        {
-        "name": "Connor Scully",
+        "name": "Camden Collins",
         "number": "",
         "badge": "",
         "g": "0",
@@ -609,17 +598,6 @@
         "sog": "0"
        },
        {
-        "name": "Camden Collins",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
         "name": "Luke Ventura",
         "number": "88",
         "badge": "",
@@ -631,8 +609,19 @@
         "sog": "0"
        },
        {
-        "name": "Nicholas Pulice",
-        "number": "11",
+        "name": "Connor Scully",
+        "number": "94",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Daniel Cesa",
+        "number": "16",
         "badge": "",
         "g": "0",
         "a": "0",
@@ -649,6 +638,17 @@
         "a": "0",
         "pts": "0",
         "pim": "1",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Nicholas Pulice",
+        "number": "11",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
         "plusminus": "0",
         "sog": "0"
        }
@@ -710,7 +710,7 @@
         "sog": "0"
        },
        {
-        "name": "Devlin O'Connor",
+        "name": "Maxwell Herman",
         "number": "",
         "badge": "",
         "g": "0",
@@ -721,7 +721,7 @@
         "sog": "0"
        },
        {
-        "name": "Maxwell Herman",
+        "name": "Devlin O'Connor",
         "number": "",
         "badge": "",
         "g": "0",
@@ -754,6 +754,17 @@
         "sog": "0"
        },
        {
+        "name": "Nicholas Rybacki",
+        "number": "",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
         "name": "Sasha Igoshin",
         "number": "",
         "badge": "",
@@ -776,29 +787,18 @@
         "sog": "0"
        },
        {
-        "name": "Jacob Platt",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Nicholas Rybacki",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
         "name": "Graham Howard",
+        "number": "",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Franklin Giordano",
         "number": "",
         "badge": "",
         "g": "0",
@@ -820,7 +820,7 @@
         "sog": "0"
        },
        {
-        "name": "Franklin Giordano",
+        "name": "Jacob Platt",
         "number": "",
         "badge": "",
         "g": "0",
@@ -844,6 +844,17 @@
       ],
       "goalies": [
        {
+        "name": "Jacob Alston",
+        "number": "35",
+        "badge": "",
+        "min": "30:00",
+        "sa": "-",
+        "ga": "4",
+        "sv": "-",
+        "svpct": "-",
+        "wl": "-"
+       },
+       {
         "name": "Daniel Gonzalez",
         "number": "",
         "badge": "",
@@ -853,17 +864,6 @@
         "sv": "-",
         "svpct": "-",
         "wl": "L"
-       },
-       {
-        "name": "Jacob Alston",
-        "number": "",
-        "badge": "",
-        "min": "30:00",
-        "sa": "-",
-        "ga": "4",
-        "sv": "-",
-        "svpct": "-",
-        "wl": "-"
        }
       ],
       "totals": {
@@ -883,14 +883,14 @@
      },
      {
       "rank": "2",
-      "name": "Ryan Ohliger",
-      "team": "Rinx Hockey 14U Silver - Skillman",
+      "name": "Luka Mazzarone",
+      "team": "Rinx Hockey 14U Silver - Skillman · #94",
       "line": "1G 1A"
      },
      {
       "rank": "3",
-      "name": "Luka Mazzarone",
-      "team": "Rinx Hockey 14U Silver - Skillman · #94",
+      "name": "Ryan Ohliger",
+      "team": "Rinx Hockey 14U Silver - Skillman",
       "line": "1G 1A"
      }
     ],
@@ -977,13 +977,13 @@
       "sog": 0
      },
      {
-      "id": "6853",
-      "name": "Cameron Fine",
+      "id": "11038",
+      "name": "Brody Meyer",
       "number": "",
       "g": 1,
       "a": 0,
       "pts": 1,
-      "pim": 9,
+      "pim": 0,
       "plusminus": 0,
       "sog": 0
      },
@@ -999,24 +999,13 @@
       "sog": 0
      },
      {
-      "id": "11038",
-      "name": "Brody Meyer",
+      "id": "6853",
+      "name": "Cameron Fine",
       "number": "",
       "g": 1,
       "a": 0,
       "pts": 1,
-      "pim": 0,
-      "plusminus": 0,
-      "sog": 0
-     },
-     {
-      "id": "930",
-      "name": "Thomas Klingensmith",
-      "number": "53",
-      "g": 0,
-      "a": 1,
-      "pts": 1,
-      "pim": 1,
+      "pim": 9,
       "plusminus": 0,
       "sog": 0
      },
@@ -1054,9 +1043,20 @@
       "sog": 0
      },
      {
-      "id": "11032",
-      "name": "Brody Arthur",
-      "number": "",
+      "id": "930",
+      "name": "Thomas Klingensmith",
+      "number": "53",
+      "g": 0,
+      "a": 1,
+      "pts": 1,
+      "pim": 1,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "1408",
+      "name": "Connor Scully",
+      "number": "94",
       "g": 0,
       "a": 0,
       "pts": 0,
@@ -1076,30 +1076,8 @@
       "sog": 0
      },
      {
-      "id": "9090",
-      "name": "Samuel Meyer",
-      "number": "",
-      "g": 0,
-      "a": 0,
-      "pts": 0,
-      "pim": 0,
-      "plusminus": 0,
-      "sog": 0
-     },
-     {
-      "id": "9088",
-      "name": "Daniel Cesa",
-      "number": "",
-      "g": 0,
-      "a": 0,
-      "pts": 0,
-      "pim": 0,
-      "plusminus": 0,
-      "sog": 0
-     },
-     {
-      "id": "9095",
-      "name": "Connor Scully",
+      "id": "11032",
+      "name": "Brody Arthur",
       "number": "",
       "g": 0,
       "a": 0,
@@ -1112,6 +1090,28 @@
       "id": "11042",
       "name": "Camden Collins",
       "number": "",
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "192",
+      "name": "Daniel Cesa",
+      "number": "16",
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "832",
+      "name": "Samuel Meyer",
+      "number": "32",
       "g": 0,
       "a": 0,
       "pts": 0,
@@ -1133,9 +1133,9 @@
     ],
     "goalies": [
      {
-      "id": "9094",
+      "id": "1694",
       "name": "Bradley Skillman",
-      "number": "",
+      "number": "46",
       "min": "45:00",
       "sa": "19",
       "ga": "3",
@@ -1189,19 +1189,8 @@
         "sog": "0"
        },
        {
-        "name": "Preston Malz",
-        "number": "13",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "August Orlando",
-        "number": "25",
+        "name": "Axel Krosney",
+        "number": "",
         "badge": "",
         "g": "0",
         "a": "0",
@@ -1222,8 +1211,8 @@
         "sog": "0"
        },
        {
-        "name": "Axel Krosney",
-        "number": "",
+        "name": "Krishav Aggarwal",
+        "number": "46",
         "badge": "",
         "g": "0",
         "a": "0",
@@ -1255,8 +1244,8 @@
         "sog": "0"
        },
        {
-        "name": "Krishav Aggarwal",
-        "number": "46",
+        "name": "Preston Malz",
+        "number": "13",
         "badge": "",
         "g": "0",
         "a": "0",
@@ -1266,8 +1255,8 @@
         "sog": "0"
        },
        {
-        "name": "Luca Daniti",
-        "number": "75",
+        "name": "August Orlando",
+        "number": "25",
         "badge": "",
         "g": "0",
         "a": "0",
@@ -1279,6 +1268,17 @@
        {
         "name": "Francesco Figueiredo",
         "number": "",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Luca Daniti",
+        "number": "75",
         "badge": "",
         "g": "0",
         "a": "0",
@@ -1365,13 +1365,13 @@
         "sog": "0"
        },
        {
-        "name": "Cameron Fine",
+        "name": "Brody Meyer",
         "number": "",
         "badge": "",
         "g": "1",
         "a": "0",
         "pts": "1",
-        "pim": "9",
+        "pim": "0",
         "plusminus": "0",
         "sog": "0"
        },
@@ -1387,24 +1387,13 @@
         "sog": "0"
        },
        {
-        "name": "Brody Meyer",
+        "name": "Cameron Fine",
         "number": "",
         "badge": "",
         "g": "1",
         "a": "0",
         "pts": "1",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Thomas Klingensmith",
-        "number": "53",
-        "badge": "",
-        "g": "0",
-        "a": "1",
-        "pts": "1",
-        "pim": "1",
+        "pim": "9",
         "plusminus": "0",
         "sog": "0"
        },
@@ -1442,8 +1431,19 @@
         "sog": "0"
        },
        {
-        "name": "Brody Arthur",
-        "number": "",
+        "name": "Thomas Klingensmith",
+        "number": "53",
+        "badge": "",
+        "g": "0",
+        "a": "1",
+        "pts": "1",
+        "pim": "1",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Connor Scully",
+        "number": "94",
         "badge": "",
         "g": "0",
         "a": "0",
@@ -1464,29 +1464,7 @@
         "sog": "0"
        },
        {
-        "name": "Samuel Meyer",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Daniel Cesa",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Connor Scully",
+        "name": "Brody Arthur",
         "number": "",
         "badge": "",
         "g": "0",
@@ -1499,6 +1477,28 @@
        {
         "name": "Camden Collins",
         "number": "",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Daniel Cesa",
+        "number": "16",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Samuel Meyer",
+        "number": "32",
         "badge": "",
         "g": "0",
         "a": "0",
@@ -1522,7 +1522,7 @@
       "goalies": [
        {
         "name": "Bradley Skillman",
-        "number": "",
+        "number": "46",
         "badge": "",
         "min": "45:00",
         "sa": "19",
@@ -1630,17 +1630,6 @@
       "sog": 0
      },
      {
-      "id": "916",
-      "name": "Aedan Dowling",
-      "number": "70",
-      "g": 0,
-      "a": 2,
-      "pts": 2,
-      "pim": 1,
-      "plusminus": 0,
-      "sog": 0
-     },
-     {
       "id": "11042",
       "name": "Camden Collins",
       "number": "",
@@ -1652,8 +1641,19 @@
       "sog": 0
      },
      {
-      "id": "9088",
-      "name": "Daniel Cesa",
+      "id": "916",
+      "name": "Aedan Dowling",
+      "number": "70",
+      "g": 0,
+      "a": 2,
+      "pts": 2,
+      "pim": 1,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "11032",
+      "name": "Brody Arthur",
       "number": "",
       "g": 1,
       "a": 0,
@@ -1663,9 +1663,20 @@
       "sog": 0
      },
      {
-      "id": "11032",
-      "name": "Brody Arthur",
-      "number": "",
+      "id": "192",
+      "name": "Daniel Cesa",
+      "number": "16",
+      "g": 1,
+      "a": 0,
+      "pts": 1,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "92",
+      "name": "Jake Totans",
+      "number": "27",
       "g": 1,
       "a": 0,
       "pts": 1,
@@ -1685,20 +1696,9 @@
       "sog": 0
      },
      {
-      "id": "92",
-      "name": "Jake Totans",
-      "number": "27",
-      "g": 1,
-      "a": 0,
-      "pts": 1,
-      "pim": 0,
-      "plusminus": 0,
-      "sog": 0
-     },
-     {
-      "id": "9095",
+      "id": "1408",
       "name": "Connor Scully",
-      "number": "",
+      "number": "94",
       "g": 0,
       "a": 1,
       "pts": 1,
@@ -1707,9 +1707,9 @@
       "sog": 0
      },
      {
-      "id": "9090",
+      "id": "832",
       "name": "Samuel Meyer",
-      "number": "",
+      "number": "32",
       "g": 0,
       "a": 1,
       "pts": 1,
@@ -1729,19 +1729,8 @@
       "sog": 0
      },
      {
-      "id": "6928",
-      "name": "Dylan Lashuk",
-      "number": "",
-      "g": 0,
-      "a": 0,
-      "pts": 0,
-      "pim": 0,
-      "plusminus": 0,
-      "sog": 0
-     },
-     {
-      "id": "9091",
-      "name": "Joseph Capozzoli Jr",
+      "id": "11038",
+      "name": "Brody Meyer",
       "number": "",
       "g": 0,
       "a": 0,
@@ -1762,17 +1751,6 @@
       "sog": 0
      },
      {
-      "id": "262",
-      "name": "Nicholas Pulice",
-      "number": "11",
-      "g": 0,
-      "a": 0,
-      "pts": 0,
-      "pim": 1,
-      "plusminus": 0,
-      "sog": 0
-     },
-     {
       "id": "160",
       "name": "Luke Ventura",
       "number": "88",
@@ -1784,13 +1762,35 @@
       "sog": 0
      },
      {
-      "id": "11038",
-      "name": "Brody Meyer",
+      "id": "9091",
+      "name": "Joseph Capozzoli Jr",
       "number": "",
       "g": 0,
       "a": 0,
       "pts": 0,
       "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "6928",
+      "name": "Dylan Lashuk",
+      "number": "",
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "262",
+      "name": "Nicholas Pulice",
+      "number": "11",
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "pim": 1,
       "plusminus": 0,
       "sog": 0
      }
@@ -1808,9 +1808,9 @@
       "wl": "-"
      },
      {
-      "id": "9094",
+      "id": "1694",
       "name": "Bradley Skillman",
-      "number": "",
+      "number": "46",
       "min": "30:00",
       "sa": "10",
       "ga": "1",
@@ -1853,6 +1853,83 @@
         "sog": "0"
        },
        {
+        "name": "Abraham Parthey",
+        "number": "",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Marley Magnotta",
+        "number": "12",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Edwin Ramirez",
+        "number": "73",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Anthony Raguseo",
+        "number": "28",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "AJ Munoz",
+        "number": "",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Luke Enzmann",
+        "number": "",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Darren Kenneally",
+        "number": "",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
         "name": "Scott Siemsen",
         "number": "",
         "badge": "",
@@ -1875,128 +1952,7 @@
         "sog": "0"
        },
        {
-        "name": "Darren Kenneally",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "AJ Munoz",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Clark Beltram",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Anthony Raguseo",
-        "number": "28",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Edwin Ramirez",
-        "number": "73",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Marley Magnotta",
-        "number": "12",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Jonathan Kotsonis",
-        "number": "3",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
         "name": "Regan Bossert",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Lucas Veraldi",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Luke Enzmann",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Adam Keller-Schwab",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Abraham Parthey",
         "number": "",
         "badge": "",
         "g": "0",
@@ -2018,8 +1974,30 @@
         "sog": "0"
        },
        {
+        "name": "Jonathan Kotsonis",
+        "number": "3",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Clark Beltram",
+        "number": "81",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
         "name": "Jake Rocco",
-        "number": "",
+        "number": "20",
         "badge": "",
         "g": "0",
         "a": "0",
@@ -2027,12 +2005,34 @@
         "pim": "1",
         "plusminus": "0",
         "sog": "0"
+       },
+       {
+        "name": "Lucas Veraldi",
+        "number": "26",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Adam Keller-Schwab",
+        "number": "13",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
        }
       ],
       "goalies": [
        {
         "name": "Elijah Moran",
-        "number": "",
+        "number": "1",
         "badge": "",
         "min": "45:00",
         "sa": "59",
@@ -2084,17 +2084,6 @@
         "sog": "0"
        },
        {
-        "name": "Aedan Dowling",
-        "number": "70",
-        "badge": "",
-        "g": "0",
-        "a": "2",
-        "pts": "2",
-        "pim": "1",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
         "name": "Camden Collins",
         "number": "",
         "badge": "",
@@ -2106,7 +2095,18 @@
         "sog": "0"
        },
        {
-        "name": "Daniel Cesa",
+        "name": "Aedan Dowling",
+        "number": "70",
+        "badge": "",
+        "g": "0",
+        "a": "2",
+        "pts": "2",
+        "pim": "1",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Brody Arthur",
         "number": "",
         "badge": "",
         "g": "1",
@@ -2117,8 +2117,19 @@
         "sog": "0"
        },
        {
-        "name": "Brody Arthur",
-        "number": "",
+        "name": "Daniel Cesa",
+        "number": "16",
+        "badge": "",
+        "g": "1",
+        "a": "0",
+        "pts": "1",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Jake Totans",
+        "number": "27",
         "badge": "",
         "g": "1",
         "a": "0",
@@ -2139,19 +2150,8 @@
         "sog": "0"
        },
        {
-        "name": "Jake Totans",
-        "number": "27",
-        "badge": "",
-        "g": "1",
-        "a": "0",
-        "pts": "1",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
         "name": "Connor Scully",
-        "number": "",
+        "number": "94",
         "badge": "",
         "g": "0",
         "a": "1",
@@ -2162,7 +2162,7 @@
        },
        {
         "name": "Samuel Meyer",
-        "number": "",
+        "number": "32",
         "badge": "",
         "g": "0",
         "a": "1",
@@ -2183,18 +2183,7 @@
         "sog": "0"
        },
        {
-        "name": "Dylan Lashuk",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Joseph Capozzoli Jr",
+        "name": "Brody Meyer",
         "number": "",
         "badge": "",
         "g": "0",
@@ -2216,17 +2205,6 @@
         "sog": "0"
        },
        {
-        "name": "Nicholas Pulice",
-        "number": "11",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "1",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
         "name": "Luke Ventura",
         "number": "88",
         "badge": "",
@@ -2238,13 +2216,35 @@
         "sog": "0"
        },
        {
-        "name": "Brody Meyer",
+        "name": "Joseph Capozzoli Jr",
         "number": "",
         "badge": "",
         "g": "0",
         "a": "0",
         "pts": "0",
         "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Dylan Lashuk",
+        "number": "",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Nicholas Pulice",
+        "number": "11",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "1",
         "plusminus": "0",
         "sog": "0"
        }
@@ -2263,7 +2263,7 @@
        },
        {
         "name": "Bradley Skillman",
-        "number": "",
+        "number": "46",
         "badge": "",
         "min": "30:00",
         "sa": "10",
@@ -2297,7 +2297,7 @@
      {
       "rank": "3",
       "name": "Daniel Cesa",
-      "team": "Rinx Hockey 14U Silver - Skillman",
+      "team": "Rinx Hockey 14U Silver - Skillman · #16",
       "line": "1G"
      }
     ],
@@ -2309,7 +2309,7 @@
      },
      {
       "cat": "Assists",
-      "name": "#70 Aedan Dowling",
+      "name": "Camden Collins",
       "val": "2"
      },
      {
@@ -2319,7 +2319,7 @@
      },
      {
       "cat": "Saves",
-      "name": "Elijah Moran",
+      "name": "#1 Elijah Moran",
       "val": "52"
      }
     ],
@@ -2360,17 +2360,6 @@
       "sog": 0
      },
      {
-      "id": "916",
-      "name": "Aedan Dowling",
-      "number": "70",
-      "g": 1,
-      "a": 0,
-      "pts": 1,
-      "pim": 0,
-      "plusminus": 0,
-      "sog": 0
-     },
-     {
       "id": "160",
       "name": "Luke Ventura",
       "number": "88",
@@ -2404,45 +2393,12 @@
       "sog": 0
      },
      {
-      "id": "9088",
-      "name": "Daniel Cesa",
-      "number": "",
-      "g": 0,
+      "id": "916",
+      "name": "Aedan Dowling",
+      "number": "70",
+      "g": 1,
       "a": 0,
-      "pts": 0,
-      "pim": 0,
-      "plusminus": 0,
-      "sog": 0
-     },
-     {
-      "id": "9090",
-      "name": "Samuel Meyer",
-      "number": "",
-      "g": 0,
-      "a": 0,
-      "pts": 0,
-      "pim": 0,
-      "plusminus": 0,
-      "sog": 0
-     },
-     {
-      "id": "9091",
-      "name": "Joseph Capozzoli Jr",
-      "number": "",
-      "g": 0,
-      "a": 0,
-      "pts": 0,
-      "pim": 0,
-      "plusminus": 0,
-      "sog": 0
-     },
-     {
-      "id": "9095",
-      "name": "Connor Scully",
-      "number": "",
-      "g": 0,
-      "a": 0,
-      "pts": 0,
+      "pts": 1,
       "pim": 0,
       "plusminus": 0,
       "sog": 0
@@ -2459,8 +2415,19 @@
       "sog": 0
      },
      {
-      "id": "11032",
-      "name": "Brody Arthur",
+      "id": "6928",
+      "name": "Dylan Lashuk",
+      "number": "",
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "7351",
+      "name": "Ryan Ohliger",
       "number": "",
       "g": 0,
       "a": 0,
@@ -2481,8 +2448,19 @@
       "sog": 0
      },
      {
-      "id": "7351",
-      "name": "Ryan Ohliger",
+      "id": "9091",
+      "name": "Joseph Capozzoli Jr",
+      "number": "",
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "11032",
+      "name": "Brody Arthur",
       "number": "",
       "g": 0,
       "a": 0,
@@ -2503,20 +2481,9 @@
       "sog": 0
      },
      {
-      "id": "262",
-      "name": "Nicholas Pulice",
-      "number": "11",
-      "g": 0,
-      "a": 0,
-      "pts": 0,
-      "pim": 8,
-      "plusminus": 0,
-      "sog": 0
-     },
-     {
-      "id": "612",
-      "name": "Charlie Remsen",
-      "number": "94",
+      "id": "192",
+      "name": "Daniel Cesa",
+      "number": "16",
       "g": 0,
       "a": 0,
       "pts": 0,
@@ -2525,9 +2492,9 @@
       "sog": 0
      },
      {
-      "id": "6928",
-      "name": "Dylan Lashuk",
-      "number": "",
+      "id": "1408",
+      "name": "Connor Scully",
+      "number": "94",
       "g": 0,
       "a": 0,
       "pts": 0,
@@ -2545,13 +2512,46 @@
       "pim": 0,
       "plusminus": 0,
       "sog": 0
+     },
+     {
+      "id": "262",
+      "name": "Nicholas Pulice",
+      "number": "11",
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "pim": 8,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "832",
+      "name": "Samuel Meyer",
+      "number": "32",
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "612",
+      "name": "Charlie Remsen",
+      "number": "94",
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
      }
     ],
     "goalies": [
      {
-      "id": "9094",
+      "id": "1694",
       "name": "Bradley Skillman",
-      "number": "",
+      "number": "46",
       "min": "45:00",
       "sa": "15",
       "ga": "1",
@@ -2638,17 +2638,6 @@
         "sog": "0"
        },
        {
-        "name": "Brian Li",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
         "name": "Devlin O'Connor",
         "number": "",
         "badge": "",
@@ -2704,7 +2693,7 @@
         "sog": "0"
        },
        {
-        "name": "Jacob Platt",
+        "name": "Graham Howard",
         "number": "",
         "badge": "",
         "g": "0",
@@ -2737,6 +2726,28 @@
         "sog": "0"
        },
        {
+        "name": "Brian Li",
+        "number": "",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Jacob Platt",
+        "number": "",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
         "name": "Theodore Beil",
         "number": "",
         "badge": "",
@@ -2746,20 +2757,20 @@
         "pim": "1",
         "plusminus": "0",
         "sog": "0"
-       },
-       {
-        "name": "Graham Howard",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
        }
       ],
       "goalies": [
+       {
+        "name": "Jacob Alston",
+        "number": "35",
+        "badge": "",
+        "min": "30:00",
+        "sa": "16",
+        "ga": "4",
+        "sv": "12",
+        "svpct": "0.750",
+        "wl": "L"
+       },
        {
         "name": "Daniel Gonzalez",
         "number": "",
@@ -2770,17 +2781,6 @@
         "sv": "19",
         "svpct": "0.950",
         "wl": "-"
-       },
-       {
-        "name": "Jacob Alston",
-        "number": "",
-        "badge": "",
-        "min": "30:00",
-        "sa": "16",
-        "ga": "4",
-        "sv": "12",
-        "svpct": "0.750",
-        "wl": "L"
        }
       ],
       "totals": {
@@ -2810,17 +2810,6 @@
         "a": "1",
         "pts": "2",
         "pim": "1",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Aedan Dowling",
-        "number": "70",
-        "badge": "",
-        "g": "1",
-        "a": "0",
-        "pts": "1",
-        "pim": "0",
         "plusminus": "0",
         "sog": "0"
        },
@@ -2858,45 +2847,12 @@
         "sog": "0"
        },
        {
-        "name": "Daniel Cesa",
-        "number": "",
+        "name": "Aedan Dowling",
+        "number": "70",
         "badge": "",
-        "g": "0",
+        "g": "1",
         "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Samuel Meyer",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Joseph Capozzoli Jr",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Connor Scully",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
+        "pts": "1",
         "pim": "0",
         "plusminus": "0",
         "sog": "0"
@@ -2913,7 +2869,18 @@
         "sog": "0"
        },
        {
-        "name": "Brody Arthur",
+        "name": "Dylan Lashuk",
+        "number": "",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Ryan Ohliger",
         "number": "",
         "badge": "",
         "g": "0",
@@ -2935,7 +2902,18 @@
         "sog": "0"
        },
        {
-        "name": "Ryan Ohliger",
+        "name": "Joseph Capozzoli Jr",
+        "number": "",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Brody Arthur",
         "number": "",
         "badge": "",
         "g": "0",
@@ -2957,19 +2935,8 @@
         "sog": "0"
        },
        {
-        "name": "Nicholas Pulice",
-        "number": "11",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "8",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Charlie Remsen",
-        "number": "94",
+        "name": "Daniel Cesa",
+        "number": "16",
         "badge": "",
         "g": "0",
         "a": "0",
@@ -2979,8 +2946,8 @@
         "sog": "0"
        },
        {
-        "name": "Dylan Lashuk",
-        "number": "",
+        "name": "Connor Scully",
+        "number": "94",
         "badge": "",
         "g": "0",
         "a": "0",
@@ -2999,12 +2966,45 @@
         "pim": "0",
         "plusminus": "0",
         "sog": "0"
+       },
+       {
+        "name": "Nicholas Pulice",
+        "number": "11",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "8",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Samuel Meyer",
+        "number": "32",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Charlie Remsen",
+        "number": "94",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
        }
       ],
       "goalies": [
        {
         "name": "Bradley Skillman",
-        "number": "",
+        "number": "46",
         "badge": "",
         "min": "45:00",
         "sa": "15",
@@ -3101,6 +3101,28 @@
       "sog": 0
      },
      {
+      "id": "257",
+      "name": "Camden Collins",
+      "number": "57",
+      "g": 1,
+      "a": 0,
+      "pts": 1,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "11042",
+      "name": "Camden Collins",
+      "number": "",
+      "g": 1,
+      "a": 0,
+      "pts": 1,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
       "id": "11038",
       "name": "Brody Meyer",
       "number": "",
@@ -3115,17 +3137,6 @@
       "id": "11032",
       "name": "Brody Arthur",
       "number": "",
-      "g": 1,
-      "a": 0,
-      "pts": 1,
-      "pim": 0,
-      "plusminus": 0,
-      "sog": 0
-     },
-     {
-      "id": "257",
-      "name": "Camden Collins",
-      "number": "57",
       "g": 1,
       "a": 0,
       "pts": 1,
@@ -3167,17 +3178,6 @@
       "sog": 0
      },
      {
-      "id": "11042",
-      "name": "Camden Collins",
-      "number": "",
-      "g": 1,
-      "a": 0,
-      "pts": 1,
-      "pim": 0,
-      "plusminus": 0,
-      "sog": 0
-     },
-     {
       "id": "930",
       "name": "Thomas Klingensmith",
       "number": "53",
@@ -3200,9 +3200,9 @@
       "sog": 0
      },
      {
-      "id": "9090",
+      "id": "832",
       "name": "Samuel Meyer",
-      "number": "",
+      "number": "32",
       "g": 0,
       "a": 0,
       "pts": 0,
@@ -3269,17 +3269,6 @@
       "total": "0",
       "skaters": [
        {
-        "name": "Logan Maslauskas",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "4",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
         "name": "Hayden Roseman",
         "number": "",
         "badge": "",
@@ -3287,6 +3276,17 @@
         "a": "0",
         "pts": "0",
         "pim": "2",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Logan Maslauskas",
+        "number": "",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "4",
         "plusminus": "0",
         "sog": "0"
        },
@@ -3357,6 +3357,28 @@
         "sog": "0"
        },
        {
+        "name": "Camden Collins",
+        "number": "57",
+        "badge": "",
+        "g": "1",
+        "a": "0",
+        "pts": "1",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Camden Collins",
+        "number": "",
+        "badge": "",
+        "g": "1",
+        "a": "0",
+        "pts": "1",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
         "name": "Brody Meyer",
         "number": "",
         "badge": "",
@@ -3370,17 +3392,6 @@
        {
         "name": "Brody Arthur",
         "number": "",
-        "badge": "",
-        "g": "1",
-        "a": "0",
-        "pts": "1",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Camden Collins",
-        "number": "57",
         "badge": "",
         "g": "1",
         "a": "0",
@@ -3423,17 +3434,6 @@
         "sog": "0"
        },
        {
-        "name": "Camden Collins",
-        "number": "",
-        "badge": "",
-        "g": "1",
-        "a": "0",
-        "pts": "1",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
         "name": "Thomas Klingensmith",
         "number": "53",
         "badge": "",
@@ -3457,7 +3457,7 @@
        },
        {
         "name": "Samuel Meyer",
-        "number": "",
+        "number": "32",
         "badge": "",
         "g": "0",
         "a": "0",
@@ -3525,8 +3525,8 @@
      },
      {
       "rank": "3",
-      "name": "Brody Meyer",
-      "team": "Rinx Hockey 14U Silver - Skillman",
+      "name": "Camden Collins",
+      "team": "Rinx Hockey 14U Silver - Skillman · #57",
       "line": "1G"
      }
     ],
@@ -3573,9 +3573,9 @@
    "box": {
     "skaters": [
      {
-      "id": "605",
-      "name": "Luka Mazzarone",
-      "number": "94",
+      "id": "92",
+      "name": "Jake Totans",
+      "number": "27",
       "g": 2,
       "a": 0,
       "pts": 2,
@@ -3584,9 +3584,9 @@
       "sog": 0
      },
      {
-      "id": "92",
-      "name": "Jake Totans",
-      "number": "27",
+      "id": "605",
+      "name": "Luka Mazzarone",
+      "number": "94",
       "g": 2,
       "a": 0,
       "pts": 2,
@@ -3601,6 +3601,17 @@
       "g": 1,
       "a": 1,
       "pts": 2,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "602",
+      "name": "Konstantinos Krokidis",
+      "number": "93",
+      "g": 1,
+      "a": 0,
+      "pts": 1,
       "pim": 0,
       "plusminus": 0,
       "sog": 0
@@ -3628,20 +3639,20 @@
       "sog": 0
      },
      {
-      "id": "602",
-      "name": "Konstantinos Krokidis",
-      "number": "93",
-      "g": 1,
-      "a": 0,
+      "id": "11032",
+      "name": "Brody Arthur",
+      "number": "",
+      "g": 0,
+      "a": 1,
       "pts": 1,
       "pim": 0,
       "plusminus": 0,
       "sog": 0
      },
      {
-      "id": "9090",
+      "id": "832",
       "name": "Samuel Meyer",
-      "number": "",
+      "number": "32",
       "g": 0,
       "a": 1,
       "pts": 1,
@@ -3661,17 +3672,6 @@
       "sog": 0
      },
      {
-      "id": "11032",
-      "name": "Brody Arthur",
-      "number": "",
-      "g": 0,
-      "a": 1,
-      "pts": 1,
-      "pim": 0,
-      "plusminus": 0,
-      "sog": 0
-     },
-     {
       "id": "7351",
       "name": "Ryan Ohliger",
       "number": "",
@@ -3683,24 +3683,13 @@
       "sog": 0
      },
      {
-      "id": "612",
-      "name": "Charlie Remsen",
-      "number": "94",
+      "id": "192",
+      "name": "Daniel Cesa",
+      "number": "16",
       "g": 0,
       "a": 0,
       "pts": 0,
       "pim": 0,
-      "plusminus": 0,
-      "sog": 0
-     },
-     {
-      "id": "916",
-      "name": "Aedan Dowling",
-      "number": "70",
-      "g": 0,
-      "a": 0,
-      "pts": 0,
-      "pim": 4,
       "plusminus": 0,
       "sog": 0
      },
@@ -3712,39 +3701,6 @@
       "a": 0,
       "pts": 0,
       "pim": 0,
-      "plusminus": 0,
-      "sog": 0
-     },
-     {
-      "id": "6853",
-      "name": "Cameron Fine",
-      "number": "",
-      "g": 0,
-      "a": 0,
-      "pts": 0,
-      "pim": 0,
-      "plusminus": 0,
-      "sog": 0
-     },
-     {
-      "id": "9088",
-      "name": "Daniel Cesa",
-      "number": "",
-      "g": 0,
-      "a": 0,
-      "pts": 0,
-      "pim": 0,
-      "plusminus": 0,
-      "sog": 0
-     },
-     {
-      "id": "9095",
-      "name": "Connor Scully",
-      "number": "",
-      "g": 0,
-      "a": 0,
-      "pts": 0,
-      "pim": 4,
       "plusminus": 0,
       "sog": 0
      },
@@ -3769,13 +3725,57 @@
       "pim": 0,
       "plusminus": 0,
       "sog": 0
+     },
+     {
+      "id": "612",
+      "name": "Charlie Remsen",
+      "number": "94",
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "6853",
+      "name": "Cameron Fine",
+      "number": "",
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "916",
+      "name": "Aedan Dowling",
+      "number": "70",
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "pim": 4,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "1408",
+      "name": "Connor Scully",
+      "number": "94",
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "pim": 4,
+      "plusminus": 0,
+      "sog": 0
      }
     ],
     "goalies": [
      {
-      "id": "9094",
+      "id": "1694",
       "name": "Bradley Skillman",
-      "number": "",
+      "number": "46",
       "min": "45:00",
       "sa": "-",
       "ga": "3",
@@ -3807,8 +3807,8 @@
       "total": "8",
       "skaters": [
        {
-        "name": "Luka Mazzarone",
-        "number": "94",
+        "name": "Jake Totans",
+        "number": "27",
         "badge": "",
         "g": "2",
         "a": "0",
@@ -3818,8 +3818,8 @@
         "sog": "0"
        },
        {
-        "name": "Jake Totans",
-        "number": "27",
+        "name": "Luka Mazzarone",
+        "number": "94",
         "badge": "",
         "g": "2",
         "a": "0",
@@ -3835,6 +3835,17 @@
         "g": "1",
         "a": "1",
         "pts": "2",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Konstantinos Krokidis",
+        "number": "93",
+        "badge": "",
+        "g": "1",
+        "a": "0",
+        "pts": "1",
         "pim": "0",
         "plusminus": "0",
         "sog": "0"
@@ -3862,11 +3873,11 @@
         "sog": "0"
        },
        {
-        "name": "Konstantinos Krokidis",
-        "number": "93",
+        "name": "Brody Arthur",
+        "number": "",
         "badge": "",
-        "g": "1",
-        "a": "0",
+        "g": "0",
+        "a": "1",
         "pts": "1",
         "pim": "0",
         "plusminus": "0",
@@ -3874,7 +3885,7 @@
        },
        {
         "name": "Samuel Meyer",
-        "number": "",
+        "number": "32",
         "badge": "",
         "g": "0",
         "a": "1",
@@ -3895,17 +3906,6 @@
         "sog": "0"
        },
        {
-        "name": "Brody Arthur",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "1",
-        "pts": "1",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
         "name": "Ryan Ohliger",
         "number": "",
         "badge": "",
@@ -3917,24 +3917,13 @@
         "sog": "0"
        },
        {
-        "name": "Charlie Remsen",
-        "number": "94",
+        "name": "Daniel Cesa",
+        "number": "16",
         "badge": "",
         "g": "0",
         "a": "0",
         "pts": "0",
         "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Aedan Dowling",
-        "number": "70",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "4",
         "plusminus": "0",
         "sog": "0"
        },
@@ -3946,39 +3935,6 @@
         "a": "0",
         "pts": "0",
         "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Cameron Fine",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Daniel Cesa",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Connor Scully",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "4",
         "plusminus": "0",
         "sog": "0"
        },
@@ -4003,12 +3959,56 @@
         "pim": "0",
         "plusminus": "0",
         "sog": "0"
+       },
+       {
+        "name": "Charlie Remsen",
+        "number": "94",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Cameron Fine",
+        "number": "",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Aedan Dowling",
+        "number": "70",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "4",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Connor Scully",
+        "number": "94",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "4",
+        "plusminus": "0",
+        "sog": "0"
        }
       ],
       "goalies": [
        {
         "name": "Bradley Skillman",
-        "number": "",
+        "number": "46",
         "badge": "",
         "min": "45:00",
         "sa": "-",
@@ -4039,7 +4039,7 @@
       "skaters": [
        {
         "name": "Clark Beltram",
-        "number": "",
+        "number": "81",
         "badge": "Hat trick",
         "g": "3",
         "a": "0",
@@ -4060,7 +4060,40 @@
         "sog": "0"
        },
        {
-        "name": "Owen Healy",
+        "name": "Abraham Parthey",
+        "number": "",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Adam Keller-Schwab",
+        "number": "13",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Luke Enzmann",
+        "number": "",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "AJ Munoz",
         "number": "",
         "badge": "",
         "g": "0",
@@ -4082,63 +4115,8 @@
         "sog": "0"
        },
        {
-        "name": "AJ Munoz",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Regan Bossert",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "2",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Darren Kenneally",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Mason Balistreri",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Jake Rocco",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Edwin Ramirez",
-        "number": "73",
+        "name": "Jonathan Kotsonis",
+        "number": "3",
         "badge": "",
         "g": "0",
         "a": "0",
@@ -4159,39 +4137,6 @@
         "sog": "0"
        },
        {
-        "name": "Jonathan Kotsonis",
-        "number": "3",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Lucas Veraldi",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
-        "name": "Luke Enzmann",
-        "number": "",
-        "badge": "",
-        "g": "0",
-        "a": "0",
-        "pts": "0",
-        "pim": "0",
-        "plusminus": "0",
-        "sog": "0"
-       },
-       {
         "name": "Cameron Haggerty",
         "number": "37",
         "badge": "",
@@ -4203,13 +4148,68 @@
         "sog": "0"
        },
        {
-        "name": "Adam Keller-Schwab",
+        "name": "Darren Kenneally",
         "number": "",
         "badge": "",
         "g": "0",
         "a": "0",
         "pts": "0",
         "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Owen Healy",
+        "number": "",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Jake Rocco",
+        "number": "20",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Mason Balistreri",
+        "number": "",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Lucas Veraldi",
+        "number": "26",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Regan Bossert",
+        "number": "",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "2",
         "plusminus": "0",
         "sog": "0"
        },
@@ -4225,8 +4225,8 @@
         "sog": "0"
        },
        {
-        "name": "Abraham Parthey",
-        "number": "",
+        "name": "Edwin Ramirez",
+        "number": "73",
         "badge": "",
         "g": "0",
         "a": "0",
@@ -4239,7 +4239,7 @@
       "goalies": [
        {
         "name": "Elijah Moran",
-        "number": "",
+        "number": "1",
         "badge": "",
         "min": "45:00",
         "sa": "-",
@@ -4261,7 +4261,7 @@
      {
       "rank": "1",
       "name": "Clark Beltram",
-      "team": "Peconic Wildcats 14U Silver - Diaz",
+      "team": "Peconic Wildcats 14U Silver - Diaz · #81",
       "line": "3G"
      },
      {
@@ -4280,7 +4280,7 @@
     "leaders": [
      {
       "cat": "Goals",
-      "name": "Clark Beltram",
+      "name": "#81 Clark Beltram",
       "val": "3"
      },
      {
@@ -4290,7 +4290,7 @@
      },
      {
       "cat": "Points",
-      "name": "Clark Beltram",
+      "name": "#81 Clark Beltram",
       "val": "3"
      }
     ],
