@@ -3,11 +3,21 @@
  "cards": [
   {
    "age": "10U",
+   "iso": "2026-12-05",
+   "time": "14:05",
+   "date": "December 5, 2026",
+   "title": "10U Beats NY Islanders Elite (Fortunato)",
+   "body": "The 10U Squirts beat NY Islanders Elite (Fortunato) 7-0 at The Rinx.",
+   "link": "/box-score?team=10u&game=6221",
+   "source": "lihockey"
+  },
+  {
+   "age": "10U",
    "iso": "2026-11-29",
    "time": "15:15",
    "date": "November 29, 2026",
-   "title": "10U Beats NY Islanders Elite (Fortunato)",
-   "body": "The 10U Squirts beat NY Islanders Elite (Fortunato) 13-0 at Northwell Health Ice Center.",
+   "title": "10U Gets Past NY Islanders Elite (Fortunato)",
+   "body": "NY Islanders Elite (Fortunato) fell to the 10U Squirts 13-0 at Northwell Health Ice Center.",
    "link": "/box-score?team=10u&game=6206",
    "source": "lihockey"
   },
@@ -26,8 +36,8 @@
    "iso": "2026-11-21",
    "time": "",
    "date": "November 21, 2026",
-   "title": "10U Gets Past North Park (Lewis)",
-   "body": "North Park (Lewis) fell to the 10U Squirts 10-0 at The Rinx.",
+   "title": "10U Wins 10-0 Over North Park (Lewis)",
+   "body": "A 10-0 win for the 10U Squirts over North Park (Lewis) at The Rinx.",
    "link": "",
    "source": "fallback"
   },
@@ -36,8 +46,8 @@
    "iso": "2026-11-15",
    "time": "10:00",
    "date": "November 15, 2026",
-   "title": "10U Drops a Game to Peconic Wildcats (McCarthy)",
-   "body": "The 10U Squirts came up short against Peconic Wildcats (McCarthy), 2-1, at The Rinx.",
+   "title": "10U Falls to Peconic Wildcats (McCarthy)",
+   "body": "Peconic Wildcats (McCarthy) beat the 10U Squirts 2-1 at The Rinx.",
    "link": "/box-score?team=10u&game=6125",
    "source": "lihockey"
   },
@@ -46,8 +56,8 @@
    "iso": "2026-11-14",
    "time": "",
    "date": "November 14, 2026",
-   "title": "14U Wins 7-2 Over DIX HILL Hawks (Karbot)",
-   "body": "A 7-2 win for the 14U Bantams over DIX HILL Hawks (Karbot) at Dix Hills Ice Rink.",
+   "title": "14U Beats DIX HILL Hawks (Karbot)",
+   "body": "The 14U Bantams beat DIX HILL Hawks (Karbot) 7-2 at Dix Hills Ice Rink.",
    "link": "",
    "source": "fallback"
   },
@@ -56,8 +66,8 @@
    "iso": "2026-11-08",
    "time": "19:10",
    "date": "November 8, 2026",
-   "title": "14U Wins 6-1 Over North Park Hockey (Pala)",
-   "body": "A 6-1 win for the 14U Bantams over North Park Hockey (Pala) at City Ice Pavilion.",
+   "title": "14U Beats North Park Hockey (Pala)",
+   "body": "The 14U Bantams beat North Park Hockey (Pala) 6-1 at City Ice Pavilion.",
    "link": "/box-score?team=14u&game=6089",
    "source": "lihockey"
   },
@@ -96,8 +106,8 @@
    "iso": "2026-10-24",
    "time": "16:00",
    "date": "October 24, 2026",
-   "title": "10U Wins 18-0 Over North Park Hockey (Mauro)",
-   "body": "A 18-0 win for the 10U Squirts over North Park Hockey (Mauro) at Port Washington Skating Center.",
+   "title": "10U Beats North Park Hockey (Mauro)",
+   "body": "The 10U Squirts beat North Park Hockey (Mauro) 18-0 at Port Washington Skating Center.",
    "link": "/box-score?team=10u&game=5942",
    "source": "lihockey"
   },

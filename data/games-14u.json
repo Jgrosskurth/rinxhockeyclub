@@ -6,6 +6,16 @@
   "last_page_title": "Games | Long Island Amateur Hockey League - 2026/2027 \u00bb USAH - New York District",
   "games": [
     {
+      "date": "Dec 5, 2026",
+      "visitor": "NYH0036-007 Aviator Hockey Club 14U Leonard",
+      "home": "NYH0007-004 Long Island Sharks 14u Manno",
+      "visitorScore": 5,
+      "homeScore": 6,
+      "ot": false,
+      "type": "Regular Season",
+      "gameId": "2990049"
+    },
+    {
       "date": "Sep 12, 2026",
       "visitor": "NYH4033-014 North Park 14U -Pala",
       "home": "NYH0007-004 Long Island Sharks 14u Manno",

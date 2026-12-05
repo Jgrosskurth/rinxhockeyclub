@@ -3,7 +3,7 @@
  "source": "lihockey.com",
  "team": "10u",
  "teamPage": "https://lihockey.com/teams/1162/",
- "updated": "2026-11-30T01:16:43+00:00",
+ "updated": "2026-12-05T21:48:26+00:00",
  "players": [
   {
    "name": "Matthew Grosskurth",
@@ -42,12 +42,34 @@
    "name": "Jorge Leonardo",
    "number": "",
    "pos": "",
-   "gp": "6",
-   "g": "8",
+   "gp": "7",
+   "g": "10",
    "a": "0",
-   "pts": "8",
+   "pts": "10",
    "plusminus": "0",
    "pim": "1"
+  },
+  {
+   "name": "Aiden Brown",
+   "number": "",
+   "pos": "",
+   "gp": "7",
+   "g": "6",
+   "a": "0",
+   "pts": "6",
+   "plusminus": "0",
+   "pim": "3"
+  },
+  {
+   "name": "Ryan Bachert",
+   "number": "",
+   "pos": "",
+   "gp": "7",
+   "g": "6",
+   "a": "0",
+   "pts": "6",
+   "plusminus": "0",
+   "pim": "10"
   },
   {
    "name": "Ryan Lupia",
@@ -61,28 +83,6 @@
    "pim": "0"
   },
   {
-   "name": "Aiden Brown",
-   "number": "",
-   "pos": "",
-   "gp": "6",
-   "g": "5",
-   "a": "0",
-   "pts": "5",
-   "plusminus": "0",
-   "pim": "3"
-  },
-  {
-   "name": "Ryan Bachert",
-   "number": "",
-   "pos": "",
-   "gp": "6",
-   "g": "5",
-   "a": "0",
-   "pts": "5",
-   "plusminus": "0",
-   "pim": "10"
-  },
-  {
    "name": "Tristen Pajak",
    "number": "",
    "pos": "",
@@ -92,6 +92,28 @@
    "pts": "4",
    "plusminus": "0",
    "pim": "1"
+  },
+  {
+   "name": "Ryan Christman",
+   "number": "",
+   "pos": "",
+   "gp": "3",
+   "g": "3",
+   "a": "0",
+   "pts": "3",
+   "plusminus": "0",
+   "pim": "0"
+  },
+  {
+   "name": "Ari Mazzarone",
+   "number": "",
+   "pos": "",
+   "gp": "2",
+   "g": "2",
+   "a": "0",
+   "pts": "2",
+   "plusminus": "0",
+   "pim": "0"
   },
   {
    "name": "Conor Wilkens",
@@ -127,17 +149,6 @@
    "pim": "1"
   },
   {
-   "name": "Ryan Christman",
-   "number": "",
-   "pos": "",
-   "gp": "2",
-   "g": "2",
-   "a": "0",
-   "pts": "2",
-   "plusminus": "0",
-   "pim": "0"
-  },
-  {
    "name": "Stephen Kull",
    "number": "",
    "pos": "",
@@ -147,17 +158,6 @@
    "pts": "2",
    "plusminus": "0",
    "pim": "1"
-  },
-  {
-   "name": "Ari Mazzarone",
-   "number": "",
-   "pos": "",
-   "gp": "1",
-   "g": "1",
-   "a": "0",
-   "pts": "1",
-   "plusminus": "0",
-   "pim": "0"
   },
   {
    "name": "Connor Hassett",
@@ -182,10 +182,21 @@
    "pim": "0"
   },
   {
+   "name": "Michael Barral",
+   "number": "",
+   "pos": "",
+   "gp": "1",
+   "g": "1",
+   "a": "0",
+   "pts": "1",
+   "plusminus": "0",
+   "pim": "0"
+  },
+  {
    "name": "Connor Daly",
    "number": "",
    "pos": "G",
-   "gp": "6",
+   "gp": "7",
    "g": "0",
    "a": "0",
    "pts": "0",
@@ -208,13 +219,13 @@
   {
    "name": "Connor Daly",
    "number": "",
-   "gp": 6,
-   "sa": 29,
+   "gp": 7,
+   "sa": 31,
    "ga": 3,
-   "sv": 26,
-   "w": 3,
+   "sv": 28,
+   "w": 4,
    "l": 1,
-   "svpct": "0.897"
+   "svpct": "0.903"
   },
   {
    "name": "Louie Savola",
@@ -229,6 +240,281 @@
   }
  ],
  "games": [
+  {
+   "id": "6221",
+   "date": "Dec 5",
+   "home": true,
+   "opponent": "NY Islanders Elite 10U Silver - Fortunato",
+   "result": "W",
+   "score": "7-0",
+   "box": {
+    "skaters": [
+     {
+      "id": "7089",
+      "name": "Jorge Leonardo",
+      "number": "",
+      "g": 2,
+      "a": 0,
+      "pts": 2,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "8368",
+      "name": "Ryan Bachert",
+      "number": "",
+      "g": 1,
+      "a": 0,
+      "pts": 1,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "8370",
+      "name": "Aiden Brown",
+      "number": "",
+      "g": 1,
+      "a": 0,
+      "pts": 1,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "9069",
+      "name": "Ari Mazzarone",
+      "number": "",
+      "g": 1,
+      "a": 0,
+      "pts": 1,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "9070",
+      "name": "Ryan Christman",
+      "number": "",
+      "g": 1,
+      "a": 0,
+      "pts": 1,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "9073",
+      "name": "Michael Barral",
+      "number": "",
+      "g": 1,
+      "a": 0,
+      "pts": 1,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     }
+    ],
+    "goalies": [
+     {
+      "id": "9071",
+      "name": "Connor Daly",
+      "number": "",
+      "min": "60:00",
+      "sa": "2",
+      "ga": "0",
+      "sv": "2",
+      "svpct": "1.000",
+      "wl": "W"
+     }
+    ]
+   },
+   "detail": {
+    "league": "LIAHL · 10U Silver",
+    "status": "Final",
+    "periodLabels": [
+     "1",
+     "2",
+     "3"
+    ],
+    "teams": [
+     {
+      "side": "away",
+      "name": "NY Islanders Elite 10U Silver - Fortunato",
+      "record": "1-7-1-0",
+      "abbr": "NYIE",
+      "periods": [
+       "0",
+       "0",
+       "0"
+      ],
+      "total": "0",
+      "skaters": [],
+      "goalies": [
+       {
+        "name": "Kimberly Bajada",
+        "number": "",
+        "badge": "",
+        "min": "60:00",
+        "sa": "50",
+        "ga": "7",
+        "sv": "43",
+        "svpct": "0.860",
+        "wl": "L"
+       }
+      ],
+      "totals": {}
+     },
+     {
+      "side": "home",
+      "name": "Rinx Hockey 10U Silver - O'Donoghue",
+      "record": "7-1-0-0",
+      "abbr": "RINX",
+      "periods": [
+       "5",
+       "0",
+       "2"
+      ],
+      "total": "7",
+      "skaters": [
+       {
+        "name": "Jorge Leonardo",
+        "number": "",
+        "badge": "",
+        "g": "2",
+        "a": "0",
+        "pts": "2",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Ryan Bachert",
+        "number": "",
+        "badge": "",
+        "g": "1",
+        "a": "0",
+        "pts": "1",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Aiden Brown",
+        "number": "",
+        "badge": "",
+        "g": "1",
+        "a": "0",
+        "pts": "1",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Ari Mazzarone",
+        "number": "",
+        "badge": "",
+        "g": "1",
+        "a": "0",
+        "pts": "1",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Ryan Christman",
+        "number": "",
+        "badge": "",
+        "g": "1",
+        "a": "0",
+        "pts": "1",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Michael Barral",
+        "number": "",
+        "badge": "",
+        "g": "1",
+        "a": "0",
+        "pts": "1",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       }
+      ],
+      "goalies": [
+       {
+        "name": "Connor Daly",
+        "number": "",
+        "badge": "",
+        "min": "60:00",
+        "sa": "2",
+        "ga": "0",
+        "sv": "2",
+        "svpct": "1.000",
+        "wl": "W"
+       }
+      ],
+      "totals": {
+       "g": "7",
+       "a": "0",
+       "pts": "7",
+       "pim": "0"
+      }
+     }
+    ],
+    "stars": [
+     {
+      "rank": "1",
+      "name": "Jorge Leonardo",
+      "team": "Rinx Hockey 10U Silver - O'Donoghue",
+      "line": "2G"
+     },
+     {
+      "rank": "2",
+      "name": "Ryan Bachert",
+      "team": "Rinx Hockey 10U Silver - O'Donoghue",
+      "line": "1G"
+     },
+     {
+      "rank": "3",
+      "name": "Aiden Brown",
+      "team": "Rinx Hockey 10U Silver - O'Donoghue",
+      "line": "1G"
+     }
+    ],
+    "leaders": [
+     {
+      "cat": "Goals",
+      "name": "Jorge Leonardo",
+      "val": "2"
+     },
+     {
+      "cat": "Points",
+      "name": "Jorge Leonardo",
+      "val": "2"
+     },
+     {
+      "cat": "Saves",
+      "name": "Kimberly Bajada",
+      "val": "43"
+     }
+    ],
+    "info": [
+     "LIAHL · 10U Silver",
+     "Regular Season",
+     "Saturday, December 5 · 2:05 PM"
+    ],
+    "dateLong": "Saturday, December 5, 2026",
+    "venue": "The Rinx",
+    "isoDate": "2026-12-05",
+    "recap": null
+   },
+   "url": "https://lihockey.com/games/6221/"
+  },
   {
    "id": "6206",
    "date": "Nov 29",
