@@ -3,7 +3,7 @@
  "source": "lihockey.com",
  "team": "14u",
  "teamPage": "https://lihockey.com/teams/1182/",
- "updated": "2026-12-04T02:50:13+00:00",
+ "updated": "2026-12-05T06:32:54+00:00",
  "players": [
   {
    "name": "Luka Mazzarone",
@@ -51,7 +51,7 @@
   },
   {
    "name": "Jake Totans",
-   "number": "27",
+   "number": "",
    "pos": "",
    "gp": "5",
    "g": "4",
@@ -307,7 +307,7 @@
      {
       "id": "92",
       "name": "Jake Totans",
-      "number": "27",
+      "number": "",
       "g": 1,
       "a": 0,
       "pts": 1,
@@ -522,7 +522,7 @@
        },
        {
         "name": "Jake Totans",
-        "number": "27",
+        "number": "",
         "badge": "",
         "g": "1",
         "a": "0",
@@ -1012,7 +1012,7 @@
      {
       "id": "92",
       "name": "Jake Totans",
-      "number": "27",
+      "number": "",
       "g": 0,
       "a": 1,
       "pts": 1,
@@ -1399,7 +1399,7 @@
        },
        {
         "name": "Jake Totans",
-        "number": "27",
+        "number": "",
         "badge": "",
         "g": "0",
         "a": "1",
@@ -1676,7 +1676,7 @@
      {
       "id": "92",
       "name": "Jake Totans",
-      "number": "27",
+      "number": "",
       "g": 1,
       "a": 0,
       "pts": 1,
@@ -2129,7 +2129,7 @@
        },
        {
         "name": "Jake Totans",
-        "number": "27",
+        "number": "",
         "badge": "",
         "g": "1",
         "a": "0",
@@ -2406,7 +2406,7 @@
      {
       "id": "92",
       "name": "Jake Totans",
-      "number": "27",
+      "number": "",
       "g": 0,
       "a": 0,
       "pts": 0,
@@ -2859,7 +2859,7 @@
        },
        {
         "name": "Jake Totans",
-        "number": "27",
+        "number": "",
         "badge": "",
         "g": "0",
         "a": "0",
@@ -3575,7 +3575,7 @@
      {
       "id": "92",
       "name": "Jake Totans",
-      "number": "27",
+      "number": "",
       "g": 2,
       "a": 0,
       "pts": 2,
@@ -3808,7 +3808,7 @@
       "skaters": [
        {
         "name": "Jake Totans",
-        "number": "27",
+        "number": "",
         "badge": "",
         "g": "2",
         "a": "0",
@@ -4273,7 +4273,7 @@
      {
       "rank": "3",
       "name": "Jake Totans",
-      "team": "Rinx Hockey 14U Silver - Skillman · #27",
+      "team": "Rinx Hockey 14U Silver - Skillman",
       "line": "2G"
      }
     ],
