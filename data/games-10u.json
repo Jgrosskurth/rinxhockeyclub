@@ -434,6 +434,36 @@
       "ot": false,
       "type": "Regular Season",
       "gameId": "2989475"
+    },
+    {
+      "date": "Dec 5, 2026",
+      "visitor": "NYH0041-009 Great Neck Bruins 10U Marsella",
+      "home": "NYH4033-002-North Park-10U Mauro",
+      "visitorScore": 2,
+      "homeScore": 11,
+      "ot": false,
+      "type": "Regular Season",
+      "gameId": "2989487"
+    },
+    {
+      "date": "Dec 5, 2026",
+      "visitor": "NYH0044-009 PECONIC WILDCATS-10U-MCCARTHY",
+      "home": "NYH0007-001 Long Island Sharks 10u Davis",
+      "visitorScore": 1,
+      "homeScore": 0,
+      "ot": false,
+      "type": "Regular Season",
+      "gameId": "2989493"
+    },
+    {
+      "date": "Dec 5, 2026",
+      "visitor": "NYH0036-010 Aviator Hockey Club 10U Janss",
+      "home": "NYH0149-006 Long Beach Lightning 10U Ponte",
+      "visitorScore": 2,
+      "homeScore": 9,
+      "ot": false,
+      "type": "Regular Season",
+      "gameId": "2989479"
     }
   ]
 }
