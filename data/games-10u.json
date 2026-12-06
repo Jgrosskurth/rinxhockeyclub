@@ -484,6 +484,16 @@
       "ot": false,
       "type": "Regular Season",
       "gameId": "2989482"
+    },
+    {
+      "date": "Dec 6, 2026",
+      "visitor": "NYH0093-006 Dix Hills Selects 10U Goldfine",
+      "home": "NYH0036-010 Aviator Hockey Club 10U Janss",
+      "visitorScore": 4,
+      "homeScore": 1,
+      "ot": false,
+      "type": "Regular Season",
+      "gameId": "2992369"
     }
   ]
 }

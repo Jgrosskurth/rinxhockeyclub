@@ -54,16 +54,16 @@
     {
       "rank": "4",
       "team": "NYH0044-007 PECONIC WILDCATS-14U-DIAZ",
-      "gp": "10",
+      "gp": "11",
       "w": "4",
-      "l": "6",
+      "l": "7",
       "t": "0",
       "otl": "0",
       "pts": "8",
-      "gf": "40",
-      "ga": "54",
-      "diff": "-14",
-      "streak": "Won 1",
+      "gf": "41",
+      "ga": "60",
+      "diff": "-19",
+      "streak": "Lost 1",
       "ours": false
     },
     {
@@ -98,6 +98,21 @@
     },
     {
       "rank": "7",
+      "team": "NYH0123-005 NYC CYCLONES 14U GULBRANSON",
+      "gp": "2",
+      "w": "1",
+      "l": "1",
+      "t": "0",
+      "otl": "0",
+      "pts": "2",
+      "gf": "9",
+      "ga": "5",
+      "diff": "+4",
+      "streak": "Won 1",
+      "ours": false
+    },
+    {
+      "rank": "8",
       "team": "NYH0036-007 Aviator Hockey Club 14U Leonard",
       "gp": "6",
       "w": "0",
@@ -109,21 +124,6 @@
       "ga": "46",
       "diff": "-26",
       "streak": "Lost 3",
-      "ours": false
-    },
-    {
-      "rank": "8",
-      "team": "NYH0123-005 NYC CYCLONES 14U GULBRANSON",
-      "gp": "1",
-      "w": "0",
-      "l": "1",
-      "t": "0",
-      "otl": "0",
-      "pts": "0",
-      "gf": "3",
-      "ga": "4",
-      "diff": "-1",
-      "streak": "Lost 1",
       "ours": false
     }
   ]
