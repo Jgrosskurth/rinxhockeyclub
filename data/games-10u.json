@@ -474,6 +474,16 @@
       "ot": false,
       "type": "Regular Season",
       "gameId": "2989510"
+    },
+    {
+      "date": "Dec 6, 2026",
+      "visitor": "NYH0036-010 Aviator Hockey Club 10U Janss",
+      "home": "NYH0044-009 PECONIC WILDCATS-10U-MCCARTHY",
+      "visitorScore": 1,
+      "homeScore": 8,
+      "ot": false,
+      "type": "Regular Season",
+      "gameId": "2989482"
     }
   ]
 }
