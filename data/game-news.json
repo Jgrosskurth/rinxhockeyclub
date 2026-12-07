@@ -3,6 +3,16 @@
  "cards": [
   {
    "age": "10U",
+   "iso": "2026-12-06",
+   "time": "07:30",
+   "date": "December 6, 2026",
+   "title": "10U Beats Great Neck Bruins (Marsella)",
+   "body": "The 10U Squirts beat Great Neck Bruins (Marsella) 8-0 at Parkwood Ice Rink.",
+   "link": "",
+   "source": "fallback"
+  },
+  {
+   "age": "10U",
    "iso": "2026-12-05",
    "time": "14:05",
    "date": "December 5, 2026",
@@ -56,8 +66,8 @@
    "iso": "2026-11-14",
    "time": "",
    "date": "November 14, 2026",
-   "title": "14U Beats DIX HILL Hawks (Karbot)",
-   "body": "The 14U Bantams beat DIX HILL Hawks (Karbot) 7-2 at Dix Hills Ice Rink.",
+   "title": "14U Gets Past DIX HILL Hawks (Karbot)",
+   "body": "DIX HILL Hawks (Karbot) fell to the 14U Bantams 7-2 at Dix Hills Ice Rink.",
    "link": "",
    "source": "fallback"
   },
@@ -66,8 +76,8 @@
    "iso": "2026-11-08",
    "time": "19:10",
    "date": "November 8, 2026",
-   "title": "14U Beats North Park Hockey (Pala)",
-   "body": "The 14U Bantams beat North Park Hockey (Pala) 6-1 at City Ice Pavilion.",
+   "title": "14U Gets Past North Park Hockey (Pala)",
+   "body": "North Park Hockey (Pala) fell to the 14U Bantams 6-1 at City Ice Pavilion.",
    "link": "/box-score?team=14u&game=6089",
    "source": "lihockey"
   },

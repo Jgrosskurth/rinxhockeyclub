@@ -111,9 +111,10 @@
       "venue": "Away",
       "location": "Parkwood Ice Rink",
       "time": "7:30 AM",
-      "score": "",
-      "result": "",
-      "gameId": "2989471"
+      "score": "8-0",
+      "result": "W",
+      "gameId": "2989471",
+      "scoreSource": "team"
     },
     {
       "date": "Dec 12, 2026",
