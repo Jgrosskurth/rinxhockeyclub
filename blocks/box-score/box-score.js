@@ -1,4 +1,6 @@
-import { TEAMS, tidyTeam, playerName } from '../../scripts/team-feeds.js';
+import {
+  TEAMS, tidyTeam, playerName, sameGame,
+} from '../../scripts/team-feeds.js';
 import { teamLogo, RINX_LOGO } from '../../scripts/team-logos.js';
 
 // Box Score page.
@@ -16,6 +18,8 @@ import { teamLogo, RINX_LOGO } from '../../scripts/team-logos.js';
 //   kept by hand in data/boxscores-league-<team>.json the same way. They are
 //   listed with the team's other league games.
 // Without ?game, lists every box score.
+
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
 const FEED_BASE = 'https://raw.githubusercontent.com/Jgrosskurth/rinxhockeyclub/main/data';
 
@@ -337,13 +341,21 @@ function indexList(games, key, href) {
 function indexHtml(feeds, events) {
   const section = (title, items) => `<section class="bx-section"><h2 class="bx-h2">${esc(title)}</h2>${items ? `<ul class="bx-index">${items}</ul>` : '<p class="bx-none">No box scores posted yet.</p>'}</section>`;
   const lists = Object.keys(TEAMS).map((key) => {
-    // LIHockey's league games plus the ones kept by hand, newest first.
+    // LIHockey's league games plus the ones kept by hand, newest first. A
+    // game in both is listed once, as the team reported it.
+    const byHand = Object.entries(EVENTS)
+      .filter(([, ev]) => ev.team === key && ev.league)
+      .flatMap(([ek, ev]) => (events[ev.feed]?.games || [])
+        .map((g) => ({ ...g, boxHref: `/box-score?event=${ek}&amp;game=${esc(g.id)}` })));
+    const day = (g) => {
+      const [y, m, d] = (g.detail?.isoDate || '').split('-');
+      return { date: y ? `${MONTHS[+m - 1]} ${+d}, ${y}` : '', opponent: g.opponent };
+    };
     const league = [
-      ...(feeds[key]?.games || []).map((g) => ({ ...g, boxHref: `/box-score?team=${key}&amp;game=${esc(g.id)}` })),
-      ...Object.entries(EVENTS)
-        .filter(([, ev]) => ev.team === key && ev.league)
-        .flatMap(([ek, ev]) => (events[ev.feed]?.games || [])
-          .map((g) => ({ ...g, boxHref: `/box-score?event=${ek}&amp;game=${esc(g.id)}` }))),
+      ...(feeds[key]?.games || [])
+        .filter((g) => !byHand.some((h) => sameGame(day(g), day(h))))
+        .map((g) => ({ ...g, boxHref: `/box-score?team=${key}&amp;game=${esc(g.id)}` })),
+      ...byHand,
     ].sort((a, b) => (b.detail?.isoDate || '').localeCompare(a.detail?.isoDate || ''));
     const items = indexList(league, key, (g) => g.boxHref);
     const tournaments = Object.entries(EVENTS)

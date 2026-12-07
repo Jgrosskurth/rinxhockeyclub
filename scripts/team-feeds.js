@@ -608,11 +608,13 @@ const LEAGUE_BOX_SCORES = { '10u': 'boxscores-league-10u.json' };
  */
 export async function loadBoxScores(key) {
   const sources = [];
-  if (TEAMS[key]) {
-    sources.push({ kind: 'league', file: `stats-lihockey-${key}.json`, href: (id) => `/box-score?team=${key}&game=${id}` });
-  }
+  // The team's own league box scores come first, so one the team reported
+  // wins over LI Hockey's for the same game.
   if (LEAGUE_BOX_SCORES[key]) {
     sources.push({ kind: 'league', file: LEAGUE_BOX_SCORES[key], href: (id) => `/box-score?event=league-${key}&game=${id}` });
+  }
+  if (TEAMS[key]) {
+    sources.push({ kind: 'league', file: `stats-lihockey-${key}.json`, href: (id) => `/box-score?team=${key}&game=${id}` });
   }
   Object.entries(TOURNAMENT_BOX_SCORES)
     .filter(([event, ev]) => ev.team === key || event === key)
