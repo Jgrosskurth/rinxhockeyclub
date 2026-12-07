@@ -11,6 +11,10 @@ It also drops the games listed in data/games-not-played.json (GameSheet game
 ids the club says were never played, e.g. 14U's Oct 24 game at Great Neck),
 which GameSheet keeps listing with no score.
 
+And it fills in the score of a GameSheet game that has none yet from a box
+score the team reported (data/boxscores-league-<team>.json), tagged
+"scoreSource": "team", until GameSheet posts the score itself.
+
 Runs in pull-schedule.yml after both pulls. Safe to rerun: earlier fills are
 dropped before matching again.
 """
@@ -74,6 +78,39 @@ def not_played(key):
     return set((read(DATA / 'games-not-played.json') or {}).get(key) or {})
 
 
+def team_scores(key):
+    """Final scores from the league box scores the team reported, as
+    {date, opponent, score, result} with the Rinx score first."""
+    out = []
+    for g in (read(DATA / f'boxscores-league-{key}.json') or {}).get('games') or []:
+        d = g.get('detail') or {}
+        teams = d.get('teams') or []
+        us = next((t for t in teams if 'rinx' in (t.get('name') or '').lower()), None)
+        them = next((t for t in teams if t is not us), None)
+        try:
+            when = datetime.strptime(d['isoDate'], '%Y-%m-%d')
+            a, b = int(us['total']), int(them['total'])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if d.get('status') != 'Final' or not g.get('opponent'):
+            continue
+        out.append({'date': f'{MONTHS[when.month - 1]} {when.day}, {when.year}', 'opponent': g['opponent'],
+                    'score': f'{a}-{b}', 'result': 'W' if a > b else 'L' if a < b else 'T'})
+    return out
+
+
+def fill_scores(key, games):
+    """Give GameSheet games without a score the one the team reported."""
+    reported = team_scores(key)
+    for g in games:
+        if g.get('source') == 'lihockey' or SCORE.match(str(g.get('score') or '').replace(' ', '')):
+            continue
+        hit = next((r for r in reported if same_game(g, r)), None)
+        if hit:
+            g.update(score=hit['score'], result=hit['result'], scoreSource='team')
+            print(f"[{key}] score for {g.get('date')} vs {g.get('opponent')} from the team: {hit['score']} {hit['result']}")
+
+
 def fill(key):
     path = DATA / f'schedule-{key}.json'
     schedule = read(path)
@@ -85,6 +122,7 @@ def fill(key):
         if str(g.get('gameId')) in drop:
             print(f"[{key}] dropped {g.get('date')} vs {g.get('opponent')} (not played)")
     schedule['games'] = [g for g in schedule.get('games') or [] if str(g.get('gameId')) not in drop]
+    fill_scores(key, schedule['games'])
     lihockey = read(DATA / f'stats-lihockey-{key}.json')
     if not isinstance(lihockey, dict):
         print(f'[{key}] LI Hockey feed missing, no fill', file=sys.stderr)

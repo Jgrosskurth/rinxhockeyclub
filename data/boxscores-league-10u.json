@@ -133,6 +133,193 @@
     "stars": [],
     "note": "Goals and saves reported by the team; assists and penalties weren’t recorded. LIHockey.com doesn’t list this game, so it isn’t in the season stats."
    }
+  },
+  {
+   "id": "2026-12-06-great-neck-bruins",
+   "url": "",
+   "date": "Dec 6, 2026",
+   "opponent": "Great Neck Bruins (Marsella)",
+   "detail": {
+    "league": "LIAHL · 10U Silver",
+    "info": [
+     "LIAHL · 10U Silver",
+     "Regular Season",
+     "Sunday, December 6 · 7:30 AM"
+    ],
+    "status": "Final",
+    "dateLong": "Sunday, December 6, 2026",
+    "isoDate": "2026-12-06",
+    "time": "7:30 AM",
+    "venue": "Parkwood Ice Rink",
+    "periodLabels": [],
+    "teams": [
+     {
+      "name": "Rinx",
+      "total": "8",
+      "periods": [],
+      "skaters": [
+       {
+        "number": "75",
+        "name": "Matthew Grosskurth",
+        "g": "3",
+        "a": "",
+        "pts": "3",
+        "pim": "",
+        "badge": "Hat trick"
+       },
+       {
+        "number": "98",
+        "name": "Aiden Brown",
+        "g": "2",
+        "a": "",
+        "pts": "2",
+        "pim": ""
+       },
+       {
+        "number": "28",
+        "name": "Stephen Kull",
+        "g": "1",
+        "a": "",
+        "pts": "1",
+        "pim": ""
+       },
+       {
+        "number": "3",
+        "name": "Ryan Christman",
+        "g": "1",
+        "a": "",
+        "pts": "1",
+        "pim": ""
+       },
+       {
+        "number": "21",
+        "name": "Tristen Pajak",
+        "g": "1",
+        "a": "",
+        "pts": "1",
+        "pim": ""
+       }
+      ],
+      "goalies": [],
+      "totals": {
+       "g": "8",
+       "a": "",
+       "pts": "8",
+       "pim": ""
+      }
+     },
+     {
+      "name": "Great Neck Bruins 10U Marsella",
+      "total": "0",
+      "periods": [],
+      "skaters": [],
+      "goalies": []
+     }
+    ],
+    "leaders": [],
+    "stars": [],
+    "goals": [
+     {
+      "period": "",
+      "time": "",
+      "tags": [
+       "GWG"
+      ],
+      "team": "Rinx",
+      "scorer": {
+       "number": "98",
+       "name": "Aiden Brown",
+       "count": "1"
+      },
+      "assists": []
+     },
+     {
+      "period": "",
+      "time": "",
+      "tags": [],
+      "team": "Rinx",
+      "scorer": {
+       "number": "75",
+       "name": "Matthew Grosskurth",
+       "count": "1"
+      },
+      "assists": []
+     },
+     {
+      "period": "",
+      "time": "",
+      "tags": [],
+      "team": "Rinx",
+      "scorer": {
+       "number": "28",
+       "name": "Stephen Kull",
+       "count": "1"
+      },
+      "assists": []
+     },
+     {
+      "period": "",
+      "time": "",
+      "tags": [],
+      "team": "Rinx",
+      "scorer": {
+       "number": "75",
+       "name": "Matthew Grosskurth",
+       "count": "2"
+      },
+      "assists": []
+     },
+     {
+      "period": "",
+      "time": "",
+      "tags": [],
+      "team": "Rinx",
+      "scorer": {
+       "number": "75",
+       "name": "Matthew Grosskurth",
+       "count": "3"
+      },
+      "assists": []
+     },
+     {
+      "period": "",
+      "time": "",
+      "tags": [],
+      "team": "Rinx",
+      "scorer": {
+       "number": "98",
+       "name": "Aiden Brown",
+       "count": "2"
+      },
+      "assists": []
+     },
+     {
+      "period": "",
+      "time": "",
+      "tags": [],
+      "team": "Rinx",
+      "scorer": {
+       "number": "3",
+       "name": "Ryan Christman",
+       "count": "1"
+      },
+      "assists": []
+     },
+     {
+      "period": "",
+      "time": "",
+      "tags": [],
+      "team": "Rinx",
+      "scorer": {
+       "number": "21",
+       "name": "Tristen Pajak",
+       "count": "1"
+      },
+      "assists": []
+     }
+    ],
+    "note": "Goals reported by the team, in the order they were scored; assists, penalties and saves weren’t recorded. LIHockey.com hadn’t posted this game yet, so it isn’t in the season stats."
+   }
   }
  ]
 }
