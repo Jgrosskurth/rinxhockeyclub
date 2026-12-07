@@ -264,6 +264,16 @@
       "ot": false,
       "type": "Regular Season",
       "gameId": "3186101"
+    },
+    {
+      "date": "Dec 6, 2026",
+      "visitor": "NYH0044-007 PECONIC WILDCATS-14U-DIAZ",
+      "home": "NYH0123-005 NYC CYCLONES 14U GULBRANSON",
+      "visitorScore": 4,
+      "homeScore": 4,
+      "ot": false,
+      "type": "Regular Season",
+      "gameId": "3185173"
     }
   ]
 }

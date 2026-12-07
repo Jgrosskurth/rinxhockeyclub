@@ -23,6 +23,21 @@
     },
     {
       "rank": "2",
+      "team": "NYH0044-007 PECONIC WILDCATS-14U-DIAZ",
+      "gp": "12",
+      "w": "4",
+      "l": "7",
+      "t": "1",
+      "otl": "0",
+      "pts": "9",
+      "gf": "45",
+      "ga": "64",
+      "diff": "-19",
+      "streak": "Tied 1",
+      "ours": false
+    },
+    {
+      "rank": "3",
       "team": "TB NYH0041-005 Great Neck Bruins 14U Bowden",
       "gp": "4",
       "w": "4",
@@ -37,7 +52,7 @@
       "ours": false
     },
     {
-      "rank": "3",
+      "rank": "4",
       "team": "NYH4033-014 North Park 14U -Pala",
       "gp": "8",
       "w": "4",
@@ -49,21 +64,6 @@
       "ga": "31",
       "diff": "-2",
       "streak": "Won 1",
-      "ours": false
-    },
-    {
-      "rank": "4",
-      "team": "NYH0044-007 PECONIC WILDCATS-14U-DIAZ",
-      "gp": "11",
-      "w": "4",
-      "l": "7",
-      "t": "0",
-      "otl": "0",
-      "pts": "8",
-      "gf": "41",
-      "ga": "60",
-      "diff": "-19",
-      "streak": "Lost 1",
       "ours": false
     },
     {
@@ -99,16 +99,16 @@
     {
       "rank": "7",
       "team": "NYH0123-005 NYC CYCLONES 14U GULBRANSON",
-      "gp": "2",
+      "gp": "3",
       "w": "1",
       "l": "1",
-      "t": "0",
+      "t": "1",
       "otl": "0",
-      "pts": "2",
-      "gf": "9",
-      "ga": "5",
+      "pts": "3",
+      "gf": "13",
+      "ga": "9",
       "diff": "+4",
-      "streak": "Won 1",
+      "streak": "Tied 1",
       "ours": false
     },
     {
