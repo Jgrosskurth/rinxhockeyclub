@@ -62,6 +62,15 @@ if (!res.ok) {
   process.exit(1);
 }
 const items = await res.json();
+// What Apify sent back, per account (newest post date), plus any errors it
+// reported instead of posts (private account, not found, rate limited, ...).
+ACCOUNTS.forEach((a) => {
+  const mine = items.filter((m) => m.ownerUsername === a);
+  const newest = mine.map((m) => m.timestamp).sort().pop() || 'none';
+  console.log(`${a}: ${mine.length} posts from Apify, newest ${newest}`);
+});
+items.filter((m) => m.error || m.errorDescription)
+  .forEach((m) => console.log(`Apify: ${m.url || m.inputUrl || ''} ${m.error || ''} ${m.errorDescription || ''}`.trim()));
 
 // Newest posts first, then thumbnails for just the ones we keep.
 const candidates = items
