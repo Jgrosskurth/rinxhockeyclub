@@ -52,6 +52,8 @@ def crawl(urls):
         # page's scripts, and the adaptive crawler sometimes skips them
         # (from Dec 2026 it returned pages with only the menus).
         'crawlerType': 'playwright:firefox',
+        # and time for that table to arrive before the page is read
+        'dynamicContentWaitSecs': 25,
         'maxCrawlDepth': 0,
         'maxCrawlPages': len(urls),
         'proxyConfiguration': {'useApifyProxy': True},
