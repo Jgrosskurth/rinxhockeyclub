@@ -9,7 +9,7 @@
    "time": "5:00 PM",
    "opponent": "Peconic Wildcats (Minor) 14U",
    "type": "League",
-   "rink": "",
+   "rink": "Peconic Ice Rinks",
    "result": "W",
    "score": "8-3",
    "mhrGame": "10026742",
@@ -75,7 +75,7 @@
    "time": "4:45 PM",
    "opponent": "Peconic Wildcats (Minor) 14U",
    "type": "League",
-   "rink": "",
+   "rink": "The Rinx at Hauppauge",
    "result": "W",
    "score": "7-1",
    "mhrGame": "10063701",
@@ -124,7 +124,172 @@
    "score": "14-0",
    "mhrGame": "10118469",
    "mhrTeam": "18040"
+  },
+  {
+   "date": "Oct 24, 2026",
+   "time": "6:30 PM",
+   "opponent": "Great Neck Bruins 14U",
+   "type": "League",
+   "rink": "Andrew Stergiopoulos Ice Rink",
+   "result": "W",
+   "score": "3-1",
+   "mhrGame": "10129997",
+   "mhrTeam": "24787"
+  },
+  {
+   "date": "Oct 31, 2026",
+   "time": "2:05 PM",
+   "opponent": "Nassau County Lions 13U",
+   "type": "Exhibition",
+   "rink": "The Rinx at Hauppauge",
+   "result": "W",
+   "score": "6-2",
+   "mhrGame": "10130002",
+   "mhrTeam": "20624"
+  },
+  {
+   "date": "Nov 7, 2026",
+   "time": "3:05 PM",
+   "opponent": "New York City Cyclones 14U",
+   "type": "Exhibition",
+   "rink": "The Rinx at Hauppauge",
+   "result": "W",
+   "score": "17-0",
+   "mhrGame": "10150009",
+   "mhrTeam": "37526"
+  },
+  {
+   "date": "Nov 8, 2026",
+   "time": "7:10 PM",
+   "opponent": "North Park 14U",
+   "type": "League",
+   "rink": "",
+   "result": "W",
+   "score": "6-1",
+   "mhrGame": "10152702",
+   "mhrTeam": "4577"
+  },
+  {
+   "date": "Nov 14, 2026",
+   "time": "12:20 PM",
+   "opponent": "Dix Hills Hawks 14U",
+   "type": "League",
+   "rink": "",
+   "result": "W",
+   "score": "7-2",
+   "mhrGame": "10173361",
+   "mhrTeam": "2857"
+  },
+  {
+   "date": "Nov 15, 2026",
+   "time": "2:00 PM",
+   "opponent": "Nassau County Lions 13U",
+   "type": "Exhibition",
+   "rink": "",
+   "result": "W",
+   "score": "4-1",
+   "mhrGame": "10174807",
+   "mhrTeam": "20624"
+  },
+  {
+   "date": "Nov 20, 2026",
+   "time": "2:30 PM",
+   "opponent": "Holy Name Stars (Indep) 13U",
+   "type": "Tournament",
+   "rink": "Lossone Rink",
+   "result": "L",
+   "score": "1-3",
+   "mhrGame": "10210300",
+   "mhrTeam": "39777"
+  },
+  {
+   "date": "Nov 21, 2026",
+   "time": "11:40 AM",
+   "opponent": "Western Mass Wizards 14U",
+   "type": "Exhibition",
+   "rink": "Smead Ice Arena",
+   "result": "L",
+   "score": "1-5",
+   "mhrGame": "10191196",
+   "mhrTeam": "18177"
+  },
+  {
+   "date": "Nov 27, 2026",
+   "time": "12:30 PM",
+   "opponent": "Montclair Blues (Blue) 14U",
+   "type": "Tournament",
+   "rink": "Westchester Skating Academy",
+   "result": "L",
+   "score": "2-4",
+   "mhrGame": "10210298",
+   "mhrTeam": "2408"
+  },
+  {
+   "date": "Nov 27, 2026",
+   "time": "6:00 PM",
+   "opponent": "Westchester Vipers 14U",
+   "type": "Tournament",
+   "rink": "Westchester Skating Academy",
+   "result": "W",
+   "score": "7-3",
+   "mhrGame": "10210057",
+   "mhrTeam": "37529"
+  },
+  {
+   "date": "Nov 28, 2026",
+   "time": "12:30 PM",
+   "opponent": "Greenwich Skate Club 13U",
+   "type": "Tournament",
+   "rink": "Westchester Skating Academy",
+   "result": "W",
+   "score": "6-3",
+   "mhrGame": "10210594",
+   "mhrTeam": "37392"
+  },
+  {
+   "date": "Nov 28, 2026",
+   "time": "6:00 PM",
+   "opponent": "Greenwich Skate Club 13U",
+   "type": "Tournament",
+   "rink": "Westchester Skating Academy",
+   "result": "W",
+   "score": "5-2",
+   "mhrGame": "10210692",
+   "mhrTeam": "37392"
+  },
+  {
+   "date": "Nov 29, 2026",
+   "time": "10:30 AM",
+   "opponent": "Westchester Vipers 14U",
+   "type": "Tournament",
+   "rink": "Westchester Skating Academy",
+   "result": "W",
+   "score": "6-1",
+   "mhrGame": "10210888",
+   "mhrTeam": "37529"
+  },
+  {
+   "date": "Dec 5, 2026",
+   "time": "8:30 AM",
+   "opponent": "Montclair Blues 13U",
+   "type": "Exhibition",
+   "rink": "Montclair State University Ice Arena",
+   "result": "L",
+   "score": "1-7",
+   "mhrGame": "10228848",
+   "mhrTeam": "18655"
+  },
+  {
+   "date": "Dec 6, 2026",
+   "time": "5:45 PM",
+   "opponent": "Greenwich Cardinals 14U",
+   "type": "Exhibition",
+   "rink": "Dorothy Hamill Skating Rink",
+   "result": "W",
+   "score": "13-0",
+   "mhrGame": "10234885",
+   "mhrTeam": "3170"
   }
  ],
- "updated": "2026-10-26T20:06:58+00:00"
+ "updated": "2026-12-08T17:53:07+00:00"
 }

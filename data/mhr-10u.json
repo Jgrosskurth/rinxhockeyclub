@@ -115,6 +115,17 @@
    "mhrTeam": "30253"
   },
   {
+   "date": "Oct 24, 2026",
+   "time": "4:00 PM",
+   "opponent": "North Park (Mauro) 10U",
+   "type": "League",
+   "rink": "Port Washington Skating Center",
+   "result": "W",
+   "score": "18-0",
+   "mhrGame": "10112671",
+   "mhrTeam": "19140"
+  },
+  {
    "date": "Oct 25, 2026",
    "time": "7:30 AM",
    "opponent": "Greater New York Stars 10U",
@@ -124,7 +135,84 @@
    "score": "12-2",
    "mhrGame": "10113105",
    "mhrTeam": "34398"
+  },
+  {
+   "date": "Oct 31, 2026",
+   "time": "2:00 PM",
+   "opponent": "PAL Sound Tigers 10U",
+   "type": "Exhibition",
+   "rink": "The Rinx at Hauppauge",
+   "result": "L",
+   "score": "1-6",
+   "mhrGame": "10144260",
+   "mhrTeam": "28722"
+  },
+  {
+   "date": "Nov 8, 2026",
+   "time": "8:15 AM",
+   "opponent": "Beaver Dam WSC 10U",
+   "type": "Exhibition",
+   "rink": "Beaver Dam Winter Sports Club",
+   "result": "W",
+   "score": "6-2",
+   "mhrGame": "10147535",
+   "mhrTeam": "23677"
+  },
+  {
+   "date": "Nov 15, 2026",
+   "time": "10:00 AM",
+   "opponent": "Peconic Wildcats (Minor) 10U",
+   "type": "League",
+   "rink": "The Rinx at Hauppauge",
+   "result": "L",
+   "score": "1-2",
+   "mhrGame": "10173370",
+   "mhrTeam": "30254"
+  },
+  {
+   "date": "Nov 21, 2026",
+   "time": "2:11 PM",
+   "opponent": "North Park (Lewis) 9U",
+   "type": "League",
+   "rink": "The Rinx at Hauppauge",
+   "result": "W",
+   "score": "10-0",
+   "mhrGame": "10191859",
+   "mhrTeam": "39976"
+  },
+  {
+   "date": "Nov 28, 2026",
+   "time": "2:10 PM",
+   "opponent": "Long Island Kings (Arceri) 10U",
+   "type": "Exhibition",
+   "rink": "Superior Ice Rink",
+   "result": "W",
+   "score": "9-1",
+   "mhrGame": "10210825",
+   "mhrTeam": "15300"
+  },
+  {
+   "date": "Nov 29, 2026",
+   "time": "3:05 PM",
+   "opponent": "New York Islanders 10U Girls",
+   "type": "League",
+   "rink": "Northwell Health Ice Center",
+   "result": "W",
+   "score": "13-0",
+   "mhrGame": "10211897",
+   "mhrTeam": "30162"
+  },
+  {
+   "date": "Dec 5, 2026",
+   "time": "2:11 PM",
+   "opponent": "New York Islanders 10U Girls",
+   "type": "League",
+   "rink": "The Rinx at Hauppauge",
+   "result": "W",
+   "score": "7-0",
+   "mhrGame": "10229731",
+   "mhrTeam": "30162"
   }
  ],
- "updated": "2026-10-26T20:02:41+00:00"
+ "updated": "2026-12-08T17:53:07+00:00"
 }
