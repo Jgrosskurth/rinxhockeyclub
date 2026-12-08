@@ -65,8 +65,18 @@ def crawl(urls):
         data=json.dumps(body).encode(),
         headers={'Content-Type': 'application/json', 'Authorization': f'Bearer {token}'},
         method='POST')
-    with urllib.request.urlopen(req, timeout=300) as resp:
-        items = json.loads(resp.read())
+    try:
+        with urllib.request.urlopen(req, timeout=300) as resp:
+            items = json.loads(resp.read())
+    except urllib.error.HTTPError as err:
+        # Apify says why: 401 user-or-token-not-found means the APIFY_TOKEN
+        # secret is invalid; 403 usually means the plan's usage limit is reached.
+        try:
+            why = json.loads(err.read()).get('error') or {}
+            print(f"[mhr] Apify error {err.code}: {why.get('type')}: {why.get('message')}")
+        except ValueError:
+            pass
+        raise
     pages = {}
     for it in items:
         crawl_info = it.get('crawl') or {}
