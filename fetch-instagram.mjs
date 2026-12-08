@@ -54,7 +54,13 @@ const res = await fetch(
     }),
   },
 );
-if (!res.ok) { console.error(`Apify error ${res.status}`); process.exit(1); }
+if (!res.ok) {
+  // Apify says why ({ error: { type, message } }): e.g. 401 user-or-token-not-found
+  // (the APIFY_TOKEN secret is invalid) or 403 when the plan's usage limit is reached.
+  const why = await res.json().then((j) => j.error && `${j.error.type}: ${j.error.message}`).catch(() => '');
+  console.error(`Apify error ${res.status}${why ? ` (${why})` : ''}`);
+  process.exit(1);
+}
 const items = await res.json();
 
 // Newest posts first, then thumbnails for just the ones we keep.
