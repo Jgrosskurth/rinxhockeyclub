@@ -3,8 +3,8 @@
 // shown on other sites), merges, sorts, writes ig/feed.json. The homepage
 // Instagram block (blocks/instagram) shows the thumbnails, each linking to the
 // post on Instagram.
-// Run: APIFY_TOKEN=... node fetch-instagram.mjs   (needs ImageMagick's `convert`,
-// preinstalled on GitHub's ubuntu runners)
+// Run: APIFY_TOKEN=... node fetch-instagram.mjs   (needs ImageMagick's `convert`;
+// the workflow installs it)
 import {
   mkdir, writeFile, readFile, readdir, rm, access,
 } from 'node:fs/promises';
@@ -21,6 +21,11 @@ const ACTOR = 'apify~instagram-scraper';
 const THUMB = 480; // square, shown at up to ~360px wide
 
 if (!TOKEN) { console.error('APIFY_TOKEN not set'); process.exit(1); }
+// Without ImageMagick every new post would be skipped and the feed would shrink.
+await run('convert', ['-version']).catch(() => {
+  console.error('ImageMagick `convert` not found, keeping the current feed');
+  process.exit(1);
+});
 await mkdir(OUT, { recursive: true });
 
 // Only download images from Instagram's CDN hosts.
