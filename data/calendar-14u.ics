@@ -150,6 +150,17 @@ DESCRIPTION:Exhibition\nFinal: W 14-0\nSchedule: https://www.rinxhockeyclub
 URL:https://www.rinxhockeyclub.com/schedule-14u
 END:VEVENT
 BEGIN:VEVENT
+UID:gamesheet-sheet-14u-20261024-great-neck-bruins-14u@rinxhockeyclub.com
+DTSTAMP:20261024T183000Z
+DTSTART;TZID=America/New_York:20261024T183000
+DTEND;TZID=America/New_York:20261024T200000
+SUMMARY:Rinx 14U at Great Neck Bruins (W 3-1)
+LOCATION:Andrew Stergiopoulos Ice Rink
+DESCRIPTION:League\nFinal: W 3-1\nSchedule: https://www.rinxhockeyclub.com/
+ schedule-14u
+URL:https://www.rinxhockeyclub.com/schedule-14u
+END:VEVENT
+BEGIN:VEVENT
 UID:gamesheet-sheet-14u-20261031-nassau-county-lions-13uaa@rinxhockeyclub.c
  om
 DTSTAMP:20261031T140500Z
@@ -192,6 +203,121 @@ SUMMARY:Rinx 14U at DIX HILL Hawks (Karbot) (W 7-2)
 LOCATION:Dix Hills Ice Rink\, Dix Hills\, NY
 DESCRIPTION:LIAHL · 14U Gold\nFinal: W 7-2\nSchedule: https://www.rinxhock
  eyclub.com/schedule-14u
+URL:https://www.rinxhockeyclub.com/schedule-14u
+END:VEVENT
+BEGIN:VEVENT
+UID:gamesheet-sheet-14u-20261115-nassau-county-lions-13u@rinxhockeyclub.com
+DTSTAMP:20261115T140000Z
+DTSTART;TZID=America/New_York:20261115T140000
+DTEND;TZID=America/New_York:20261115T153000
+SUMMARY:Rinx 14U at Nassau County Lions · Exhibition (W 4-1)
+LOCATION:
+DESCRIPTION:Exhibition\nFinal: W 4-1\nSchedule: https://www.rinxhockeyclub.
+ com/schedule-14u
+URL:https://www.rinxhockeyclub.com/schedule-14u
+END:VEVENT
+BEGIN:VEVENT
+UID:gamesheet-sheet-14u-20261120-holy-name-stars-indep-13u@rinxhockeyclub.c
+ om
+DTSTAMP:20261120T143000Z
+DTSTART;TZID=America/New_York:20261120T143000
+DTEND;TZID=America/New_York:20261120T160000
+SUMMARY:Rinx 14U at Holy Name Stars (Indep) · Tournament (L 1-3)
+LOCATION:Lossone Rink
+DESCRIPTION:Tournament\nFinal: L 1-3\nSchedule: https://www.rinxhockeyclub.
+ com/schedule-14u
+URL:https://www.rinxhockeyclub.com/schedule-14u
+END:VEVENT
+BEGIN:VEVENT
+UID:gamesheet-sheet-14u-20261121-western-mass-wizards-14u@rinxhockeyclub.co
+ m
+DTSTAMP:20261121T114000Z
+DTSTART;TZID=America/New_York:20261121T114000
+DTEND;TZID=America/New_York:20261121T131000
+SUMMARY:Rinx 14U at Western Mass Wizards · Exhibition (L 1-5)
+LOCATION:Smead Ice Arena
+DESCRIPTION:Exhibition\nFinal: L 1-5\nSchedule: https://www.rinxhockeyclub.
+ com/schedule-14u
+URL:https://www.rinxhockeyclub.com/schedule-14u
+END:VEVENT
+BEGIN:VEVENT
+UID:gamesheet-sheet-14u-20261127-montclair-blues-blue-14u@rinxhockeyclub.co
+ m
+DTSTAMP:20261127T123000Z
+DTSTART;TZID=America/New_York:20261127T123000
+DTEND;TZID=America/New_York:20261127T140000
+SUMMARY:Rinx 14U at Montclair Blues (Blue) · Tournament (L 2-4)
+LOCATION:Westchester Skating Academy
+DESCRIPTION:Tournament\nFinal: L 2-4\nSchedule: https://www.rinxhockeyclub.
+ com/schedule-14u
+URL:https://www.rinxhockeyclub.com/schedule-14u
+END:VEVENT
+BEGIN:VEVENT
+UID:gamesheet-sheet-14u-20261127-westchester-vipers-14u@rinxhockeyclub.com
+DTSTAMP:20261127T180000Z
+DTSTART;TZID=America/New_York:20261127T180000
+DTEND;TZID=America/New_York:20261127T193000
+SUMMARY:Rinx 14U at Westchester Vipers · Tournament (W 7-3)
+LOCATION:Westchester Skating Academy
+DESCRIPTION:Tournament\nFinal: W 7-3\nSchedule: https://www.rinxhockeyclub.
+ com/schedule-14u
+URL:https://www.rinxhockeyclub.com/schedule-14u
+END:VEVENT
+BEGIN:VEVENT
+UID:gamesheet-sheet-14u-20261128-greenwich-skate-club-13u@rinxhockeyclub.co
+ m
+DTSTAMP:20261128T123000Z
+DTSTART;TZID=America/New_York:20261128T123000
+DTEND;TZID=America/New_York:20261128T140000
+SUMMARY:Rinx 14U at Greenwich Skate Club · Tournament (W 6-3)
+LOCATION:Westchester Skating Academy
+DESCRIPTION:Tournament\nFinal: W 6-3\nSchedule: https://www.rinxhockeyclub.
+ com/schedule-14u
+URL:https://www.rinxhockeyclub.com/schedule-14u
+END:VEVENT
+BEGIN:VEVENT
+UID:gamesheet-sheet-14u-20261128-greenwich-skate-club-13u@rinxhockeyclub.co
+ m
+DTSTAMP:20261128T180000Z
+DTSTART;TZID=America/New_York:20261128T180000
+DTEND;TZID=America/New_York:20261128T193000
+SUMMARY:Rinx 14U at Greenwich Skate Club · Tournament (W 5-2)
+LOCATION:Westchester Skating Academy
+DESCRIPTION:Tournament\nFinal: W 5-2\nSchedule: https://www.rinxhockeyclub.
+ com/schedule-14u
+URL:https://www.rinxhockeyclub.com/schedule-14u
+END:VEVENT
+BEGIN:VEVENT
+UID:gamesheet-sheet-14u-20261129-westchester-vipers-14u@rinxhockeyclub.com
+DTSTAMP:20261129T103000Z
+DTSTART;TZID=America/New_York:20261129T103000
+DTEND;TZID=America/New_York:20261129T120000
+SUMMARY:Rinx 14U at Westchester Vipers · Tournament (W 6-1)
+LOCATION:Westchester Skating Academy
+DESCRIPTION:Tournament\nFinal: W 6-1\nSchedule: https://www.rinxhockeyclub.
+ com/schedule-14u
+URL:https://www.rinxhockeyclub.com/schedule-14u
+END:VEVENT
+BEGIN:VEVENT
+UID:gamesheet-sheet-14u-20261205-montclair-blues-13u@rinxhockeyclub.com
+DTSTAMP:20261205T083000Z
+DTSTART;TZID=America/New_York:20261205T083000
+DTEND;TZID=America/New_York:20261205T100000
+SUMMARY:Rinx 14U at Montclair Blues · Exhibition (L 1-7)
+LOCATION:Montclair State University Ice Arena
+DESCRIPTION:Exhibition\nFinal: L 1-7\nSchedule: https://www.rinxhockeyclub.
+ com/schedule-14u
+URL:https://www.rinxhockeyclub.com/schedule-14u
+END:VEVENT
+BEGIN:VEVENT
+UID:gamesheet-sheet-14u-20261206-greenwich-cardinals-14u@rinxhockeyclub.com
+DTSTAMP:20261206T174500Z
+DTSTART;TZID=America/New_York:20261206T174500
+DTEND;TZID=America/New_York:20261206T191500
+SUMMARY:Rinx 14U at Greenwich Cardinals · Exhibition (W 13-0)
+LOCATION:Dorothy Hamill Skating Rink
+DESCRIPTION:Exhibition\nFinal: W 13-0\nSchedule: https://www.rinxhockeyclub
+ .com/schedule-14u
 URL:https://www.rinxhockeyclub.com/schedule-14u
 END:VEVENT
 BEGIN:VEVENT
