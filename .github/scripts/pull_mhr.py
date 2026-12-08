@@ -48,7 +48,10 @@ def crawl(urls):
         sys.exit('APIFY_TOKEN not set')
     body = {
         'startUrls': [{'url': u} for u in urls],
-        'crawlerType': 'playwright:adaptive',
+        # A real browser every time: the games table is filled in by the
+        # page's scripts, and the adaptive crawler sometimes skips them
+        # (from Dec 2026 it returned pages with only the menus).
+        'crawlerType': 'playwright:firefox',
         'maxCrawlDepth': 0,
         'maxCrawlPages': len(urls),
         'proxyConfiguration': {'useApifyProxy': True},
