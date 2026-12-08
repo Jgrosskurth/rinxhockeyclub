@@ -4,10 +4,13 @@ Each card says something specific about its game:
 - League games: LI Hockey's recap headline and the recap's opening lines,
   shortened, with LI Hockey's long team names cut down ("Rinx Hockey 10U
   Silver – O'Donoghue" -> "Rinx 10U", "LI Sharks 10U Silver – Davis" -> "LI Sharks").
-- Tournament games: written from the GameSheet box score (who scored, the
-  winning goalie, where the game fell in the tournament).
-- Anything else (no recap yet, exhibitions): a short line from the score,
-  with wording rotated so neighbouring cards differ.
+- Every other game is written by news_story.py: an opening line themed on
+  the opponent, then the box score's standout performances (hat tricks, the
+  game-winner, playmakers, a big period, shots, the goalie), plus the league
+  record and winning streak for league games. That covers LI Hockey games
+  without a recap, the team's own league and exhibition box scores
+  (data/boxscores-league-<team>.json, data/boxscores-exhibition-<team>.json),
+  tournament games from GameSheet, and score-only games from the schedules.
 
 Every game appears once, even when GameSheet and LI Hockey both list it, and
 cards carry the game's date and start time so the homepage can order them by
@@ -22,6 +25,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_calendars import DATA, same_game, tidy_team  # noqa: E402
+from news_story import register, story, write  # noqa: E402
 
 TEAMS = {
     '10u': {'age': '10U', 'label': '10U Squirts', 'coach': "O['’]Donoghue",
@@ -34,6 +38,8 @@ NAMES = {'Donald Pierre Canel': 'DJ Pierre Canel', 'Stephen Kull': 'Stevie Kull'
 MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August',
           'September', 'October', 'November', 'December']
 SCORE = re.compile(r'^(\d+)-(\d+)$')
+NUMBER_WORDS = {3: 'three', 4: 'four', 5: 'five', 6: 'six', 7: 'seven', 8: 'eight', 9: 'nine', 10: 'ten',
+                11: 'eleven', 12: 'twelve'}
 TIME = re.compile(r'(\d{1,2}):(\d{2})\s*([AP])M', re.I)
 
 
@@ -103,17 +109,7 @@ def title_with_age(title, team):
     return re.sub(r'\bRinx\b', f"Rinx {team['age']}", title, count=1)
 
 
-# ---------- fallback copy (no recap, no box score) ----------
-FALLBACK = {
-    'win': [('{age} Beats {opp}', 'The {label} beat {opp} {score} {where}.'),
-            ('{age} Gets Past {opp}', '{opp} fell to the {label} {score} {where}.'),
-            ('{age} Wins {score} Over {opp}', 'A {score} win for the {label} over {opp} {where}.')],
-    'tie': [('{age} Ties {opp}', 'The {label} and {opp} skated to a {score} tie {where}.')],
-    'loss': [('{age} Falls to {opp}', '{opp} beat the {label} {score} {where}.'),
-             ('{age} Drops a Game to {opp}', 'The {label} came up short against {opp}, {score}, {where}.')],
-}
-
-
+# ---------- copy written here (no LI Hockey recap) ----------
 def where(game):
     loc = (game.get('location') or '').strip()
     if re.search(r'\brinx\b', loc, re.I):
@@ -121,131 +117,98 @@ def where(game):
     return f'at {loc}' if loc else ('at home' if game.get('venue') == 'Home' else 'on the road')
 
 
-def fallback_card(game, team, n):
+def fallback_card(game, team, record=''):
+    """Score-only copy (no box score)."""
     m = SCORE.match(str(game.get('score') or '').replace(' ', ''))
-    us, them = int(m[1]), int(m[2])
-    kind = {'W': 'win', 'T': 'tie'}.get(game['result'], 'loss')
-    title, body = FALLBACK[kind][n % len(FALLBACK[kind])]
-    score = f'{max(us, them)}-{min(us, them)}'
-    fill = {'age': team['age'], 'label': team['label'], 'opp': tidy_team(game['opponent']),
-            'score': score, 'where': where(game)}
-    body = body.format(**fill)
-    return title.format(**fill), body[0].upper() + body[1:]
+    a, b = int(m[1]), int(m[2])
+    # Schedules give the Rinx score first; make sure the result agrees.
+    us, them = (max(a, b), min(a, b)) if game['result'] == 'W' else (min(a, b), max(a, b))
+    if game['result'] == 'T':
+        us, them = a, b
+    opp = tidy_team(game['opponent'])
+    seed = f"{sheet_iso(game.get('date', '')) or game.get('date', '')}|{opp}"
+    return write(team, us, them, game['opponent'], opp, seed, where(game), record=record,
+                 iso=sheet_iso(game.get('date', '')))
 
 
-# ---------- tournament copy, from the GameSheet box score ----------
-GOALS = {2: 'twice', 3: 'a hat trick', 4: 'four goals', 5: 'five goals'}
-COUNT = {3: 'three', 4: 'four', 5: 'five', 6: 'six', 7: 'seven', 8: 'eight', 9: 'nine', 10: 'ten'}
+def league_record(key, iso):
+    """'The win lifts ... ' sentence from the team's league schedule: the
+    record through this game and the winning streak it extends."""
+    games = []
+    for g in read(f'schedule-{key}.json').get('games', []):
+        day = sheet_iso(g.get('date', ''))
+        if day and g.get('result') in ('W', 'L', 'T'):
+            games.append((day, g['result']))
+    games.sort()
+    upto = [r for d, r in games if d <= iso]
+    if not upto or not any(d == iso for d, _ in games):
+        return ''
+    w, l, t = upto.count('W'), upto.count('L'), upto.count('T')
+    streak = 0
+    for r in reversed(upto):
+        if r != 'W':
+            break
+        streak += 1
+    rec = f"{w}-{l}{f'-{t}' if t else ''}"
+    if upto[-1] != 'W':
+        return ''
+    if streak >= 3:
+        return f"That's {NUMBER_WORDS.get(streak, streak)} straight league wins, and a {rec} record."
+    return f'The win moves Rinx to {rec} in league play.'
 
 
-def last(name):
-    return name.split()[-1]
+def sides(detail):
+    rinx = next(t for t in detail['teams'] if 'rinx' in t['name'].lower())
+    return rinx, next(t for t in detail['teams'] if t is not rinx)
 
 
-def scoring(rinx, them):
-    """From Rinx's side of a box score: (multi-goal skaters, who-scored clause,
-    goalie clause, winning goalie). Clauses are '' when the box score lacks them."""
-    multi = sorted((p for p in rinx['skaters'] if int(p['g'] or 0) >= 2), key=lambda p: -int(p['g']))
-    scorers = [p for p in rinx['skaters'] if int(p['g'] or 0) > 0]
-    if multi:
-        groups = {}
-        for p in multi:
-            groups.setdefault(int(p['g']), []).append(p['name'])
-        parts = []
-        for g, names in sorted(groups.items(), reverse=True):
-            who = ' and '.join(names) if len(names) <= 2 else ', '.join(names[:-1]) + f' and {names[-1]}'
-            verb = 'had' if g == 3 else 'scored'
-            parts.append(f"{who} {'each ' if len(names) > 1 else ''}{verb} {GOALS.get(g, f'{g} goals')}")
-        lead = ' and '.join(parts)
-    elif scorers:
-        lead = f'{COUNT.get(len(scorers), len(scorers))} different players scored' if len(scorers) > 2 else f"{' and '.join(p['name'] for p in scorers)} scored"
-    else:
-        lead = ''
-    winner = next((g for g in rinx['goalies'] if g.get('wl') == 'W'), None)
-    if winner and them == 0:
-        goalie = f"{winner['name']} posted the shutout"
-    elif winner and winner.get('sv'):
-        goalie = f"{winner['name']} made {winner['sv']} saves"
-    else:
-        goalie = ''
-    return multi, lead, goalie, winner
+def has_box(detail):
+    """True when a box score detail names Rinx's scorers or goalies."""
+    try:
+        rinx, _ = sides(detail)
+    except (StopIteration, KeyError, TypeError):
+        return False
+    return len(detail.get('teams') or []) == 2 and bool(rinx.get('skaters') or rinx.get('goalies'))
 
 
 def tournament_card(detail, team, event_name, short_event, record, first):
-    rinx = next(t for t in detail['teams'] if 'rinx' in t['name'].lower())
-    opp = next(t for t in detail['teams'] if t is not rinx)
-    us, them = int(rinx['total']), int(opp['total'])
-    opp_name = tidy_team(opp['name'])
-    score = f'{max(us, them)}-{min(us, them)}'
-    multi, lead, goalie, winner = scoring(rinx, them)
+    rinx, opp = sides(detail)
     w, l, t = record
-    if first:
-        context = f'to open {event_name}'
-    else:
-        context = f"to improve to {w}-{l}{f'-{t}' if t else ''} at {event_name}"
-    verb = {True: 'beat', False: 'lost to'}[us > them] if us != them else 'tied'
-    clause = ' and '.join(x for x in (lead, goalie) if x)
-    body = f"{clause[0].upper() + clause[1:]} as the {team['label']} {verb} {opp_name} {score} {context}." if clause \
-        else f"The {team['label']} {verb} {opp_name} {score} {context}."
-    hat = next((p for p in multi if int(p['g']) >= 3), None)
-    age = team['age']
-    if us <= them:
-        title = f'{age} {"Ties" if us == them else "Falls to"} {opp_name} at {short_event}'
-    elif hat:
-        feat = 'Hat Trick' if int(hat['g']) == 3 else f"{GOALS.get(int(hat['g']), '').split()[0].title()}-Goal Game"
-        title = f"{last(hat['name'])}'s {feat} Leads {age} Past {opp_name}"
-    elif first:
-        title = f'{age} Opens {short_event} With {score} Win Over {opp_name}'
-    elif winner and them == 0:
-        title = f"{last(winner['name'])} Blanks {opp_name} as {age} Wins {score}"
-    elif len(multi) >= 2:
-        title = f"{last(multi[0]['name'])}, {last(multi[1]['name'])} Lead {age} Past {opp_name}"
-    elif multi:
-        title = f"{last(multi[0]['name'])} Scores Twice as {age} Beats {opp_name}"
-    else:
-        title = f'{age} Beats {opp_name} {score} at {short_event}'
-    return title, body
+    context = f'to open {event_name}' if first else f"to improve to {w}-{l}{f'-{t}' if t else ''} at {event_name}"
+    venue = (detail.get('venue') or '').strip()
+    seed = f"{detail.get('isoDate')}|{opp['name']}"
+    return story(detail, team, opp['name'], tidy_team(opp['name']), seed,
+                 where({'location': venue, 'venue': 'Away'}), NAMES, context)
 
 
 def exhibition_card(detail, team):
-    """A hand-kept exhibition box score (data/boxscores-exhibition-<team>.json):
-    the scorers and goalie when the team reported them, else just the result."""
-    rinx = next(t for t in detail['teams'] if 'rinx' in t['name'].lower())
-    opp = next(t for t in detail['teams'] if t is not rinx)
-    us, them = int(rinx['total']), int(opp['total'])
+    """A hand-kept exhibition box score (data/boxscores-exhibition-<team>.json)."""
+    rinx, opp = sides(detail)
     opp_name = tidy_team(opp['name'])
-    score = f'{max(us, them)}-{min(us, them)}'
-    named = lambda people: [{**p, 'name': NAMES.get(p['name'], p['name'])} for p in people]  # noqa: E731
-    rinx = {**rinx, 'skaters': named(rinx['skaters']), 'goalies': named(rinx['goalies'])}
-    multi, lead, goalie, winner = scoring(rinx, them)
     outdoor = re.search(r'outdoor', ' '.join(detail.get('info') or []), re.I)
     venue = (detail.get('venue') or '').strip()
     # The opponent's own rink ("Beaver Dam Winter Sports Club" at Beaver Dam) reads as "on the road".
     place = where({'location': '' if opp_name.lower() in venue.lower() else venue, 'venue': 'Away'})
-    context = f"in an {'outdoor ' if outdoor else ''}exhibition {place}"
-    verb = {True: 'beat', False: 'lost to'}[us > them] if us != them else 'tied'
-    clause = ' and '.join(x for x in (lead, goalie) if x)
-    body = f"{clause[0].upper() + clause[1:]} as the {team['label']} {verb} {opp_name} {score} {context}." if clause \
-        else f"The {team['label']} {verb} {opp_name} {score} {context}."
-    hat = next((p for p in multi if int(p['g']) >= 3), None)
-    age = team['age']
-    if us <= them:
-        title = f'{age} {"Ties" if us == them else "Falls to"} {opp_name}'
-    elif hat:
-        feat = 'Hat Trick' if int(hat['g']) == 3 else f"{GOALS.get(int(hat['g']), '').split()[0].title()}-Goal Game"
-        title = f"{last(hat['name'])}'s {feat} Leads {age} Past {opp_name}"
-    elif winner and them == 0:
-        title = f"{last(winner['name'])} Blanks {opp_name} as {age} Wins {score}"
-    elif len(multi) >= 2:
-        title = f"{last(multi[0]['name'])}, {last(multi[1]['name'])} Lead {age} Past {opp_name}"
-    elif multi:
-        title = f"{last(multi[0]['name'])} Scores Twice as {age} Beats {opp_name}"
-    elif sum(1 for p in rinx['skaters'] if int(p['g'] or 0) > 0) >= 4:
-        n = sum(1 for p in rinx['skaters'] if int(p['g'] or 0) > 0)
-        title = f"{COUNT.get(n, n).title()} Different Scorers Lift {age} Past {opp_name}{' Outdoors' if outdoor else ''}"
-    else:
-        title = f"{age} Beats {opp_name} {score}{' Outdoors' if outdoor else ''}"
-    return title, body
+    seed = f"{detail.get('isoDate')}|{opp['name']}"
+    return story(detail, team, opp['name'], opp_name, seed,
+                 f"in {'an outdoor' if outdoor else 'an'} exhibition {place}", NAMES)
+
+
+def league_card(detail, team, key, opponent, home):
+    """A league game with a box score (LI Hockey's, or the team's own)."""
+    rinx, opp = sides(detail)
+    opp_name = tidy_team(opponent or opp['name'])
+    venue = (detail.get('venue') or '').strip()
+    seed = f"{detail.get('isoDate')}|{opp_name}"
+    record = league_record(key, detail.get('isoDate'))
+    return story(detail, team, opponent or opp['name'], opp_name, seed,
+                 where({'location': venue, 'venue': 'Home' if home else 'Away'}), NAMES, record=record)
+
+
+def rinx_away(detail):
+    """Teams are [away, home]: True when Rinx is listed first."""
+    teams = detail.get('teams') or []
+    return bool(teams) and 'rinx' in teams[0]['name'].lower()
 
 
 def card(team, iso, time, title, body, link, source):
@@ -253,14 +216,42 @@ def card(team, iso, time, title, body, link, source):
             'title': title, 'body': body, 'link': link, 'source': source}
 
 
+def register_games():
+    """Every game each team has played, so themed lines rotate in date order."""
+    for key, team in TEAMS.items():
+        for g in read(f'schedule-{key}.json').get('games', []):
+            register(team['age'], g.get('opponent'), sheet_iso(g.get('date', '')))
+        feeds = [f'boxscores-exhibition-{key}.json', f'boxscores-league-{key}.json'] + \
+            [f'boxscores-{e[0]}.json' for e in team['events']]
+        for feed in feeds:
+            for g in read(feed).get('games', []):
+                d = g.get('detail') or {}
+                opp = next((t['name'] for t in d.get('teams') or [] if 'rinx' not in t['name'].lower()), '')
+                register(team['age'], g.get('opponent') or opp, d.get('isoDate'))
+
+
 def build():
     corrections = read('lihockey-corrections.json')
     cards = []
+    register_games()
     for key, team in TEAMS.items():
         seen = []  # (iso, score) of games already carded for this team
 
         def taken(iso, score):
             return (iso, score) in seen
+
+        # League games the team reported itself (they win over LI Hockey's)
+        by_hand = []
+        for g in read(f'boxscores-league-{key}.json').get('games', []):
+            d = g.get('detail') or {}
+            if not d.get('isoDate') or d.get('status') != 'Final' or not has_box(d):
+                continue
+            rinx, opp = sides(d)
+            title, body = league_card(d, team, key, g.get('opponent') or opp['name'], not rinx_away(d))
+            cards.append(card(team, d['isoDate'], clock(d.get('time', '')), title, body,
+                              f"/box-score?event=league-{key}&game={g['id']}", 'team'))
+            seen.append((d['isoDate'], f"{rinx['total']}-{opp['total']}"))
+            by_hand.append({'date': g.get('date', ''), 'opponent': g.get('opponent') or opp['name']})
 
         # League games with LI Hockey recaps / box scores
         fixes = corrections.get(key, {})
@@ -269,14 +260,21 @@ def build():
             iso = d.get('isoDate')
             if not iso or g.get('result') not in ('W', 'L', 'T'):
                 continue
+            day = {'date': datetime.strptime(iso, '%Y-%m-%d').strftime('%b %d, %Y'), 'opponent': g.get('opponent', '')}
+            if any(same_game(day, h) for h in by_hand):
+                continue
             recap = d.get('recap') or {}
             avoid = list((fixes.get(str(g['id'])) or {}).get('skaters', {}))
             body = shorten(recap.get('lead') or '', team, avoid)
             title = title_with_age(tidy_text(recap.get('title') or '', team), team) if body else ''
-            if not body:
+            if not body and has_box(d):
+                title, body = league_card(d, team, key, g.get('opponent', ''), g.get('home'))
+            elif not body:
                 title, body = fallback_card({'opponent': g.get('opponent', ''), 'score': g.get('score', ''),
                                              'result': g['result'], 'location': d.get('venue', ''),
-                                             'venue': 'Home' if g.get('home') else 'Away'}, team, len(cards))
+                                             'venue': 'Home' if g.get('home') else 'Away',
+                                             'date': day['date']}, team,
+                                            league_record(key, iso))
             cards.append(card(team, iso, clock(' '.join(d.get('info') or [])), title, body,
                               f"/box-score?team={key}&game={g['id']}", 'lihockey'))
             seen.append((iso, g.get('score')))
@@ -320,7 +318,8 @@ def build():
                 if any(c['iso'] == iso and c['age'] == team['age'] and same_game(g, {'date': g['date'], 'opponent': g['opponent']})
                        and c['source'] != 'fallback' and score in c['title'] + c['body'] for c in cards):
                     continue
-                title, body = fallback_card(g, team, len(cards))
+                record = league_record(key, iso) if feed == f'schedule-{key}.json' else ''
+                title, body = fallback_card(g, team, record)
                 cards.append(card(team, iso, clock(g.get('time', '')), title, body, '', 'fallback'))
                 seen.append((iso, score))
 
