@@ -25,7 +25,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_calendars import DATA, same_game, tidy_team  # noqa: E402
-from news_story import register, story, write  # noqa: E402
+from news_story import headline, register, story, write  # noqa: E402
 
 TEAMS = {
     '10u': {'age': '10U', 'label': '10U Squirts', 'coach': "O['’]Donoghue",
@@ -266,7 +266,13 @@ def build():
             recap = d.get('recap') or {}
             avoid = list((fixes.get(str(g['id'])) or {}).get('skaters', {}))
             body = shorten(recap.get('lead') or '', team, avoid)
-            title = title_with_age(tidy_text(recap.get('title') or '', team), team) if body else ''
+            # LI Hockey's recap supplies the story; the headline is ours, about the team.
+            title = ''
+            m = SCORE.match(str(g.get('score') or '').replace(' ', ''))
+            if body and m:
+                title = headline(team, int(m[1]), int(m[2]), g.get('opponent', ''), tidy_team(g.get('opponent', '')), iso)
+            elif body:
+                title = title_with_age(tidy_text(recap.get('title') or '', team), team)
             if not body and has_box(d):
                 title, body = league_card(d, team, key, g.get('opponent', ''), g.get('home'))
             elif not body:

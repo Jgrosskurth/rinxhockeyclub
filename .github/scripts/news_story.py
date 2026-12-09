@@ -361,6 +361,20 @@ def story(detail, team, opp_raw, opp_name, seed, where, names=None, context='', 
                  detail.get('isoDate') or '')
 
 
+def headline(team, us, them, opp_raw, opp_name, iso=''):
+    """The card's headline: always about the team and the opponent. Players
+    get their due in the body."""
+    age = team['age']
+    score = f'{max(us, them)}-{min(us, them)}'
+    if us == them:
+        return f'{age} Battles {opp_name} to a {score} Tie'
+    if us < them:
+        return f'{age} Edged by {opp_name}, {score}' if them - us == 1 else f'{age} Falls to {opp_name}'
+    beat = rotate(theme_for(opp_raw)['beat'], age, opp_raw, iso, 'beat').format(opp=opp_name)
+    kind = 'Shutout' if them == 0 else 'Win'
+    return rotate([f'{age} {beat}, {score}', f'{age} {beat} in {score} {kind}'], age, opp_raw, iso, 'form')
+
+
 BUDGET = 350  # characters of body copy, so a card stays a quick read
 
 
@@ -374,7 +388,6 @@ def write(team, us, them, opp_raw, opp_name, seed, where, rinx=None, opp=None, g
     skaters = (rinx or {}).get('skaters') or []
     goalies = (rinx or {}).get('goalies') or []
     scorers, big = scorer_lines(skaters, seed)
-    hat = next((p for p in big if n(p['g']) >= 3), None)
     tail = f' {context}' if context else ''
     if us > them:
         win = win_word(us, them, seed)
@@ -396,28 +409,15 @@ def write(team, us, them, opp_raw, opp_name, seed, where, rinx=None, opp=None, g
         for sentence in ([cap(scorers) + '.'] if scorers else []) + more[:1] + ([record] if record else []) + more[1:]:
             if len(body) + 1 + len(sentence) <= BUDGET:
                 body += ' ' + sentence
-        beat = rotate(theme['beat'], age, opp_raw, iso, 'beat').format(opp=opp_name)
-        goalie_so = next((g for g in goalies if them == 0 and n(g.get('sv')) >= 10), None)
-        if hat:
-            feat = 'Hat Trick' if n(hat['g']) == 3 else f"{cap(NUMBER.get(n(hat['g']), str(hat['g'])))}-Goal Night"
-            title = f"{last(hat['name'])}'s {feat} {beat}"
-        elif goalie_so:
-            title = f"{last(goalie_so['name'])}'s Shutout {beat}"
-        elif len(big) >= 2:
-            title = f"{last(big[0]['name'])}, {last(big[1]['name'])} Lead the Way as {age} {beat}"
-        else:
-            title = f'{age} {beat}, {score}'
-        return title, body
+        return headline(team, us, them, opp_raw, opp_name, iso), body
     # Losses and ties: honest and upbeat, no theme.
     if us == them:
-        title = f'{age} Battles {opp_name} to a {score} Tie'
         lead = f'The {label} and {opp_name} skated to a {score} tie {where}{tail}.'
     elif them - us == 1:
-        title = f'{age} Edged by {opp_name}, {score}'
         lead = f'The {label} came up a goal short against {opp_name}, {score}, {where}{tail}.'
     else:
-        title = f'{age} Falls to {opp_name}'
         lead = f'{opp_name} beat the {label} {score} {where}{tail}.'
+    title = headline(team, us, them, opp_raw, opp_name, iso)
     body = [lead]
     if scorers:
         body.append(cap(scorers) + ' for Rinx.')
