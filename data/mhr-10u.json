@@ -13,7 +13,7 @@
    "result": "W",
    "score": "14-0",
    "mhrGame": "10092473",
-   "mhrTeam": "3641"
+   "mhrTeam": "30251"
   },
   {
    "date": "Sep 13, 2026",
@@ -212,7 +212,18 @@
    "score": "7-0",
    "mhrGame": "10229731",
    "mhrTeam": "30162"
+  },
+  {
+   "date": "Dec 6, 2026",
+   "time": "7:30 AM",
+   "opponent": "Great Neck Bruins 10U",
+   "type": "League",
+   "rink": "Andrew Stergiopoulos Ice Rink",
+   "result": "W",
+   "score": "8-0",
+   "mhrGame": "10248299",
+   "mhrTeam": "3641"
   }
  ],
- "updated": "2026-12-08T17:53:07+00:00"
+ "updated": "2026-12-09T11:52:33+00:00"
 }
