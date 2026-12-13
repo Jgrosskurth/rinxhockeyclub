@@ -7,13 +7,13 @@
   "games": [
     {
       "date": "Dec 13, 2026",
-      "visitor": "NYH0124-002 Iceworks Islanders 10U Fortunato",
-      "home": "NYH0093-006 Dix Hills Selects 10U Goldfine",
-      "visitorScore": 0,
-      "homeScore": 2,
+      "visitor": "NYH0007-001 Long Island Sharks 10u Davis",
+      "home": "NYH4033-005-North Park 10U Lewis",
+      "visitorScore": 8,
+      "homeScore": 3,
       "ot": false,
       "type": "Regular Season",
-      "gameId": "2992366"
+      "gameId": "3236243"
     },
     {
       "date": "Sep 12, 2026",
@@ -514,6 +514,16 @@
       "ot": false,
       "type": "Regular Season",
       "gameId": "2989504"
+    },
+    {
+      "date": "Dec 13, 2026",
+      "visitor": "NYH0124-002 Iceworks Islanders 10U Fortunato",
+      "home": "NYH0093-006 Dix Hills Selects 10U Goldfine",
+      "visitorScore": 1,
+      "homeScore": 10,
+      "ot": false,
+      "type": "Regular Season",
+      "gameId": "2992366"
     }
   ]
 }
