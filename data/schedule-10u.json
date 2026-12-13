@@ -6,16 +6,6 @@
   "last_page_title": "NYH0017-010 Rinx Travel 10U O'Donoghue - Schedule | Long Island Amateur Hockey League - 2026/2027 \u00bb USAH - New York District",
   "games": [
     {
-      "date": "Sep 13, 2026",
-      "opponent": "NYH0044-009 PECONIC WILDCATS-10U-MCCARTHY 04 - 10U SILVER",
-      "venue": "Away",
-      "location": "Peconic Ice Rink",
-      "time": "8:00 AM",
-      "score": "8-2",
-      "result": "W",
-      "gameId": "2989476"
-    },
-    {
       "date": "Sep 20, 2026",
       "opponent": "NYH4033-002-North Park-10U Mauro 04 - 10U SILVER",
       "venue": "Home",
@@ -121,9 +111,9 @@
       "opponent": "NYH0007-001 Long Island Sharks 10u Davis 04 - 10U SILVER",
       "venue": "Home",
       "location": "The Rinx",
-      "time": "2:05 PM",
-      "score": "",
-      "result": "",
+      "time": "",
+      "score": "3-2",
+      "result": "W",
       "gameId": "2989504"
     },
     {
@@ -175,6 +165,19 @@
       "score": "",
       "result": "",
       "gameId": "2992368"
+    },
+    {
+      "date": "Sep 13, 2026",
+      "opponent": "Peconic Wildcats 10U Silver - McCarthy",
+      "venue": "Away",
+      "location": "Peconic Ice Rink",
+      "time": "8:00 AM",
+      "score": "8-2",
+      "result": "W",
+      "gameId": "lih-5594",
+      "division": "04 - 10U SILVER",
+      "source": "lihockey",
+      "url": "https://lihockey.com/games/5594/"
     }
   ]
 }
