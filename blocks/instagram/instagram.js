@@ -11,7 +11,7 @@
 // buttons for both accounts.
 
 const FEED = '/ig/feed.json';
-const ACCOUNTS = ['rinx10usquirts', 'rinx14usouth'];
+const ACCOUNTS = ['rinx.10usquitts', 'rinx14usouth'];
 const SHOW = 6;
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
