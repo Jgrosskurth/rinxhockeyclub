@@ -13,7 +13,7 @@ import { promisify } from 'node:util';
 
 const run = promisify(execFile);
 const TOKEN = process.env.APIFY_TOKEN;
-const ACCOUNTS = ['rinx14usouth', 'rinx.10usquitts'];
+const ACCOUNTS = ['rinx14usouth', 'rinx.10usquirts'];
 const PER_ACCOUNT = 12;
 const TOTAL = 12;
 const OUT = 'ig';
