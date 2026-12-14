@@ -294,6 +294,16 @@
       "ot": false,
       "type": "Regular Season",
       "gameId": "3186105"
+    },
+    {
+      "date": "Dec 13, 2026",
+      "visitor": "TB NYH0006-003 LI EDGE 14U II GALATI",
+      "home": "NYH0017-015 Rinx Travel 14u South Skillman",
+      "visitorScore": 3,
+      "homeScore": 4,
+      "ot": false,
+      "type": "Exhibition",
+      "gameId": "3241466"
     }
   ]
 }

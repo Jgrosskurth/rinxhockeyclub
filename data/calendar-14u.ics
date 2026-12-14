@@ -321,6 +321,17 @@ DESCRIPTION:Exhibition\nFinal: W 13-0\nSchedule: https://www.rinxhockeyclub
 URL:https://www.rinxhockeyclub.com/schedule-14u
 END:VEVENT
 BEGIN:VEVENT
+UID:gamesheet-3241466@rinxhockeyclub.com
+DTSTAMP:20261213T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Rinx 14U vs Li Edge (Ii Galati) (W 4-3)
+LOCATION:The Rinx\, 660 Terry Road\, Hauppauge\, NY 11788
+DESCRIPTION:LIAHL\nFinal: W 4-3\nSchedule: https://www.rinxhockeyclub.com/s
+ chedule-14u
+URL:https://www.rinxhockeyclub.com/schedule-14u
+END:VEVENT
+BEGIN:VEVENT
 UID:gamesheet-3175955@rinxhockeyclub.com
 DTSTAMP:20261219T140500Z
 DTSTART;TZID=America/New_York:20261219T140500
