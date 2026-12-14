@@ -320,6 +320,45 @@
     ],
     "note": "Goals reported by the team, in the order they were scored; assists, penalties and saves weren’t recorded. LIHockey.com hadn’t posted this game yet, so it isn’t in the season stats."
    }
+  },
+  {
+   "id": "2026-12-12-li-sharks",
+   "url": "",
+   "date": "Dec 12, 2026",
+   "opponent": "Long Island Sharks (Davis)",
+   "detail": {
+    "league": "LIAHL · 10U Silver",
+    "info": [
+     "LIAHL · 10U Silver",
+     "Regular Season",
+     "Saturday, December 12 · 2:05 PM"
+    ],
+    "status": "Final",
+    "dateLong": "Saturday, December 12, 2026",
+    "isoDate": "2026-12-12",
+    "time": "2:05 PM",
+    "venue": "The Rinx",
+    "periodLabels": [],
+    "teams": [
+     {
+      "name": "Long Island Sharks 10u Davis",
+      "total": "2",
+      "periods": [],
+      "skaters": [],
+      "goalies": []
+     },
+     {
+      "name": "Rinx",
+      "total": "3",
+      "periods": [],
+      "skaters": [],
+      "goalies": []
+     }
+    ],
+    "leaders": [],
+    "stars": [],
+    "note": "Final score from GameSheet. LIHockey.com hasn’t posted a box score for this game; goals and goalies will be added once the team reports them."
+   }
   }
  ]
 }
