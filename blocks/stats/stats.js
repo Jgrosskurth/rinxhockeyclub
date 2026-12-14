@@ -406,6 +406,15 @@ const BUILT_IN = {
       type: 'League', name: 'LIAHL 2026–2027', file: 'stats-10u.json', group: 'league', via: GAMESHEET,
     },
     {
+      // League games LI Hockey has no box score for, as the team reported them.
+      type: 'League',
+      name: 'team-reported league games',
+      file: 'boxscores-league-10u.json',
+      via: TEAM_BOX,
+      boxScores: true,
+      unlessIn: 'stats-lihockey-10u.json',
+    },
+    {
       type: 'Tournament', name: '2026 Mid-Atlantic Fall Classic', file: 'stats-mid-atlantic.json', via: GAMESHEET,
     },
     {
@@ -464,6 +473,15 @@ function loadSources(key) {
         }));
       const all = [...(BUILT_IN[key] || []), ...linked];
       const data = await Promise.all(all.map((src) => fetchJson(src.file)));
+      // A team box score for a game another source already has (by day) is
+      // left out, so the game isn't counted twice.
+      all.forEach((src, i) => {
+        const other = src.unlessIn && data[all.findIndex((x) => x.file === src.unlessIn)];
+        if (!other || !data[i]) return;
+        const days = new Set((other.games || []).map((g) => g.detail?.isoDate).filter(Boolean));
+        const games = (data[i].games || []).filter((g) => !days.has(g.detail?.isoDate));
+        data[i] = { ...data[i], games };
+      });
       return all.map((src, i) => ({
         ...src,
         ...(src.boxScores ? fromBoxScores(data[i]) : {
