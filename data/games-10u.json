@@ -167,6 +167,16 @@
     },
     {
       "date": "Oct 4, 2026",
+      "visitor": "NYH0124-002 Iceworks Islanders 10U Fortunato",
+      "home": "NYH0041-009 Great Neck Bruins 10U Marsella",
+      "visitorScore": 8,
+      "homeScore": 2,
+      "ot": false,
+      "type": "Regular Season",
+      "gameId": "2989505"
+    },
+    {
+      "date": "Oct 4, 2026",
       "visitor": "NYH0007-001 Long Island Sharks 10u Davis",
       "home": "NYH0093-006 Dix Hills Selects 10U Goldfine",
       "visitorScore": 6,
@@ -484,6 +494,16 @@
       "ot": false,
       "type": "Regular Season",
       "gameId": "2989510"
+    },
+    {
+      "date": "Dec 6, 2026",
+      "visitor": "NYH0017-010 Rinx Travel 10U O'Donoghue",
+      "home": "NYH0041-009 Great Neck Bruins 10U Marsella",
+      "visitorScore": 9,
+      "homeScore": 0,
+      "ot": false,
+      "type": "Regular Season",
+      "gameId": "2989471"
     },
     {
       "date": "Dec 6, 2026",

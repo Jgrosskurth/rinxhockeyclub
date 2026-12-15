@@ -257,6 +257,16 @@
     },
     {
       "date": "Dec 5, 2026",
+      "visitor": "NYH0093-008 Dix Hills Selects 14U Flanagan",
+      "home": "TB NYH0041-005 Great Neck Bruins 14U Bowden",
+      "visitorScore": 0,
+      "homeScore": 4,
+      "ot": false,
+      "type": "Regular Season",
+      "gameId": "2992406"
+    },
+    {
+      "date": "Dec 5, 2026",
       "visitor": "NYH0036-007 Aviator Hockey Club 14U Leonard",
       "home": "NYH0007-004 Long Island Sharks 14u Manno",
       "visitorScore": 6,
@@ -264,6 +274,16 @@
       "ot": false,
       "type": "Regular Season",
       "gameId": "2990049"
+    },
+    {
+      "date": "Dec 5, 2026",
+      "visitor": "NYH0123-005 NYC CYCLONES 14U GULBRANSON",
+      "home": "TB NYH0041-005 Great Neck Bruins 14U Bowden",
+      "visitorScore": 0,
+      "homeScore": 10,
+      "ot": false,
+      "type": "Regular Season",
+      "gameId": "3216635"
     },
     {
       "date": "Dec 6, 2026",
