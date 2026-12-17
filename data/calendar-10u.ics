@@ -272,9 +272,9 @@ URL:https://www.rinxhockeyclub.com/schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:gamesheet-2989470@rinxhockeyclub.com
-DTSTAMP:20261220T154500Z
-DTSTART;TZID=America/New_York:20261220T154500
-DTEND;TZID=America/New_York:20261220T171500
+DTSTAMP:20261220T110000Z
+DTSTART;TZID=America/New_York:20261220T110000
+DTEND;TZID=America/New_York:20261220T123000
 SUMMARY:Rinx 10U at Aviator Hockey Club (Janss)
 LOCATION:Aviator Sports and Events Center\, Brooklyn\, NY
 DESCRIPTION:LIAHL · 10U Silver\nSchedule: https://www.rinxhockeyclub.com/s
