@@ -54,16 +54,16 @@
     {
       "rank": "4",
       "team": "NYH0007-001 Long Island Sharks 10u Davis",
-      "gp": "14",
-      "w": "6",
+      "gp": "15",
+      "w": "7",
       "l": "5",
       "t": "3",
       "otl": "0",
-      "pts": "15",
-      "gf": "65",
-      "ga": "45",
-      "diff": "+20",
-      "streak": "Won 1",
+      "pts": "17",
+      "gf": "74",
+      "ga": "47",
+      "diff": "+27",
+      "streak": "Won 2",
       "ours": false
     },
     {
@@ -144,16 +144,16 @@
     {
       "rank": "10",
       "team": "NYH0041-009 Great Neck Bruins 10U Marsella",
-      "gp": "9",
+      "gp": "10",
       "w": "0",
-      "l": "9",
+      "l": "10",
       "t": "0",
       "otl": "0",
       "pts": "0",
-      "gf": "9",
-      "ga": "77",
-      "diff": "-68",
-      "streak": "Lost 9",
+      "gf": "11",
+      "ga": "86",
+      "diff": "-75",
+      "streak": "Lost 10",
       "ours": false
     }
   ]
