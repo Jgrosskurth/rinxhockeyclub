@@ -574,6 +574,26 @@
       "ot": false,
       "type": "Regular Season",
       "gameId": "3091655"
+    },
+    {
+      "date": "Dec 19, 2026",
+      "visitor": "NYH0044-009 PECONIC WILDCATS-10U-MCCARTHY",
+      "home": "NYH4033-002-North Park-10U Mauro",
+      "visitorScore": 22,
+      "homeScore": 0,
+      "ot": false,
+      "type": "Regular Season",
+      "gameId": "2989495"
+    },
+    {
+      "date": "Dec 19, 2026",
+      "visitor": "NYH0036-010 Aviator Hockey Club 10U Janss",
+      "home": "NYH0017-010 Rinx Travel 10U O'Donoghue",
+      "visitorScore": 1,
+      "homeScore": 19,
+      "ot": false,
+      "type": "Regular Season",
+      "gameId": "2989483"
     }
   ]
 }

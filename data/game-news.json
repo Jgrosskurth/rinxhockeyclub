@@ -2,6 +2,26 @@
  "type": "game-news",
  "cards": [
   {
+   "age": "10U",
+   "iso": "2026-12-19",
+   "time": "",
+   "date": "December 19, 2026",
+   "title": "10U Clips the Aviators’ Wings, 19-1",
+   "body": "The 10U Squirts grounded the Aviators with a rout, 19-1 at The Rinx. That's six straight league wins, and a 12-1 record.",
+   "link": "",
+   "source": "fallback"
+  },
+  {
+   "age": "14U",
+   "iso": "2026-12-19",
+   "time": "",
+   "date": "December 19, 2026",
+   "title": "14U Whips Up a Storm vs. the Cyclones in 14-0 Shutout",
+   "body": "The 14U Bantams weathered the Cyclones and stormed to a shutout rout, 14-0 at The Rinx. That's nine straight league wins, and a 9-0 record.",
+   "link": "",
+   "source": "fallback"
+  },
+  {
    "age": "14U",
    "iso": "2026-12-13",
    "time": "",

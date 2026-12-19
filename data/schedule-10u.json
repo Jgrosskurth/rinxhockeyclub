@@ -6,16 +6,6 @@
   "last_page_title": "NYH0017-010 Rinx Travel 10U O'Donoghue - Schedule | Long Island Amateur Hockey League - 2026/2027 \u00bb USAH - New York District",
   "games": [
     {
-      "date": "Sep 20, 2026",
-      "opponent": "NYH4033-002-North Park-10U Mauro 04 - 10U SILVER",
-      "venue": "Home",
-      "location": "The Rinx",
-      "time": "11:40 AM",
-      "score": "13-0",
-      "result": "W",
-      "gameId": "2989524"
-    },
-    {
       "date": "Sep 27, 2026",
       "opponent": "NYH0149-006 Long Beach Lightning 10U Ponte 04 - 10U SILVER",
       "venue": "Home",
@@ -120,9 +110,9 @@
       "opponent": "NYH0036-010 Aviator Hockey Club 10U Janss 04 - 10U SILVER",
       "venue": "Home",
       "location": "The Rinx",
-      "time": "4:40 PM",
-      "score": "",
-      "result": "",
+      "time": "",
+      "score": "19-1",
+      "result": "W",
       "gameId": "2989483"
     },
     {
@@ -164,6 +154,19 @@
       "score": "",
       "result": "",
       "gameId": "2992368"
+    },
+    {
+      "date": "Sep 20, 2026",
+      "opponent": "North Park Hockey 10U Silver - Mauro",
+      "venue": "Home",
+      "location": "The Rinx",
+      "time": "11:40 AM",
+      "score": "13-0",
+      "result": "W",
+      "gameId": "lih-5671",
+      "division": "04 - 10U SILVER",
+      "source": "lihockey",
+      "url": "https://lihockey.com/games/5671/"
     },
     {
       "date": "Sep 13, 2026",

@@ -332,6 +332,17 @@ DESCRIPTION:LIAHL\nFinal: W 4-3\nSchedule: https://www.rinxhockeyclub.com/s
 URL:https://www.rinxhockeyclub.com/schedule-14u
 END:VEVENT
 BEGIN:VEVENT
+UID:gamesheet-3175955@rinxhockeyclub.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Rinx 14U vs Nyc Cyclones (Gulbranson) (W 14-0)
+LOCATION:The Rinx\, 660 Terry Road\, Hauppauge\, NY 11788
+DESCRIPTION:LIAHL · 14U Silver\nFinal: W 14-0\nSchedule: https://www.rinxh
+ ockeyclub.com/schedule-14u
+URL:https://www.rinxhockeyclub.com/schedule-14u
+END:VEVENT
+BEGIN:VEVENT
 UID:gamesheet-2990048@rinxhockeyclub.com
 DTSTAMP:20270109T140000Z
 DTSTART;TZID=America/New_York:20270109T140000
