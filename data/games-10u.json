@@ -564,6 +564,16 @@
       "ot": false,
       "type": "Regular Season",
       "gameId": "2989485"
+    },
+    {
+      "date": "Dec 19, 2026",
+      "visitor": "NYH4033-005-North Park 10U Lewis",
+      "home": "NYH0093-006 Dix Hills Selects 10U Goldfine",
+      "visitorScore": 0,
+      "homeScore": 6,
+      "ot": false,
+      "type": "Regular Season",
+      "gameId": "3091655"
     }
   ]
 }
