@@ -3,16 +3,16 @@
  "source": "lihockey.com",
  "team": "10u",
  "teamPage": "https://lihockey.com/teams/1162/",
- "updated": "2026-12-20T03:02:35+00:00",
+ "updated": "2026-12-20T03:17:50+00:00",
  "players": [
   {
    "name": "Matthew Grosskurth",
    "number": "75",
    "pos": "",
    "gp": "11",
-   "g": "24",
+   "g": "23",
    "a": "0",
-   "pts": "24",
+   "pts": "23",
    "plusminus": "0",
    "pim": "4"
   },
@@ -61,6 +61,17 @@
    "pim": "3"
   },
   {
+   "name": "Ari Mazzarone",
+   "number": "19",
+   "pos": "",
+   "gp": "4",
+   "g": "8",
+   "a": "0",
+   "pts": "8",
+   "plusminus": "0",
+   "pim": "0"
+  },
+  {
    "name": "Ryan Bachert",
    "number": "4",
    "pos": "",
@@ -70,17 +81,6 @@
    "pts": "8",
    "plusminus": "0",
    "pim": "10"
-  },
-  {
-   "name": "Ari Mazzarone",
-   "number": "19",
-   "pos": "",
-   "gp": "4",
-   "g": "7",
-   "a": "0",
-   "pts": "7",
-   "plusminus": "0",
-   "pim": "0"
   },
   {
    "name": "Ryan Lupia",
@@ -264,9 +264,9 @@
       "id": "9069",
       "name": "Ari Mazzarone",
       "number": "19",
-      "g": 4,
+      "g": 5,
       "a": 0,
-      "pts": 4,
+      "pts": 5,
       "pim": 0,
       "plusminus": 0,
       "sog": 0
@@ -275,9 +275,9 @@
       "id": "7088",
       "name": "Matthew Grosskurth",
       "number": "75",
-      "g": 3,
+      "g": 2,
       "a": 0,
-      "pts": 3,
+      "pts": 2,
       "pim": 0,
       "plusminus": 0,
       "sog": 0
@@ -487,9 +487,9 @@
         "name": "Ari Mazzarone",
         "number": "19",
         "badge": "Hat trick",
-        "g": "4",
+        "g": "5",
         "a": "0",
-        "pts": "4",
+        "pts": "5",
         "pim": "0",
         "plusminus": "0",
         "sog": "0"
@@ -497,10 +497,10 @@
        {
         "name": "Matthew Grosskurth",
         "number": "75",
-        "badge": "Hat trick",
-        "g": "3",
+        "badge": "",
+        "g": "2",
         "a": "0",
-        "pts": "3",
+        "pts": "2",
         "pim": "0",
         "plusminus": "0",
         "sog": "0"
@@ -631,13 +631,13 @@
       "rank": "1",
       "name": "Ari Mazzarone",
       "team": "Rinx Hockey 10U Silver - O'Donoghue · #19",
-      "line": "4G"
+      "line": "5G"
      },
      {
       "rank": "2",
       "name": "Matthew Grosskurth",
       "team": "Rinx Hockey 10U Silver - O'Donoghue · #75",
-      "line": "3G"
+      "line": "2G"
      },
      {
       "rank": "3",
@@ -649,13 +649,13 @@
     "leaders": [
      {
       "cat": "Goals",
-      "name": "#19 Ari Mazzarone",
-      "val": "4"
+      "name": "Ari Mazzarone",
+      "val": "5"
      },
      {
       "cat": "Points",
-      "name": "#19 Ari Mazzarone",
-      "val": "4"
+      "name": "Ari Mazzarone",
+      "val": "5"
      },
      {
       "cat": "Saves",
@@ -671,7 +671,8 @@
     "dateLong": "Saturday, December 19, 2026",
     "venue": "The Rinx",
     "isoDate": "2026-12-19",
-    "recap": null
+    "recap": null,
+    "correction": "Corrected by the team: Ari Mazzarone scored 5 goals and Matthew Grosskurth 2 (LIHockey had 4 for Ari and 3 for Matthew)."
    },
    "url": "https://lihockey.com/games/6343/"
   },
