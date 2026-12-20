@@ -79,6 +79,82 @@
     "leaders": [],
     "stars": []
    }
+  },
+  {
+   "id": "2989470",
+   "url": "https://gamesheetstats.com/seasons/15381/games/2989470",
+   "date": "Dec 20, 2026",
+   "opponent": "NYH0036-010 Aviator Hockey Club 10U Janss 04 - 10U SILVER",
+   "detail": {
+    "league": "LIAHL · 10U Silver",
+    "info": [
+     "LIAHL · 10U Silver",
+     "Regular Season",
+     "Sunday, December 20 · 11:00 AM",
+     "Aviator Sports Center"
+    ],
+    "status": "Final",
+    "dateLong": "Sunday, December 20, 2026",
+    "isoDate": "2026-12-20",
+    "time": "11:00 AM",
+    "venue": "Aviator Sports Center",
+    "periodLabels": [
+     "1st",
+     "2nd",
+     "3rd"
+    ],
+    "teams": [
+     {
+      "name": "NYH0017-010 Rinx Travel 10U O'Donoghue",
+      "logo": "https://imagedelivery.net/ErrQpIaCOWR-Tz51PhN1zA/8f14b1f6-8ea1-499b-861a-677db45cde00/256",
+      "total": "16",
+      "periods": [
+       "5",
+       "6",
+       "5"
+      ],
+      "shots": "",
+      "shotsByPeriod": [],
+      "skaters": [],
+      "goalies": []
+     },
+     {
+      "name": "NYH0036-010 Aviator Hockey Club 10U Janss",
+      "logo": "https://imagedelivery.net/ErrQpIaCOWR-Tz51PhN1zA/c32ce436-9501-4576-ce17-08a7c462cd00/256",
+      "total": "1",
+      "periods": [
+       "0",
+       "0",
+       "1"
+      ],
+      "shots": "",
+      "shotsByPeriod": [],
+      "skaters": [],
+      "goalies": []
+     }
+    ],
+    "goals": [],
+    "penalties": [
+     {
+      "period": "2nd",
+      "time": "10:25",
+      "team": "NYH0036-010 Aviator Hockey Club 10U Janss",
+      "number": "",
+      "name": "",
+      "infraction": "Cross-Checking - Minor, 1 min"
+     },
+     {
+      "period": "2nd",
+      "time": "00:48",
+      "team": "NYH0017-010 Rinx Travel 10U O'Donoghue",
+      "number": "",
+      "name": "",
+      "infraction": "Slashing - Minor, 1 min"
+     }
+    ],
+    "leaders": [],
+    "stars": []
+   }
   }
  ]
 }

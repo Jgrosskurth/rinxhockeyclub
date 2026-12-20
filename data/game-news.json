@@ -3,6 +3,16 @@
  "cards": [
   {
    "age": "10U",
+   "iso": "2026-12-20",
+   "time": "11:00",
+   "date": "December 20, 2026",
+   "title": "10U Grounds the Aviators in 16-1 Win",
+   "body": "The Aviators never got off the ground as the 10U Squirts rolled to a rout, 16-1 at Aviator Sports Center. A six-goal second period broke it open. That's seven straight league wins, and a 13-1 record.",
+   "link": "/box-score?event=gamesheet-10u&game=2989470",
+   "source": "gamesheet"
+  },
+  {
+   "age": "10U",
    "iso": "2026-12-19",
    "time": "16:40",
    "date": "December 19, 2026",
