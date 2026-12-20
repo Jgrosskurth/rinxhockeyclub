@@ -20,19 +20,37 @@
     "isoDate": "2026-11-21",
     "time": "2:05 PM",
     "venue": "The Rinx",
-    "periodLabels": [],
+    "periodLabels": [
+     "1st",
+     "2nd",
+     "3rd"
+    ],
     "teams": [
      {
       "name": "North Park 10U Lewis",
       "total": "0",
-      "periods": [],
+      "periods": [
+       "0",
+       "0",
+       "0"
+      ],
       "skaters": [],
-      "goalies": []
+      "goalies": [],
+      "shots": "5",
+      "shotsByPeriod": [
+       "2",
+       "0",
+       "3"
+      ]
      },
      {
       "name": "Rinx",
       "total": "10",
-      "periods": [],
+      "periods": [
+       "2",
+       "2",
+       "6"
+      ],
       "skaters": [
        {
         "number": "75",
@@ -126,7 +144,13 @@
        "a": "",
        "pts": "10",
        "pim": ""
-      }
+      },
+      "shots": "32",
+      "shotsByPeriod": [
+       "14",
+       "8",
+       "10"
+      ]
      }
     ],
     "leaders": [],
@@ -338,21 +362,45 @@
     "isoDate": "2026-12-12",
     "time": "2:05 PM",
     "venue": "The Rinx",
-    "periodLabels": [],
+    "periodLabels": [
+     "1st",
+     "2nd",
+     "3rd"
+    ],
     "teams": [
      {
       "name": "Long Island Sharks 10u Davis",
       "total": "2",
-      "periods": [],
+      "periods": [
+       "2",
+       "0",
+       "0"
+      ],
       "skaters": [],
-      "goalies": []
+      "goalies": [],
+      "shots": "13",
+      "shotsByPeriod": [
+       "5",
+       "2",
+       "6"
+      ]
      },
      {
       "name": "Rinx",
       "total": "3",
-      "periods": [],
+      "periods": [
+       "0",
+       "2",
+       "1"
+      ],
       "skaters": [],
-      "goalies": []
+      "goalies": [],
+      "shots": "26",
+      "shotsByPeriod": [
+       "11",
+       "7",
+       "8"
+      ]
      }
     ],
     "leaders": [],

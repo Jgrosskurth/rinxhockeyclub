@@ -325,7 +325,7 @@ UID:gamesheet-3241466@rinxhockeyclub.com
 DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:Rinx 14U vs Li Edge (Ii Galati) (W 4-3)
+SUMMARY:Rinx 14U vs LI Edge (II Galati) (W 4-3)
 LOCATION:The Rinx\, 660 Terry Road\, Hauppauge\, NY 11788
 DESCRIPTION:LIAHL\nFinal: W 4-3\nSchedule: https://www.rinxhockeyclub.com/s
  chedule-14u
@@ -336,7 +336,7 @@ UID:gamesheet-3175955@rinxhockeyclub.com
 DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:Rinx 14U vs Nyc Cyclones (Gulbranson) (W 14-0)
+SUMMARY:Rinx 14U vs NYC Cyclones (Gulbranson) (W 14-0)
 LOCATION:The Rinx\, 660 Terry Road\, Hauppauge\, NY 11788
 DESCRIPTION:LIAHL · 14U Silver\nFinal: W 14-0\nSchedule: https://www.rinxh
  ockeyclub.com/schedule-14u
@@ -413,7 +413,7 @@ UID:gamesheet-3185175@rinxhockeyclub.com
 DTSTAMP:20270207T100000Z
 DTSTART;TZID=America/New_York:20270207T100000
 DTEND;TZID=America/New_York:20270207T113000
-SUMMARY:Rinx 14U at Nyc Cyclones (Gulbranson)
+SUMMARY:Rinx 14U at NYC Cyclones (Gulbranson)
 LOCATION:SKy Rink @ Chelsea Piers
 DESCRIPTION:LIAHL · 14U Silver\nSchedule: https://www.rinxhockeyclub.com/s
  chedule-14u

@@ -4,42 +4,42 @@
   {
    "age": "10U",
    "iso": "2026-12-19",
-   "time": "",
+   "time": "16:50",
    "date": "December 19, 2026",
    "title": "10U Clips the Aviators’ Wings, 19-1",
-   "body": "The 10U Squirts grounded the Aviators with a rout, 19-1 at The Rinx. That's six straight league wins, and a 12-1 record.",
-   "link": "",
-   "source": "fallback"
+   "body": "The 10U Squirts grounded the Aviators with a rout, 19-1 at The Rinx. The first period did the damage, with eight goals. That's six straight league wins, and a 12-1 record. Rinx outshot the Aviators 35-3.",
+   "link": "/box-score?event=gamesheet-10u&game=2989483",
+   "source": "gamesheet"
   },
   {
    "age": "14U",
    "iso": "2026-12-19",
-   "time": "",
+   "time": "13:55",
    "date": "December 19, 2026",
    "title": "14U Whips Up a Storm vs. the Cyclones in 14-0 Shutout",
-   "body": "The 14U Bantams weathered the Cyclones and stormed to a shutout rout, 14-0 at The Rinx. That's nine straight league wins, and a 9-0 record.",
-   "link": "",
-   "source": "fallback"
+   "body": "The 14U Bantams weathered the Cyclones and stormed to a dominant shutout, 14-0 at The Rinx. A seven-goal first period broke it open. That's nine straight league wins, and a 9-0 record. Rinx outshot the Cyclones 33-6.",
+   "link": "/box-score?event=gamesheet-14u&game=3175955",
+   "source": "gamesheet"
   },
   {
    "age": "14U",
    "iso": "2026-12-13",
-   "time": "",
+   "time": "10:00",
    "date": "December 13, 2026",
-   "title": "14U Powers Past Li Edge (Ii Galati), 4-3",
-   "body": "The 14U Bantams took care of business against Li Edge (Ii Galati), winning 4-3 at The Rinx. That's eight straight league wins, and a 8-0 record.",
-   "link": "",
-   "source": "fallback"
+   "title": "14U Powers Past LI Edge (II Galati), 4-3",
+   "body": "The 14U Bantams took care of business against LI Edge (II Galati), winning 4-3 at The Rinx. That's eight straight league wins, and an 8-0 record.",
+   "link": "/box-score?event=gamesheet-14u&game=3241466",
+   "source": "gamesheet"
   },
   {
    "age": "10U",
    "iso": "2026-12-12",
-   "time": "",
+   "time": "14:05",
    "date": "December 12, 2026",
    "title": "10U Leaves the Sharks Toothless in 3-2 Win",
-   "body": "The Sharks were left toothless as the 10U Squirts rolled to a nail-biter, 3-2 at The Rinx. That's five straight league wins, and a 11-1 record.",
-   "link": "",
-   "source": "fallback"
+   "body": "The Sharks were left toothless as the 10U Squirts rolled to a nail-biter, 3-2 at The Rinx. That's five straight league wins, and an 11-1 record.",
+   "link": "/box-score?event=league-10u&game=2026-12-12-li-sharks",
+   "source": "team"
   },
   {
    "age": "10U",
@@ -97,7 +97,7 @@
    "time": "14:05",
    "date": "November 21, 2026",
    "title": "10U Takes a Stroll Through North Park, 10-0",
-   "body": "It was a walk in the park for the 10U Squirts, who beat North Park 10-0 at The Rinx. Matthew Grosskurth and Ryan Christman each struck twice, and six others added a goal apiece. Connor Daly and Louie Savola combined on the shutout. The win moves Rinx to 7-1 in league play.",
+   "body": "It was a walk in the park for the 10U Squirts, who beat North Park 10-0 at The Rinx. Matthew Grosskurth and Ryan Christman each struck twice, and six others added a goal apiece. Connor Daly and Louie Savola combined on the shutout. The win moves Rinx to 7-1 in league play. A six-goal third period broke it open.",
    "link": "/box-score?event=league-10u&game=2026-11-21-north-park-lewis",
    "source": "team"
   },
@@ -114,12 +114,12 @@
   {
    "age": "14U",
    "iso": "2026-11-14",
-   "time": "",
+   "time": "12:20",
    "date": "November 14, 2026",
    "title": "14U Clips the Hawks' Wings, 7-2",
-   "body": "The 14U Bantams soared past the Hawks with a commanding win, 7-2 at Dix Hills Ice Rink. That's seven straight league wins, and a 7-0 record.",
-   "link": "",
-   "source": "fallback"
+   "body": "The 14U Bantams soared past the Hawks with a commanding win, 7-2 at Dix Hills Ice Rink. The second period did the damage, with four goals. That's seven straight league wins, and a 7-0 record.",
+   "link": "/box-score?event=gamesheet-14u&game=3181373",
+   "source": "gamesheet"
   },
   {
    "age": "14U",
@@ -170,6 +170,16 @@
    "body": "The 10U Squirts ran the park with a shutout rout, 18-0 at Port Washington Skating Center. Matthew Grosskurth erupted for five goals and Ryan Lupia, Ryan Bachert and DJ Pierre Canel each scored twice, and seven others added a goal apiece. Connor Daly was perfect in net, stopping all five shots. That's six straight league wins, and a 6-0 record.",
    "link": "/box-score?team=10u&game=5942",
    "source": "lihockey"
+  },
+  {
+   "age": "14U",
+   "iso": "2026-10-24",
+   "time": "10:54",
+   "date": "October 24, 2026",
+   "title": "14U Bears Down on the Bruins, 3-1",
+   "body": "The 14U Bantams walked into the Bruins' den and came out with a solid win, 3-1 at Parkwood Ice Rink.",
+   "link": "/box-score?event=gamesheet-14u&game=2990058",
+   "source": "gamesheet"
   },
   {
    "age": "14U",
