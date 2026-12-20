@@ -16,6 +16,13 @@
     "Evan Martin": { "g": 1 },
     "Sean Fox": { "g": 1 }
    }
+  },
+  "6343": {
+   "note": "Corrected by the team: Ari Mazzarone scored 5 goals and Matthew Grosskurth 2 (LIHockey had 4 for Ari and 3 for Matthew).",
+   "skaters": {
+    "Ari Mazzarone": { "g": 5 },
+    "Matthew Grosskurth": { "g": 2 }
+   }
   }
  }
 }
