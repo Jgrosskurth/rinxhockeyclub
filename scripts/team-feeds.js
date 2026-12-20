@@ -68,7 +68,9 @@ function titleCase(text) {
   if (!text || text !== text.toUpperCase()) return text;
   return text.toLowerCase()
     .replace(/\b([a-z])/g, (m, c) => c.toUpperCase())
-    .replace(/\bMc([a-z])/g, (m, c) => `Mc${c.toUpperCase()}`);
+    .replace(/\bMc([a-z])/g, (m, c) => `Mc${c.toUpperCase()}`)
+    // Abbreviations and team numbers stay capitals: "LI Edge (II Galati)".
+    .replace(/\b(?:Li|Ny|Nyc|Pal|Ii|Iii|Iv)\b(?!')/g, (m) => m.toUpperCase());
 }
 
 // Display names for players whose GameSheet / LI Hockey name differs from how
@@ -615,6 +617,9 @@ export async function loadBoxScores(key) {
   }
   if (TEAMS[key]) {
     sources.push({ kind: 'league', file: `stats-lihockey-${key}.json`, href: (id) => `/box-score?team=${key}&game=${id}` });
+    // GameSheet's scoresheet (scores and shots by period, no names): last, for
+    // league games neither the team nor LI Hockey has a box score for.
+    sources.push({ kind: 'league', file: `boxscores-gamesheet-${key}.json`, href: (id) => `/box-score?event=gamesheet-${key}&game=${id}` });
   }
   Object.entries(TOURNAMENT_BOX_SCORES)
     .filter(([event, ev]) => ev.team === key || event === key)

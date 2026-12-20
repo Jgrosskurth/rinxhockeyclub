@@ -14,6 +14,16 @@ GitHub Actions run this as:
         --season 16150 --schedule data/schedule-mid-atlantic.json \
         --out data/boxscores-mid-atlantic.json
 
+League games (--league): LIAHL scoresheets record goals and shots by
+period and the penalties, but no names (every player and goalie is "Not
+Available"), so the Lineups tab is skipped and a game counts as saved once it
+is final. Games another feed already has a box score for (--skip-covered,
+e.g. LI Hockey's) aren't read.
+
+    REAL_CHROME=1 xvfb-run -a python .github/scripts/pull_gamesheet_boxscores.py \
+        --season 15381 --schedule data/schedule-10u.json --league --event "LIAHL · 10U Silver" \
+        --skip-covered data/stats-lihockey-10u.json --out data/boxscores-gamesheet-10u.json
+
 Game ids come from the schedule feed pull_gamesheet.py already writes. Final
 games already in --out are kept as they are, so once every game is saved a
 run doesn't open a browser at all. A game that can't be read keeps its
@@ -53,6 +63,11 @@ def period_label(p):
 def num(v):
     v = (v or "").strip()
     return v if re.fullmatch(r"-?\d+", v) else ""
+
+
+def placeholder(name):
+    """GameSheet's stand-ins for an unnamed goalie or player."""
+    return re.match(r"(not available|empty net)\b", (name or "").strip(), re.I) is not None
 
 
 def build_detail(box, lineups, game):
@@ -126,7 +141,7 @@ def build_detail(box, lineups, game):
     if not goalie_tables:
         for g in box.get("goalies", []):
             team = team_of("", g.get("logo"))
-            if team:
+            if team and not placeholder(g.get("name")):
                 team["goalies"].append({"number": g["number"], "name": title_case(g["name"]), "min": g.get("min", ""),
                                         "sa": "", "ga": "", "sv": "", "svpct": "", "wl": g.get("decision", "")})
     # Some scoresheets record no shots at all (every period 0 for both teams):
@@ -143,7 +158,7 @@ def build_detail(box, lineups, game):
 
     goals = []
     for g in box.get("goals", []):
-        people = g.get("people", [])
+        people = [p for p in g.get("people", []) if not placeholder(p.get("name"))]
         if not people:
             continue
         goals.append({
@@ -155,10 +170,12 @@ def build_detail(box, lineups, game):
     penalties = []
     for p in box.get("penalties", []):
         who = (p.get("people") or [{}])[0]
+        if placeholder(who.get("name")):
+            who = {}
         penalties.append({
             "period": period_label(p.get("period", "")), "time": p.get("time", ""),
             "team": p.get("team", ""), "number": who.get("number", ""),
-            "name": title_case(who.get("name", "")), "infraction": p.get("detail", ""),
+            "name": title_case(who.get("name", "")), "infraction": re.sub(r"^not available\s*·\s*", "", p.get("detail", ""), flags=re.I),
         })
 
     # Game leaders across both teams (from the lineups).
@@ -183,6 +200,11 @@ def build_detail(box, lineups, game):
         date_long, iso = d.strftime("%A, %B %-d, %Y"), d.strftime("%Y-%m-%d")
         time_str = m.group(2) or ""
     status = (box.get("status") or "FINAL").title().replace("/Ot", "/OT").replace("/So", "/SO")
+    if game.get("league"):
+        # As LI Hockey's league box scores: division, game type, date and time.
+        day = re.sub(r",\s*\d{4}$", "", date_long)
+        info = [game.get("event", ""), info[1] if len(info) > 1 else "Regular Season",
+                f"{day} · {time_str}" if time_str else day] + info[3:4]
     return {
         "league": game.get("event", ""), "info": info, "status": status,
         "dateLong": date_long, "isoDate": iso, "time": time_str,
@@ -192,9 +214,31 @@ def build_detail(box, lineups, game):
     }
 
 
-def complete(entry):
+def complete(entry, league=False):
     d = (entry or {}).get("detail") or {}
-    return d.get("status", "").lower().startswith("final") and all(t.get("skaters") for t in d.get("teams", []))
+    if not d.get("status", "").lower().startswith("final"):
+        return False
+    # League scoresheets have no lineups: final with goals by period is all there is.
+    return bool(d.get("periodLabels")) if league else all(t.get("skaters") for t in d.get("teams", []))
+
+
+def covered_days(paths):
+    """isoDates of games other feeds already have box scores for."""
+    days = set()
+    for path in paths:
+        try:
+            feed = json.loads(Path(path).read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        days |= {(g.get("detail") or {}).get("isoDate") for g in feed.get("games", [])}
+    return days - {None, ""}
+
+
+def iso_of(date):
+    try:
+        return datetime.strptime(date, "%b %d, %Y").strftime("%Y-%m-%d")
+    except (TypeError, ValueError):
+        return ""
 
 
 def main():
@@ -204,15 +248,22 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--event", default="", help="label shown above the score (default: schedule page title)")
     ap.add_argument("--refresh", action="store_true", help="re-read games already saved")
+    ap.add_argument("--league", action="store_true", help="league scoresheets: no lineups, no names")
+    ap.add_argument("--skip-covered", nargs="*", default=[], help="feeds whose games needn't be read (same date)")
+    ap.add_argument("--max", type=int, default=0, help="read at most this many games per run, newest first")
     args = ap.parse_args()
 
     sched = json.loads(Path(args.schedule).read_text(encoding="utf-8"))
     event = args.event or (sched.get("last_page_title", "").split("|")[-1].split("»")[0].strip())
-    wanted = [g for g in sched.get("games", []) if g.get("gameId") and g.get("result")]
+    covered = covered_days(args.skip_covered)
+    wanted = [g for g in sched.get("games", []) if re.fullmatch(r"\d+", str(g.get("gameId") or "")) and g.get("result")
+              and iso_of(g.get("date")) not in covered]
     old = {}
     if Path(args.out).exists():
         old = {g["id"]: g for g in json.loads(Path(args.out).read_text(encoding="utf-8")).get("games", [])}
-    todo = [g for g in wanted if args.refresh or not complete(old.get(g["gameId"]))]
+    todo = [g for g in wanted if args.refresh or not complete(old.get(g["gameId"]), args.league)]
+    if args.max:
+        todo = sorted(todo, key=lambda g: iso_of(g.get("date")), reverse=True)[:args.max]
     print(f"[boxscores] {len(wanted)} final games, {len(todo)} to read", file=sys.stderr)
 
     fresh = {}
@@ -241,15 +292,19 @@ def main():
                     box = page.evaluate(box_js)
                     lineups = {"tables": []}
                     try:
+                        if args.league:
+                            raise LookupError("league scoresheets have no lineups")
                         page.get_by_role("button", name="Lineups", exact=True).first.click()
                         page.wait_for_function(
                             "() => [...document.querySelectorAll('th')].some((h) => h.textContent.trim().toUpperCase() === 'PLAYER')",
                             timeout=30000, polling=1000)
                         page.wait_for_timeout(1000)
                         lineups = page.evaluate(lineups_js)
+                    except LookupError:
+                        pass
                     except Exception as e:  # box score still useful without the lineups
                         print(f"[boxscores] {gid}: lineups not read ({e.__class__.__name__})", file=sys.stderr)
-                    detail = build_detail(box, lineups, {**g, "event": event})
+                    detail = build_detail(box, lineups, {**g, "event": event, "league": args.league})
                     fresh[gid] = {"id": gid, "url": url, "date": g.get("date", ""), "opponent": g.get("opponent", ""), "detail": detail}
                     print(f"[boxscores] {gid}: {detail['teams'][0]['name']} {detail['teams'][0]['total']}-"
                           f"{detail['teams'][1]['total']} {detail['teams'][1]['name']}, {len(detail['goals'])} goals, "

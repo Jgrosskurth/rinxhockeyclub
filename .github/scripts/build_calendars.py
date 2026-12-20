@@ -227,7 +227,9 @@ def title_case(text):
     """ALL CAPS -> Title Case ('MCCARTHY' -> 'McCarthy'); mixed case is kept."""
     if not text or text != text.upper():
         return text
-    return re.sub(r'\bMc([a-z])', lambda m: 'Mc' + m[1].upper(), text.title())
+    text = re.sub(r'\bMc([a-z])', lambda m: 'Mc' + m[1].upper(), text.title())
+    # Abbreviations and team numbers stay capitals: 'LI Edge (II Galati)'.
+    return re.sub(r"\b(?:Li|Ny|Nyc|Pal|Ii|Iii|Iv)\b(?!')", lambda m: m[0].upper(), text)
 
 
 # As TEAM_DISPLAY in scripts/team-feeds.js

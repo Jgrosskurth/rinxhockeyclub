@@ -17,6 +17,10 @@ import { teamLogo, RINX_LOGO } from '../../scripts/team-logos.js';
 // - League games LIHockey.com doesn't list (/box-score?event=league-10u&game=<id>),
 //   kept by hand in data/boxscores-league-<team>.json the same way. They are
 //   listed with the team's other league games.
+// - Any other league game (/box-score?event=gamesheet-10u&game=2989483), from
+//   its GameSheet scoresheet (pull_gamesheet_boxscores.py --league, saved in
+//   data/boxscores-gamesheet-<team>.json): goals and shots by period and the
+//   penalties, without names, since LIAHL scoresheets don't record them.
 // Without ?game, lists every box score.
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -44,6 +48,13 @@ const EVENTS = {
     club: true,
     league: true,
   },
+  ...Object.fromEntries(Object.keys(TEAMS).map((key) => [`gamesheet-${key}`, {
+    label: 'League games',
+    team: key,
+    feed: `boxscores-gamesheet-${key}`,
+    league: true,
+    scoresheet: true,
+  }])),
 };
 
 // Where a game came from: drives the hero line, links and source note.
@@ -56,6 +67,16 @@ function sourceOf(key, eventKey) {
       backPath: TEAMS[key].schedulePath,
       backLabel: `${TEAMS[key].label} schedule`,
       note: 'Box score reported by the team.',
+    };
+  }
+  if (ev?.scoresheet) {
+    return {
+      site: 'GameSheet',
+      league: true,
+      backPath: TEAMS[key].schedulePath,
+      backLabel: `${TEAMS[key].label} schedule`,
+      noteLink: 'GameSheet',
+      note: ', the league’s official scoresheet. It doesn’t name the goal scorers or goalies for league games.',
     };
   }
   if (ev) {
@@ -129,7 +150,7 @@ function hero(d, game, key, src) {
       </tbody>
     </table>` : '';
   // GameSheet: "Game #6"; LI Hockey: the division line
-  const meta = src.site === 'GameSheet' ? d.info[0] : d.info[1];
+  const meta = src.site === 'GameSheet' && !src.league ? d.info[0] : d.info[1];
   const time = d.time || (d.info.find((l) => /\d:\d\d\s*[AP]M/i.test(l)) || '').split('·').pop().trim();
   return `
     <header class="bx-hero">
@@ -228,7 +249,8 @@ function scoringSummary(d, key) {
   if (!d.goals?.length) return '';
   // every period gets a heading (OT only when there was an OT goal); goals the
   // team reported without a period are one list, in the order they were scored
-  const byPeriod = [...new Set([...d.periodLabels, ...d.goals.map((g) => g.period)])]
+  const labels = d.goals.every((g) => !g.period) ? [] : d.periodLabels;
+  const byPeriod = [...new Set([...labels, ...d.goals.map((g) => g.period)])]
     .map((p) => [p, d.goals.filter((g) => g.period === p)]);
   const feedLogo = (name) => d.teams.find((t) => t.name === name)?.logo || '';
   return `
@@ -341,22 +363,25 @@ function indexList(games, key, href) {
 function indexHtml(feeds, events) {
   const section = (title, items) => `<section class="bx-section"><h2 class="bx-h2">${esc(title)}</h2>${items ? `<ul class="bx-index">${items}</ul>` : '<p class="bx-none">No box scores posted yet.</p>'}</section>`;
   const lists = Object.keys(TEAMS).map((key) => {
-    // LIHockey's league games plus the ones kept by hand, newest first. A
-    // game in both is listed once, as the team reported it.
-    const byHand = Object.entries(EVENTS)
-      .filter(([, ev]) => ev.team === key && ev.league)
+    // League games kept by hand, then LIHockey's, then GameSheet's
+    // scoresheets, newest first. A game in more than one is listed once, from
+    // the first of those that has it.
+    const fromEvents = (scoresheet) => Object.entries(EVENTS)
+      .filter(([, ev]) => ev.team === key && ev.league && !ev.scoresheet === !scoresheet)
       .flatMap(([ek, ev]) => (events[ev.feed]?.games || [])
         .map((g) => ({ ...g, boxHref: `/box-score?event=${ek}&amp;game=${esc(g.id)}` })));
     const day = (g) => {
       const [y, m, d] = (g.detail?.isoDate || '').split('-');
       return { date: y ? `${MONTHS[+m - 1]} ${+d}, ${y}` : '', opponent: g.opponent };
     };
-    const league = [
-      ...(feeds[key]?.games || [])
-        .filter((g) => !byHand.some((h) => sameGame(day(g), day(h))))
-        .map((g) => ({ ...g, boxHref: `/box-score?team=${key}&amp;game=${esc(g.id)}` })),
-      ...byHand,
-    ].sort((a, b) => (b.detail?.isoDate || '').localeCompare(a.detail?.isoDate || ''));
+    const league = [];
+    [
+      fromEvents(false),
+      (feeds[key]?.games || []).map((g) => ({ ...g, boxHref: `/box-score?team=${key}&amp;game=${esc(g.id)}` })),
+      fromEvents(true),
+    ].forEach((games) => league.push(...games
+      .filter((g) => !league.some((h) => sameGame(day(g), day(h))))));
+    league.sort((a, b) => (b.detail?.isoDate || '').localeCompare(a.detail?.isoDate || ''));
     const items = indexList(league, key, (g) => g.boxHref);
     const tournaments = Object.entries(EVENTS)
       .filter(([, ev]) => ev.team === key && !ev.league && events[ev.feed]?.games?.length)
@@ -367,7 +392,7 @@ function indexHtml(feeds, events) {
       .join('');
     return section(TEAMS[key].label, items) + tournaments;
   }).join('');
-  return `<header class="bx-hero bx-hero-index"><h1 class="bx-index-h1">Box Scores</h1><p class="bx-foot">League games from LIHockey.com &middot; tournament games from GameSheet &middot; exhibition games from the team</p></header><div class="bx-layout bx-layout-index"><div class="bx-main">${lists}</div></div>`;
+  return `<header class="bx-hero bx-hero-index"><h1 class="bx-index-h1">Box Scores</h1><p class="bx-foot">League games from LIHockey.com and GameSheet &middot; tournament games from GameSheet &middot; exhibition games from the team</p></header><div class="bx-layout bx-layout-index"><div class="bx-main">${lists}</div></div>`;
 }
 
 const getJson = (name) => fetch(`${FEED_BASE}/${name}.json`)
@@ -399,6 +424,7 @@ export default async function decorate(block) {
   const game = (feed?.games || []).find((g) => String(g.id) === id);
   if (!game?.detail?.teams?.length) {
     let when = event ? 'Tournament box scores are saved from GameSheet within a day of the game.' : 'Box scores usually appear on LIHockey.com a few days after the game.';
+    if (event?.scoresheet) when = 'League box scores are saved from GameSheet within a day of the game.';
     if (event?.club) when = `${event.league ? 'League' : 'Exhibition'} box scores are added once the team reports the game.`;
     block.innerHTML = `<div class="bx-missing"><h1>Box score not available</h1><p>This game’s box score hasn’t been posted yet. ${when}</p><p><a class="bx-btn bx-btn-solid" href="${esc(src.backPath || '/schedule')}">Back to the schedule</a> <a class="bx-btn" href="/box-score">All box scores</a></p></div>`;
     return;

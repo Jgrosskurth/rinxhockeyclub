@@ -15,6 +15,7 @@ first), so two games against the Islanders don't share a headline.
 """
 
 import hashlib
+import re
 
 NUMBER = {1: 'one', 2: 'two', 3: 'three', 4: 'four', 5: 'five', 6: 'six', 7: 'seven', 8: 'eight',
           9: 'nine', 10: 'ten', 11: 'eleven', 12: 'twelve'}
@@ -325,9 +326,12 @@ def periods_line(rinx, opp, seed):
 
 
 def shots_line(rinx, opp, opp_name):
-    """Shots, when both teams' goalies are in the box score."""
-    ours = sum(n(g.get('sa')) for g in opp.get('goalies') or [])
-    theirs = sum(n(g.get('sa')) for g in rinx.get('goalies') or [])
+    """Shots, from the scoresheet's team shots or both teams' goalies."""
+    if str(rinx.get('shots') or '').isdigit() and str(opp.get('shots') or '').isdigit():
+        ours, theirs = n(rinx['shots']), n(opp['shots'])
+    else:
+        ours = sum(n(g.get('sa')) for g in opp.get('goalies') or [])
+        theirs = sum(n(g.get('sa')) for g in rinx.get('goalies') or [])
     if ours >= 25 and ours >= 3 * max(theirs, 1):
         return f"Rinx outshot {opp_name} {ours}-{theirs}"
     return ''
@@ -343,6 +347,11 @@ def first_goal_line(goals, them, seed):
         return pick([f"{who} opened the scoring, and that was all Rinx needed",
                      f"{who}'s opener held up as the game-winner"], seed, 'gwg')
     return ''
+
+
+def a_or_an(score):
+    """'an 8-0 record', 'an 11-1 record', 'a 9-0 record'."""
+    return 'an' if re.match(r'(?:8|11|18)\b', score) else 'a'
 
 
 def story(detail, team, opp_raw, opp_name, seed, where, names=None, context='', record=''):
@@ -367,7 +376,7 @@ def headline(team, us, them, opp_raw, opp_name, iso=''):
     age = team['age']
     score = f'{max(us, them)}-{min(us, them)}'
     if us == them:
-        return f'{age} Battles {opp_name} to a {score} Tie'
+        return f'{age} Battles {opp_name} to {a_or_an(score)} {score} Tie'
     if us < them:
         return f'{age} Edged by {opp_name}, {score}' if them - us == 1 else f'{age} Falls to {opp_name}'
     beat = rotate(theme_for(opp_raw)['beat'], age, opp_raw, iso, 'beat').format(opp=opp_name)
@@ -412,7 +421,7 @@ def write(team, us, them, opp_raw, opp_name, seed, where, rinx=None, opp=None, g
         return headline(team, us, them, opp_raw, opp_name, iso), body
     # Losses and ties: honest and upbeat, no theme.
     if us == them:
-        lead = f'The {label} and {opp_name} skated to a {score} tie {where}{tail}.'
+        lead = f'The {label} and {opp_name} skated to {a_or_an(score)} {score} tie {where}{tail}.'
     elif them - us == 1:
         lead = f'The {label} came up a goal short against {opp_name}, {score}, {where}{tail}.'
     else:

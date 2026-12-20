@@ -15,6 +15,10 @@ And it fills in the score of a GameSheet game that has none yet from a box
 score the team reported (data/boxscores-league-<team>.json), tagged
 "scoreSource": "team", until GameSheet posts the score itself.
 
+And it copies the goals and shots by period from GameSheet's scoresheet
+(data/boxscores-gamesheet-<team>.json) into a team-reported box score that
+has none, when the final scores agree.
+
 Runs in pull-schedule.yml after both pulls. Safe to rerun: earlier fills are
 dropped before matching again.
 """
@@ -111,6 +115,48 @@ def fill_scores(key, games):
             print(f"[{key}] score for {g.get('date')} vs {g.get('opponent')} from the team: {hit['score']} {hit['result']}")
 
 
+def add_scoresheet_lines(key):
+    """Periods and shots from GameSheet's scoresheet for team-reported box
+    scores without them (same date, same final score)."""
+    path = DATA / f'boxscores-league-{key}.json'
+    kept = read(path)
+    sheets = {(g.get('detail') or {}).get('isoDate'): g['detail']
+              for g in (read(DATA / f'boxscores-gamesheet-{key}.json') or {}).get('games') or []
+              if (g.get('detail') or {}).get('periodLabels')}
+    if not isinstance(kept, dict) or not sheets:
+        return
+
+    def split(teams):
+        us = next((t for t in teams if 'rinx' in (t.get('name') or '').lower()), None)
+        return us, next((t for t in teams if t is not us), None)
+
+    changed = False
+    for g in kept.get('games') or []:
+        d = g.get('detail') or {}
+        sheet = sheets.get(d.get('isoDate'))
+        if not sheet or d.get('periodLabels') or len(d.get('teams') or []) != 2 or len(sheet.get('teams') or []) != 2:
+            continue
+        ours, theirs = split(d['teams'])
+        s_ours, s_theirs = split(sheet['teams'])
+        if not (ours and theirs and s_ours and s_theirs):
+            continue
+        if (str(ours.get('total')), str(theirs.get('total'))) != (str(s_ours.get('total')), str(s_theirs.get('total'))):
+            print(f"[{key}] {d['isoDate']}: GameSheet's score ({s_ours.get('total')}-{s_theirs.get('total')}) "
+                  f"differs from the team's ({ours.get('total')}-{theirs.get('total')}), periods not copied")
+            continue
+        d['periodLabels'] = sheet['periodLabels']
+        for t, st in ((ours, s_ours), (theirs, s_theirs)):
+            t['periods'] = st.get('periods') or []
+            if st.get('shots') and not t.get('shots'):
+                t['shots'], t['shotsByPeriod'] = st['shots'], st.get('shotsByPeriod') or []
+        if not d.get('time') and sheet.get('time'):
+            d['time'] = sheet['time']
+        changed = True
+        print(f"[{key}] {d['isoDate']}: goals and shots by period from GameSheet")
+    if changed:
+        path.write_text(json.dumps(kept, indent=1, ensure_ascii=False) + '\n')
+
+
 def fill(key):
     path = DATA / f'schedule-{key}.json'
     schedule = read(path)
@@ -123,6 +169,7 @@ def fill(key):
             print(f"[{key}] dropped {g.get('date')} vs {g.get('opponent')} (not played)")
     schedule['games'] = [g for g in schedule.get('games') or [] if str(g.get('gameId')) not in drop]
     fill_scores(key, schedule['games'])
+    add_scoresheet_lines(key)
     lihockey = read(DATA / f'stats-lihockey-{key}.json')
     if not isinstance(lihockey, dict):
         print(f'[{key}] LI Hockey feed missing, no fill', file=sys.stderr)

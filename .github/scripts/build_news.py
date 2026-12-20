@@ -25,7 +25,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_calendars import DATA, same_game, tidy_team  # noqa: E402
-from news_story import headline, register, story, write  # noqa: E402
+from news_story import a_or_an, headline, register, story, write  # noqa: E402
 
 TEAMS = {
     '10u': {'age': '10U', 'label': '10U Squirts', 'coach': "O['’]Donoghue",
@@ -153,13 +153,18 @@ def league_record(key, iso):
     if upto[-1] != 'W':
         return ''
     if streak >= 3:
-        return f"That's {NUMBER_WORDS.get(streak, streak)} straight league wins, and a {rec} record."
+        return f"That's {NUMBER_WORDS.get(streak, streak)} straight league wins, and {a_or_an(rec)} {rec} record."
     return f'The win moves Rinx to {rec} in league play.'
 
 
 def sides(detail):
     rinx = next(t for t in detail['teams'] if 'rinx' in t['name'].lower())
     return rinx, next(t for t in detail['teams'] if t is not rinx)
+
+
+def has_lines(detail):
+    """True when a box score has goals by period (GameSheet's scoresheet)."""
+    return len(detail.get('teams') or []) == 2 and all(t.get('periods') for t in detail['teams'])
 
 
 def has_box(detail):
@@ -244,7 +249,7 @@ def build():
         by_hand = []
         for g in read(f'boxscores-league-{key}.json').get('games', []):
             d = g.get('detail') or {}
-            if not d.get('isoDate') or d.get('status') != 'Final' or not has_box(d):
+            if not d.get('isoDate') or d.get('status') != 'Final' or not (has_box(d) or has_lines(d)):
                 continue
             rinx, opp = sides(d)
             title, body = league_card(d, team, key, g.get('opponent') or opp['name'], not rinx_away(d))
@@ -284,6 +289,21 @@ def build():
             cards.append(card(team, iso, clock(' '.join(d.get('info') or [])), title, body,
                               f"/box-score?team={key}&game={g['id']}", 'lihockey'))
             seen.append((iso, g.get('score')))
+
+        # Other league games, from GameSheet's scoresheet (scores and shots by period)
+        for g in read(f'boxscores-gamesheet-{key}.json').get('games', []):
+            d = g.get('detail') or {}
+            iso = d.get('isoDate')
+            if not iso or not d.get('status', '').startswith('Final') or not has_lines(d):
+                continue
+            rinx, opp = sides(d)
+            day = {'date': datetime.strptime(iso, '%Y-%m-%d').strftime('%b %d, %Y'), 'opponent': g.get('opponent', '')}
+            if any(c['iso'] == iso and c['age'] == team['age'] for c in cards) or any(same_game(day, h) for h in by_hand):
+                continue
+            title, body = league_card(d, team, key, g.get('opponent') or opp['name'], not rinx_away(d))
+            cards.append(card(team, iso, clock(d.get('time', '')), title, body,
+                              f"/box-score?event=gamesheet-{key}&game={g['id']}", 'gamesheet'))
+            seen.append((iso, f"{rinx['total']}-{opp['total']}"))
 
         # Tournament games with GameSheet box scores
         for event_key, event_name, short_event in team['events']:

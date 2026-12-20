@@ -75,6 +75,19 @@ jobs:
       - name: League player stats from LIHockey.com box scores
         run: python .github/scripts/pull_lihockey.py
 
+      # League box scores from GameSheet, for games LIHockey.com has none for
+      # (it has refused the runner since Dec 2026). LIAHL scoresheets have goals
+      # and shots by period and penalties, but no player names. Saved games
+      # are skipped; at most 4 new ones per team per run.
+      - name: League box scores (GameSheet game pages)
+        continue-on-error: true
+        timeout-minutes: 25
+        env:
+          REAL_CHROME: '1'
+        run: |
+          xvfb-run -a python .github/scripts/pull_gamesheet_boxscores.py --season 15381 --schedule data/schedule-10u.json --league --event "LIAHL · 10U Silver" --skip-covered data/stats-lihockey-10u.json --max 4 --out data/boxscores-gamesheet-10u.json
+          xvfb-run -a python .github/scripts/pull_gamesheet_boxscores.py --season 15381 --schedule data/schedule-14u.json --league --event "LIAHL · 14U Silver" --skip-covered data/stats-lihockey-14u.json --max 4 --out data/boxscores-gamesheet-14u.json
+
       - name: Fill in league games GameSheet doesn't list, from LIHockey.com
         run: python .github/scripts/fill_league_games.py
 
