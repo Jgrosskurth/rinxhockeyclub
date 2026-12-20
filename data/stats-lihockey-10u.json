@@ -3,16 +3,16 @@
  "source": "lihockey.com",
  "team": "10u",
  "teamPage": "https://lihockey.com/teams/1162/",
- "updated": "2026-12-20T03:17:50+00:00",
+ "updated": "2026-12-20T21:17:11+00:00",
  "players": [
   {
    "name": "Matthew Grosskurth",
    "number": "75",
    "pos": "",
-   "gp": "11",
-   "g": "23",
+   "gp": "12",
+   "g": "25",
    "a": "0",
-   "pts": "23",
+   "pts": "25",
    "plusminus": "0",
    "pim": "4"
   },
@@ -20,10 +20,10 @@
    "name": "Donald Pierre Canel",
    "number": "11",
    "pos": "",
-   "gp": "7",
-   "g": "13",
+   "gp": "8",
+   "g": "14",
    "a": "0",
-   "pts": "13",
+   "pts": "14",
    "plusminus": "0",
    "pim": "0"
   },
@@ -31,12 +31,23 @@
    "name": "Sean Fox",
    "number": "18",
    "pos": "",
-   "gp": "8",
+   "gp": "9",
+   "g": "14",
+   "a": "0",
+   "pts": "14",
+   "plusminus": "0",
+   "pim": "0"
+  },
+  {
+   "name": "Aiden Brown",
+   "number": "98",
+   "pos": "",
+   "gp": "10",
    "g": "12",
    "a": "0",
    "pts": "12",
    "plusminus": "0",
-   "pim": "0"
+   "pim": "3"
   },
   {
    "name": "Jorge Leonardo",
@@ -50,68 +61,57 @@
    "pim": "2"
   },
   {
-   "name": "Aiden Brown",
-   "number": "98",
+   "name": "Ryan Bachert",
+   "number": "4",
    "pos": "",
    "gp": "9",
-   "g": "10",
+   "g": "11",
    "a": "0",
-   "pts": "10",
+   "pts": "11",
    "plusminus": "0",
-   "pim": "3"
+   "pim": "10"
   },
   {
    "name": "Ari Mazzarone",
    "number": "19",
    "pos": "",
-   "gp": "4",
-   "g": "8",
+   "gp": "5",
+   "g": "9",
    "a": "0",
-   "pts": "8",
+   "pts": "9",
    "plusminus": "0",
    "pim": "0"
-  },
-  {
-   "name": "Ryan Bachert",
-   "number": "4",
-   "pos": "",
-   "gp": "8",
-   "g": "8",
-   "a": "0",
-   "pts": "8",
-   "plusminus": "0",
-   "pim": "10"
-  },
-  {
-   "name": "Ryan Lupia",
-   "number": "96",
-   "pos": "",
-   "gp": "6",
-   "g": "7",
-   "a": "0",
-   "pts": "7",
-   "plusminus": "0",
-   "pim": "1"
   },
   {
    "name": "Tristen Pajak",
    "number": "21",
    "pos": "",
-   "gp": "6",
-   "g": "7",
+   "gp": "7",
+   "g": "9",
    "a": "0",
-   "pts": "7",
+   "pts": "9",
    "plusminus": "0",
    "pim": "1"
+  },
+  {
+   "name": "Ryan Lupia",
+   "number": "96",
+   "pos": "",
+   "gp": "7",
+   "g": "8",
+   "a": "0",
+   "pts": "8",
+   "plusminus": "0",
+   "pim": "2"
   },
   {
    "name": "Stephen Kull",
    "number": "28",
    "pos": "",
-   "gp": "5",
-   "g": "5",
+   "gp": "6",
+   "g": "6",
    "a": "0",
-   "pts": "5",
+   "pts": "6",
    "plusminus": "0",
    "pim": "2"
   },
@@ -138,6 +138,17 @@
    "pim": "0"
   },
   {
+   "name": "Nicholas Capozzoli",
+   "number": "90",
+   "pos": "",
+   "gp": "4",
+   "g": "3",
+   "a": "0",
+   "pts": "3",
+   "plusminus": "0",
+   "pim": "1"
+  },
+  {
    "name": "Ryan Christman",
    "number": "",
    "pos": "",
@@ -158,17 +169,6 @@
    "pts": "2",
    "plusminus": "0",
    "pim": "0"
-  },
-  {
-   "name": "Nicholas Capozzoli",
-   "number": "",
-   "pos": "",
-   "gp": "3",
-   "g": "2",
-   "a": "0",
-   "pts": "2",
-   "plusminus": "0",
-   "pim": "1"
   },
   {
    "name": "Connor Hassett",
@@ -251,6 +251,356 @@
   }
  ],
  "games": [
+  {
+   "id": "6370",
+   "date": "Dec 20",
+   "home": false,
+   "opponent": "Aviator Hockey 10U Silver - Janss",
+   "result": "W",
+   "score": "16-1",
+   "box": {
+    "skaters": [
+     {
+      "id": "8368",
+      "name": "Ryan Bachert",
+      "number": "4",
+      "g": 3,
+      "a": 0,
+      "pts": 3,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "7087",
+      "name": "Sean Fox",
+      "number": "18",
+      "g": 2,
+      "a": 0,
+      "pts": 2,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "7088",
+      "name": "Matthew Grosskurth",
+      "number": "75",
+      "g": 2,
+      "a": 0,
+      "pts": 2,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "7091",
+      "name": "Tristen Pajak",
+      "number": "21",
+      "g": 2,
+      "a": 0,
+      "pts": 2,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "8370",
+      "name": "Aiden Brown",
+      "number": "98",
+      "g": 2,
+      "a": 0,
+      "pts": 2,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "9068",
+      "name": "Stephen Kull",
+      "number": "28",
+      "g": 1,
+      "a": 0,
+      "pts": 1,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "8371",
+      "name": "Donald Pierre Canel",
+      "number": "11",
+      "g": 1,
+      "a": 0,
+      "pts": 1,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "8369",
+      "name": "Nicholas Capozzoli",
+      "number": "90",
+      "g": 1,
+      "a": 0,
+      "pts": 1,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "9069",
+      "name": "Ari Mazzarone",
+      "number": "19",
+      "g": 1,
+      "a": 0,
+      "pts": 1,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "7090",
+      "name": "Ryan Lupia",
+      "number": "96",
+      "g": 1,
+      "a": 0,
+      "pts": 1,
+      "pim": 1,
+      "plusminus": 0,
+      "sog": 0
+     }
+    ],
+    "goalies": []
+   },
+   "detail": {
+    "league": "LIAHL · 10U Silver",
+    "status": "Final",
+    "periodLabels": [
+     "1",
+     "2",
+     "3"
+    ],
+    "teams": [
+     {
+      "side": "away",
+      "name": "Rinx Hockey 10U Silver - O'Donoghue",
+      "record": "11-1-0-0",
+      "abbr": "RINX",
+      "periods": [
+       "5",
+       "6",
+       "5"
+      ],
+      "total": "16",
+      "skaters": [
+       {
+        "name": "Ryan Bachert",
+        "number": "4",
+        "badge": "Hat trick",
+        "g": "3",
+        "a": "0",
+        "pts": "3",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Sean Fox",
+        "number": "18",
+        "badge": "",
+        "g": "2",
+        "a": "0",
+        "pts": "2",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Matthew Grosskurth",
+        "number": "75",
+        "badge": "",
+        "g": "2",
+        "a": "0",
+        "pts": "2",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Tristen Pajak",
+        "number": "21",
+        "badge": "",
+        "g": "2",
+        "a": "0",
+        "pts": "2",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Aiden Brown",
+        "number": "98",
+        "badge": "",
+        "g": "2",
+        "a": "0",
+        "pts": "2",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Stephen Kull",
+        "number": "28",
+        "badge": "",
+        "g": "1",
+        "a": "0",
+        "pts": "1",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Donald Pierre Canel",
+        "number": "11",
+        "badge": "",
+        "g": "1",
+        "a": "0",
+        "pts": "1",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Nicholas Capozzoli",
+        "number": "90",
+        "badge": "",
+        "g": "1",
+        "a": "0",
+        "pts": "1",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Ari Mazzarone",
+        "number": "19",
+        "badge": "",
+        "g": "1",
+        "a": "0",
+        "pts": "1",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Ryan Lupia",
+        "number": "96",
+        "badge": "",
+        "g": "1",
+        "a": "0",
+        "pts": "1",
+        "pim": "1",
+        "plusminus": "0",
+        "sog": "0"
+       }
+      ],
+      "goalies": [],
+      "totals": {
+       "g": "16",
+       "a": "0",
+       "pts": "16",
+       "pim": "1"
+      }
+     },
+     {
+      "side": "home",
+      "name": "Aviator Hockey 10U Silver - Janss",
+      "record": "3-6-1-0",
+      "abbr": "NYAHC",
+      "periods": [
+       "0",
+       "0",
+       "1"
+      ],
+      "total": "1",
+      "skaters": [
+       {
+        "name": "Kai Anthony",
+        "number": "7",
+        "badge": "",
+        "g": "1",
+        "a": "0",
+        "pts": "1",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Jaxton Wu",
+        "number": "70",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "1",
+        "plusminus": "0",
+        "sog": "0"
+       }
+      ],
+      "goalies": [],
+      "totals": {
+       "g": "1",
+       "a": "0",
+       "pts": "1",
+       "pim": "1"
+      }
+     }
+    ],
+    "stars": [
+     {
+      "rank": "1",
+      "name": "Ryan Bachert",
+      "team": "Rinx Hockey 10U Silver - O'Donoghue · #4",
+      "line": "3G"
+     },
+     {
+      "rank": "2",
+      "name": "Sean Fox",
+      "team": "Rinx Hockey 10U Silver - O'Donoghue · #18",
+      "line": "2G"
+     },
+     {
+      "rank": "3",
+      "name": "Matthew Grosskurth",
+      "team": "Rinx Hockey 10U Silver - O'Donoghue · #75",
+      "line": "2G"
+     }
+    ],
+    "leaders": [
+     {
+      "cat": "Goals",
+      "name": "#4 Ryan Bachert",
+      "val": "3"
+     },
+     {
+      "cat": "Points",
+      "name": "#4 Ryan Bachert",
+      "val": "3"
+     }
+    ],
+    "info": [
+     "LIAHL · 10U Silver",
+     "Regular Season",
+     "Sunday, December 20 · 3:45 PM"
+    ],
+    "dateLong": "Sunday, December 20, 2026",
+    "venue": "Aviator Sports Center",
+    "isoDate": "2026-12-20",
+    "recap": null
+   },
+   "url": "https://lihockey.com/games/6370/"
+  },
   {
    "id": "6343",
    "date": "Dec 19",
