@@ -250,14 +250,22 @@ def main():
     ap.add_argument("--refresh", action="store_true", help="re-read games already saved")
     ap.add_argument("--league", action="store_true", help="league scoresheets: no lineups, no names")
     ap.add_argument("--skip-covered", nargs="*", default=[], help="feeds whose games needn't be read (same date)")
+    ap.add_argument("--not-played", default="", help="team key in data/games-not-played.json: skip the games listed there")
     ap.add_argument("--max", type=int, default=0, help="read at most this many games per run, newest first")
     args = ap.parse_args()
 
     sched = json.loads(Path(args.schedule).read_text(encoding="utf-8"))
     event = args.event or (sched.get("last_page_title", "").split("|")[-1].split("»")[0].strip())
     covered = covered_days(args.skip_covered)
+    never = set()
+    if args.not_played:
+        try:
+            never = set(json.loads((HERE.parent.parent / "data" / "games-not-played.json").read_text(encoding="utf-8"))
+                        .get(args.not_played) or {})
+        except (OSError, ValueError):
+            pass
     wanted = [g for g in sched.get("games", []) if re.fullmatch(r"\d+", str(g.get("gameId") or "")) and g.get("result")
-              and iso_of(g.get("date")) not in covered]
+              and iso_of(g.get("date")) not in covered and str(g["gameId"]) not in never]
     old = {}
     if Path(args.out).exists():
         old = {g["id"]: g for g in json.loads(Path(args.out).read_text(encoding="utf-8")).get("games", [])}
