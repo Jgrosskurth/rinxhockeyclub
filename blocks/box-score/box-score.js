@@ -365,7 +365,7 @@ function indexHtml(feeds, events) {
   const lists = Object.keys(TEAMS).map((key) => {
     // League games kept by hand, then LIHockey's, then GameSheet's
     // scoresheets, newest first. A game in more than one is listed once, from
-    // the first of those that has it.
+    // the first of those that has player stats (or the first, if none has).
     const fromEvents = (scoresheet) => Object.entries(EVENTS)
       .filter(([, ev]) => ev.team === key && ev.league && !ev.scoresheet === !scoresheet)
       .flatMap(([ek, ev]) => (events[ev.feed]?.games || [])
@@ -374,13 +374,15 @@ function indexHtml(feeds, events) {
       const [y, m, d] = (g.detail?.isoDate || '').split('-');
       return { date: y ? `${MONTHS[+m - 1]} ${+d}, ${y}` : '', opponent: g.opponent };
     };
-    const league = [];
-    [
-      fromEvents(false),
-      (feeds[key]?.games || []).map((g) => ({ ...g, boxHref: `/box-score?team=${key}&amp;game=${esc(g.id)}` })),
-      fromEvents(true),
-    ].forEach((games) => league.push(...games
-      .filter((g) => !league.some((h) => sameGame(day(g), day(h))))));
+    const players = (g) => g.detail?.teams?.some((t) => t.skaters?.length || t.goalies?.length);
+    const all = [
+      ...fromEvents(false),
+      ...(feeds[key]?.games || []).map((g) => ({ ...g, boxHref: `/box-score?team=${key}&amp;game=${esc(g.id)}` })),
+      ...fromEvents(true),
+    ];
+    // A box score with player stats wins over one without (as boxScoreFor).
+    const league = [...all.filter(players), ...all.filter((g) => !players(g))]
+      .filter((g, i, list) => !list.slice(0, i).some((h) => sameGame(day(g), day(h))));
     league.sort((a, b) => (b.detail?.isoDate || '').localeCompare(a.detail?.isoDate || ''));
     const items = indexList(league, key, (g) => g.boxHref);
     const tournaments = Object.entries(EVENTS)
