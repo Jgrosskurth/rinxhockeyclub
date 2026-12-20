@@ -245,11 +245,16 @@ def build():
         def taken(iso, score):
             return (iso, score) in seen
 
-        # League games the team reported itself (they win over LI Hockey's)
+        # League games the team reported itself (they win over LI Hockey's,
+        # unless the team's has no player stats and LI Hockey's does)
+        lih_boxed = {(g.get('detail') or {}).get('isoDate') for g in read(f'stats-lihockey-{key}.json').get('games', [])
+                     if has_box(g.get('detail') or {})}
         by_hand = []
         for g in read(f'boxscores-league-{key}.json').get('games', []):
             d = g.get('detail') or {}
             if not d.get('isoDate') or d.get('status') != 'Final' or not (has_box(d) or has_lines(d)):
+                continue
+            if not has_box(d) and d['isoDate'] in lih_boxed:
                 continue
             rinx, opp = sides(d)
             title, body = league_card(d, team, key, g.get('opponent') or opp['name'], not rinx_away(d))

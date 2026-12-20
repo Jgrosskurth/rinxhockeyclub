@@ -3,16 +3,16 @@
  "source": "lihockey.com",
  "team": "14u",
  "teamPage": "https://lihockey.com/teams/1182/",
- "updated": "2026-12-05T06:32:54+00:00",
+ "updated": "2026-12-20T03:02:35+00:00",
  "players": [
   {
    "name": "Luka Mazzarone",
    "number": "94",
    "pos": "",
-   "gp": "6",
-   "g": "7",
+   "gp": "7",
+   "g": "8",
    "a": "2",
-   "pts": "9",
+   "pts": "10",
    "plusminus": "0",
    "pim": "17"
   },
@@ -20,12 +20,34 @@
    "name": "Konstantinos Krokidis",
    "number": "93",
    "pos": "",
-   "gp": "5",
-   "g": "5",
+   "gp": "6",
+   "g": "6",
    "a": "3",
-   "pts": "8",
+   "pts": "9",
    "plusminus": "0",
    "pim": "1"
+  },
+  {
+   "name": "Thomas Klingensmith",
+   "number": "53",
+   "pos": "",
+   "gp": "7",
+   "g": "3",
+   "a": "5",
+   "pts": "8",
+   "plusminus": "0",
+   "pim": "2"
+  },
+  {
+   "name": "Jake Totans",
+   "number": "20",
+   "pos": "",
+   "gp": "6",
+   "g": "5",
+   "a": "1",
+   "pts": "6",
+   "plusminus": "0",
+   "pim": "0"
   },
   {
    "name": "Ryan Ohliger",
@@ -50,17 +72,6 @@
    "pim": "4"
   },
   {
-   "name": "Jake Totans",
-   "number": "",
-   "pos": "",
-   "gp": "5",
-   "g": "4",
-   "a": "1",
-   "pts": "5",
-   "plusminus": "0",
-   "pim": "0"
-  },
-  {
    "name": "Dylan Lashuk",
    "number": "",
    "pos": "",
@@ -72,21 +83,10 @@
    "pim": "2"
   },
   {
-   "name": "Thomas Klingensmith",
-   "number": "53",
-   "pos": "",
-   "gp": "6",
-   "g": "3",
-   "a": "2",
-   "pts": "5",
-   "plusminus": "0",
-   "pim": "2"
-  },
-  {
    "name": "Camden Collins",
-   "number": "57",
+   "number": "3",
    "pos": "",
-   "gp": "6",
+   "gp": "7",
    "g": "2",
    "a": "2",
    "pts": "4",
@@ -97,7 +97,7 @@
    "name": "Luke Ventura",
    "number": "88",
    "pos": "",
-   "gp": "5",
+   "gp": "6",
    "g": "1",
    "a": "3",
    "pts": "4",
@@ -106,9 +106,9 @@
   },
   {
    "name": "Cameron Fine",
-   "number": "",
+   "number": "19",
    "pos": "",
-   "gp": "4",
+   "gp": "5",
    "g": "3",
    "a": "0",
    "pts": "3",
@@ -117,9 +117,9 @@
   },
   {
    "name": "Brody Arthur",
-   "number": "77",
+   "number": "18",
    "pos": "",
-   "gp": "6",
+   "gp": "7",
    "g": "2",
    "a": "1",
    "pts": "3",
@@ -130,7 +130,7 @@
    "name": "Aedan Dowling",
    "number": "70",
    "pos": "",
-   "gp": "6",
+   "gp": "7",
    "g": "1",
    "a": "2",
    "pts": "3",
@@ -141,7 +141,7 @@
    "name": "Charlie Remsen",
    "number": "94",
    "pos": "",
-   "gp": "5",
+   "gp": "6",
    "g": "0",
    "a": "3",
    "pts": "3",
@@ -152,7 +152,7 @@
    "name": "Nicholas Pulice",
    "number": "11",
    "pos": "",
-   "gp": "6",
+   "gp": "7",
    "g": "1",
    "a": "1",
    "pts": "2",
@@ -161,9 +161,9 @@
   },
   {
    "name": "Samuel Meyer",
-   "number": "32",
+   "number": "10",
    "pos": "",
-   "gp": "5",
+   "gp": "6",
    "g": "0",
    "a": "2",
    "pts": "2",
@@ -174,7 +174,7 @@
    "name": "Daniel Cesa",
    "number": "16",
    "pos": "",
-   "gp": "5",
+   "gp": "6",
    "g": "1",
    "a": "0",
    "pts": "1",
@@ -183,20 +183,20 @@
   },
   {
    "name": "Joseph Capozzoli Jr",
-   "number": "",
+   "number": "13",
    "pos": "",
-   "gp": "5",
+   "gp": "6",
    "g": "1",
    "a": "0",
    "pts": "1",
    "plusminus": "0",
-   "pim": "1"
+   "pim": "3"
   },
   {
    "name": "Connor Scully",
    "number": "94",
    "pos": "",
-   "gp": "5",
+   "gp": "6",
    "g": "0",
    "a": "1",
    "pts": "1",
@@ -205,9 +205,9 @@
   },
   {
    "name": "Bradley Skillman",
-   "number": "46",
+   "number": "31",
    "pos": "G",
-   "gp": "4",
+   "gp": "5",
    "g": "0",
    "a": "0",
    "pts": "0",
@@ -229,12 +229,12 @@
  "goalies": [
   {
    "name": "Bradley Skillman",
-   "number": "46",
-   "gp": 4,
+   "number": "31",
+   "gp": 5,
    "sa": 44,
-   "ga": 8,
+   "ga": 9,
    "sv": 39,
-   "w": 4,
+   "w": 5,
    "l": 0,
    "svpct": "0.886"
   },
@@ -922,6 +922,683 @@
     "recap": null
    },
    "url": "https://lihockey.com/games/6089/"
+  },
+  {
+   "id": "5948",
+   "date": "Oct 24",
+   "home": false,
+   "opponent": "Great Neck Bruins 14U Silver - Bowden",
+   "result": "W",
+   "score": "3-1",
+   "box": {
+    "skaters": [
+     {
+      "id": "930",
+      "name": "Thomas Klingensmith",
+      "number": "88",
+      "g": 0,
+      "a": 3,
+      "pts": 3,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "92",
+      "name": "Jake Totans",
+      "number": "20",
+      "g": 1,
+      "a": 0,
+      "pts": 1,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "602",
+      "name": "Konstantinos Krokidis",
+      "number": "93",
+      "g": 1,
+      "a": 0,
+      "pts": 1,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "605",
+      "name": "Luka Mazzarone",
+      "number": "94",
+      "g": 1,
+      "a": 0,
+      "pts": 1,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "6853",
+      "name": "Cameron Fine",
+      "number": "19",
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "1508",
+      "name": "Brody Arthur",
+      "number": "18",
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "1408",
+      "name": "Connor Scully",
+      "number": "11",
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "916",
+      "name": "Aedan Dowling",
+      "number": "70",
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "832",
+      "name": "Samuel Meyer",
+      "number": "10",
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "192",
+      "name": "Daniel Cesa",
+      "number": "15",
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "160",
+      "name": "Luke Ventura",
+      "number": "97",
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "257",
+      "name": "Camden Collins",
+      "number": "3",
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "262",
+      "name": "Nicholas Pulice",
+      "number": "8",
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "612",
+      "name": "Charlie Remsen",
+      "number": "44",
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "pim": 0,
+      "plusminus": 0,
+      "sog": 0
+     },
+     {
+      "id": "731",
+      "name": "Joseph Capozzoli Jr.",
+      "number": "13",
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "pim": 2,
+      "plusminus": 0,
+      "sog": 0
+     }
+    ],
+    "goalies": [
+     {
+      "id": "1694",
+      "name": "Bradley Skillman",
+      "number": "31",
+      "min": "45:00",
+      "sa": "-",
+      "ga": "1",
+      "sv": "-",
+      "svpct": "-",
+      "wl": "W"
+     }
+    ]
+   },
+   "detail": {
+    "league": "LIAHL · 14U Silver",
+    "status": "Final",
+    "periodLabels": [
+     "1",
+     "2",
+     "3"
+    ],
+    "teams": [
+     {
+      "side": "away",
+      "name": "Rinx Hockey 14U Silver - Skillman",
+      "record": "5-0-0-0",
+      "abbr": "RINX",
+      "periods": [
+       "1",
+       "2",
+       "0"
+      ],
+      "total": "3",
+      "skaters": [
+       {
+        "name": "Thomas Klingensmith",
+        "number": "88",
+        "badge": "",
+        "g": "0",
+        "a": "3",
+        "pts": "3",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Jake Totans",
+        "number": "20",
+        "badge": "",
+        "g": "1",
+        "a": "0",
+        "pts": "1",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Konstantinos Krokidis",
+        "number": "93",
+        "badge": "",
+        "g": "1",
+        "a": "0",
+        "pts": "1",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Luka Mazzarone",
+        "number": "94",
+        "badge": "",
+        "g": "1",
+        "a": "0",
+        "pts": "1",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Cameron Fine",
+        "number": "19",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Brody Arthur",
+        "number": "18",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Connor Scully",
+        "number": "11",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Aedan Dowling",
+        "number": "70",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Samuel Meyer",
+        "number": "10",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Daniel Cesa",
+        "number": "15",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Luke Ventura",
+        "number": "97",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Camden Collins",
+        "number": "3",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Nicholas Pulice",
+        "number": "8",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Charlie Remsen",
+        "number": "44",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Joseph Capozzoli Jr.",
+        "number": "13",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "2",
+        "plusminus": "0",
+        "sog": "0"
+       }
+      ],
+      "goalies": [
+       {
+        "name": "Bradley Skillman",
+        "number": "31",
+        "badge": "",
+        "min": "45:00",
+        "sa": "-",
+        "ga": "1",
+        "sv": "-",
+        "svpct": "-",
+        "wl": "W"
+       }
+      ],
+      "totals": {
+       "g": "3",
+       "a": "3",
+       "pts": "6",
+       "pim": "2"
+      }
+     },
+     {
+      "side": "home",
+      "name": "Great Neck Bruins 14U Silver - Bowden",
+      "record": "3-1-0-0",
+      "abbr": "GNB",
+      "periods": [
+       "1",
+       "0",
+       "0"
+      ],
+      "total": "1",
+      "skaters": [
+       {
+        "name": "John Marks Jr",
+        "number": "97",
+        "badge": "",
+        "g": "1",
+        "a": "0",
+        "pts": "1",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Nash Walkley",
+        "number": "63",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "1",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Logan Maslauskas",
+        "number": "77",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "1",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Michael Dumitriu",
+        "number": "30",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Mason Leibowitz",
+        "number": "9",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Jake Galleggiante",
+        "number": "4",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Jaxon Leibowitz",
+        "number": "7",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Noah Kornvein",
+        "number": "11",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "1",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Hayden Roseman",
+        "number": "22",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Jeremy Vicari",
+        "number": "47",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Alejandro Cordova",
+        "number": "37",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Charles Johnson",
+        "number": "21",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Whitney Pitzer",
+        "number": "5",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Jackson Lee",
+        "number": "93",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Naohito Ishi",
+        "number": "70",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Lukas Farraher",
+        "number": "28",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Luca Campana",
+        "number": "27",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "0",
+        "plusminus": "0",
+        "sog": "0"
+       },
+       {
+        "name": "Jaxon Blasi",
+        "number": "12",
+        "badge": "",
+        "g": "0",
+        "a": "0",
+        "pts": "0",
+        "pim": "2",
+        "plusminus": "0",
+        "sog": "0"
+       }
+      ],
+      "goalies": [
+       {
+        "name": "James Carlin",
+        "number": "31",
+        "badge": "",
+        "min": "45:00",
+        "sa": "-",
+        "ga": "3",
+        "sv": "-",
+        "svpct": "-",
+        "wl": "L"
+       }
+      ],
+      "totals": {
+       "g": "1",
+       "a": "0",
+       "pts": "1",
+       "pim": "5"
+      }
+     }
+    ],
+    "stars": [
+     {
+      "rank": "1",
+      "name": "Thomas Klingensmith",
+      "team": "Rinx Hockey 14U Silver - Skillman · #88",
+      "line": "3A"
+     },
+     {
+      "rank": "2",
+      "name": "Konstantinos Krokidis",
+      "team": "Rinx Hockey 14U Silver - Skillman · #93",
+      "line": "1G"
+     },
+     {
+      "rank": "3",
+      "name": "Jake Totans",
+      "team": "Rinx Hockey 14U Silver - Skillman · #20",
+      "line": "1G"
+     }
+    ],
+    "leaders": [
+     {
+      "cat": "Goals",
+      "name": "#20 Jake Totans",
+      "val": "1"
+     },
+     {
+      "cat": "Assists",
+      "name": "#88 Thomas Klingensmith",
+      "val": "3"
+     },
+     {
+      "cat": "Points",
+      "name": "#88 Thomas Klingensmith",
+      "val": "3"
+     }
+    ],
+    "info": [
+     "LIAHL · 14U Silver",
+     "Regular Season",
+     "Saturday, October 24 · 6:30 PM"
+    ],
+    "dateLong": "Saturday, October 24, 2026",
+    "venue": "Andrew Stergiopoulos Ice Rink",
+    "isoDate": "2026-10-24",
+    "recap": null
+   },
+   "url": "https://lihockey.com/games/5948/"
   },
   {
    "id": "5907",

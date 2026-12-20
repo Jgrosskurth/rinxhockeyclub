@@ -611,7 +611,8 @@ const LEAGUE_BOX_SCORES = { '10u': 'boxscores-league-10u.json' };
 export async function loadBoxScores(key) {
   const sources = [];
   // The team's own league box scores come first, so one the team reported
-  // wins over LI Hockey's for the same game.
+  // wins over LI Hockey's for the same game (unless it has only the score:
+  // see boxScoreFor).
   if (LEAGUE_BOX_SCORES[key]) {
     sources.push({ kind: 'league', file: LEAGUE_BOX_SCORES[key], href: (id) => `/box-score?event=league-${key}&game=${id}` });
   }
@@ -638,6 +639,7 @@ export async function loadBoxScores(key) {
         date: y ? `${MONTH_NAMES[+m - 1]} ${+d}, ${y}` : x.date,
         opponent: x.opponent,
         href: src.href(x.id),
+        players: x.detail.teams.some((t) => t.skaters?.length || t.goalies?.length),
       };
     }));
 }
@@ -655,7 +657,9 @@ export function boxScoreFor(list, g) {
     hit = g.gameId && list.find((x) => x.kind === 'tournament' && x.id === String(g.gameId));
   } else {
     const kind = type === 'League' ? 'league' : 'exhibition';
-    hit = list.find((x) => x.kind === kind && sameGame(g, x));
+    // In source order, but a box score with player stats wins over one without.
+    const hits = list.filter((x) => x.kind === kind && sameGame(g, x));
+    hit = hits.find((x) => x.players) || hits[0];
   }
   return hit ? hit.href : '';
 }
