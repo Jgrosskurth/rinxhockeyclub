@@ -271,6 +271,28 @@ DESCRIPTION:LIAHL · 10U Silver\nFinal: W 19-1\nSchedule: https://www.rinxh
 URL:https://www.rinxhockeyclub.com/schedule
 END:VEVENT
 BEGIN:VEVENT
+UID:gamesheet-sheet-10u-20261219-new-york-aviators-10u@rinxhockeyclub.com
+DTSTAMP:20261219T165000Z
+DTSTART;TZID=America/New_York:20261219T165000
+DTEND;TZID=America/New_York:20261219T182000
+SUMMARY:Rinx 10U vs New York Aviators (W 19-1)
+LOCATION:The Rinx\, 660 Terry Road\, Hauppauge\, NY 11788
+DESCRIPTION:League\nFinal: W 19-1\nSchedule: https://www.rinxhockeyclub.com
+ /schedule
+URL:https://www.rinxhockeyclub.com/schedule
+END:VEVENT
+BEGIN:VEVENT
+UID:gamesheet-sheet-10u-20261220-new-york-aviators-10u@rinxhockeyclub.com
+DTSTAMP:20261220T110000Z
+DTSTART;TZID=America/New_York:20261220T110000
+DTEND;TZID=America/New_York:20261220T123000
+SUMMARY:Rinx 10U at New York Aviators (W 16-1)
+LOCATION:Aviator Sports and Events Center
+DESCRIPTION:League\nFinal: W 16-1\nSchedule: https://www.rinxhockeyclub.com
+ /schedule
+URL:https://www.rinxhockeyclub.com/schedule
+END:VEVENT
+BEGIN:VEVENT
 UID:gamesheet-2989470@rinxhockeyclub.com
 DTSTAMP:20261220T154500Z
 DTSTART;TZID=America/New_York:20261220T154500

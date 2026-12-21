@@ -321,6 +321,18 @@ DESCRIPTION:Exhibition\nFinal: W 13-0\nSchedule: https://www.rinxhockeyclub
 URL:https://www.rinxhockeyclub.com/schedule-14u
 END:VEVENT
 BEGIN:VEVENT
+UID:gamesheet-sheet-14u-20261212-peconic-wildcats-major-14u@rinxhockeyclub.
+ com
+DTSTAMP:20261212T172800Z
+DTSTART;TZID=America/New_York:20261212T172800
+DTEND;TZID=America/New_York:20261212T185800
+SUMMARY:Rinx 14U at Peconic Wildcats (Major) · Exhibition (W 6-2)
+LOCATION:
+DESCRIPTION:Exhibition\nFinal: W 6-2\nSchedule: https://www.rinxhockeyclub.
+ com/schedule-14u
+URL:https://www.rinxhockeyclub.com/schedule-14u
+END:VEVENT
+BEGIN:VEVENT
 UID:gamesheet-3241466@rinxhockeyclub.com
 DTSTAMP:20261213T000000Z
 DTSTART;VALUE=DATE:20261213
