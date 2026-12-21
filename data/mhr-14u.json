@@ -291,16 +291,38 @@
    "mhrTeam": "3170"
   },
   {
+   "date": "Dec 12, 2026",
+   "time": "5:28 PM",
+   "opponent": "Peconic Wildcats (Major) 14U",
+   "type": "Exhibition",
+   "rink": "",
+   "result": "W",
+   "score": "6-2",
+   "mhrGame": "10263473",
+   "mhrTeam": "30245"
+  },
+  {
    "date": "Dec 13, 2026",
    "time": "10:00 AM",
    "opponent": "Long Island Edge 14U",
-   "type": "Exhibition",
+   "type": "League",
    "rink": "The Rinx at Hauppauge",
    "result": "W",
    "score": "4-3",
    "mhrGame": "10257294",
    "mhrTeam": "27714"
+  },
+  {
+   "date": "Dec 19, 2026",
+   "time": "1:55 PM",
+   "opponent": "New York City Cyclones 14U",
+   "type": "League",
+   "rink": "",
+   "result": "W",
+   "score": "14-0",
+   "mhrGame": "10284300",
+   "mhrTeam": "37526"
   }
  ],
- "updated": "2026-12-14T14:44:29+00:00"
+ "updated": "2026-12-21T21:17:25+00:00"
 }
