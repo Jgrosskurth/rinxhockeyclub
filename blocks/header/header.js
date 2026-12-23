@@ -1,3 +1,5 @@
+import holidaySeason from '../../scripts/holiday.js';
+
 // Roster / Schedule / Stats / Standings, each opening to the two teams.
 const SECTIONS = [
   { label: 'Roster', path: '/roster' },
@@ -18,13 +20,8 @@ const sectionMenu = ({ label, path }) => `
           </div>
         </div>`;
 
-// Holiday look (string of lights along the top, Santa hat on the logo) from
-// Dec 1 through Jan 6. ?holiday=on / ?holiday=off previews it any time.
-function holidaySeason(now = new Date()) {
-  const force = new URLSearchParams(window.location.search).get('holiday');
-  if (force === 'on' || force === 'off') return force === 'on';
-  return now.getMonth() === 11 || (now.getMonth() === 0 && now.getDate() <= 6);
-}
+// Holiday look (scripts/holiday.js): a string of lights along the top and a
+// Santa hat on the logo.
 
 // --i staggers each bulb's animation so the twinkle chases along the string.
 const LIGHTS = `<div class="holiday-lights" aria-hidden="true">${

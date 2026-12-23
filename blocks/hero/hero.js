@@ -1,3 +1,4 @@
+import holidaySeason from '../../scripts/holiday.js';
 import {
   TEAMS, DEFAULT_TEAM, loadTeamGames, loadRecords, calendarUrl, directionsUrl,
   selectTeam, onTeamChange,
@@ -158,6 +159,34 @@ function addVideo(block) {
   });
 }
 
+// Holiday snowfall (scripts/holiday.js) over the rink and video, behind the
+// text and the Next up card. Flake sizes, speeds and drift come from a fixed
+// pseudo-random sequence, so the snow looks natural without Math.random().
+const FLAKES = 72;
+
+function addSnow(block) {
+  if (!holidaySeason() || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const r = (i, k) => ((((Math.sin(i * 12.9898 + k * 78.233) * 43758.5453) % 1) + 1) % 1);
+  const snow = document.createElement('div');
+  snow.className = 'hero-snow';
+  snow.setAttribute('aria-hidden', 'true');
+  snow.innerHTML = Array.from({ length: FLAKES }, (_, i) => {
+    const size = (2.5 + r(i, 1) * 5).toFixed(1);
+    const fall = (9 + r(i, 2) * 11).toFixed(1);
+    const vars = [
+      `--x:${(r(i, 3) * 100).toFixed(1)}%`,
+      `--s:${size}px`,
+      `--fall:${fall}s`,
+      `--delay:${(-r(i, 4) * fall).toFixed(1)}s`,
+      `--drift:${(10 + r(i, 5) * 30).toFixed(0)}px`,
+      `--sway:${(3 + r(i, 6) * 3).toFixed(1)}s`,
+      `--o:${(0.55 + r(i, 7) * 0.45).toFixed(2)}`,
+    ].join(';');
+    return `<i class="${i % 6 === 0 ? 'hero-flake-star' : ''}" style="${vars}"></i>`;
+  }).join('');
+  block.append(snow);
+}
+
 export default function decorate(block) {
   const season = block.querySelector('p')?.textContent.trim() || '2026–2027 Season';
 
@@ -209,7 +238,10 @@ export default function decorate(block) {
   onTeamChange((key) => { if (shown !== key) show(key); });
   show(DEFAULT_TEAM);
 
-  const later = () => setTimeout(() => addVideo(block), 300);
+  const later = () => setTimeout(() => {
+    addVideo(block);
+    addSnow(block);
+  }, 300);
   if (document.readyState === 'complete') later();
   else window.addEventListener('load', later, { once: true });
 }
