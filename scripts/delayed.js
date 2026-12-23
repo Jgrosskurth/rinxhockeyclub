@@ -25,6 +25,17 @@ if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('/sw.js');
 }
 
+// The installed app (home screen) resumes where it was left and doesn't
+// reload by itself, so it could show a days-old page. Reload when it comes
+// back after 30 minutes or more in the background.
+if (window.matchMedia('(display-mode: standalone)').matches || navigator.standalone) {
+  let hiddenAt = 0;
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') hiddenAt = Date.now();
+    else if (hiddenAt && Date.now() - hiddenAt > 30 * 60 * 1000) window.location.reload();
+  });
+}
+
 // Install-to-home-screen prompt (blocks/install-prompt). Off by default; it
 // shows on every page while the DA page /fragments/banner contains an
 // Install Prompt block (its rows: title / message / button label). That page
