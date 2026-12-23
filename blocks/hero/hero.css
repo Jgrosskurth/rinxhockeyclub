@@ -623,3 +623,72 @@
     font-size: clamp(2.6rem, 5vw, 3.6rem);
   }
 }
+
+
+/* Holiday snowfall (hero.js addSnow, Dec 1 - Jan 6). Each flake is a
+   full-height column that slides down by its own height, so the fall runs
+   on transforms only; the flake itself sways side to side. */
+.hero .hero-snow {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.hero .hero-snow i {
+  position: absolute;
+  top: 0;
+  left: var(--x);
+  width: 24px;
+  height: 100%;
+  animation: hero-snow-fall var(--fall) linear infinite var(--delay);
+  will-change: transform;
+}
+
+.hero .hero-snow i::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: var(--s);
+  height: var(--s);
+  border-radius: 50%;
+  background: #fff;
+  opacity: var(--o);
+  box-shadow: 0 0 6px rgb(255 255 255 / 60%);
+  animation: hero-snow-sway var(--sway) ease-in-out infinite alternate var(--delay);
+}
+
+.hero .hero-snow i.hero-flake-star::after {
+  content: "\2744";
+  width: auto;
+  height: auto;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  color: #fff;
+  opacity: 0.9;
+  font-size: calc(var(--s) * 3.2);
+  line-height: 1;
+  text-shadow: 0 0 6px rgb(255 255 255 / 50%);
+}
+
+@keyframes hero-snow-fall {
+  from { transform: translateY(-100%); }
+  to { transform: translateY(8%); }
+}
+
+@keyframes hero-snow-sway {
+  from { transform: translateX(0) rotate(0deg); }
+  to { transform: translateX(var(--drift)) rotate(90deg); }
+}
+
+/* fewer flakes on phones, where the hero is narrow */
+@media (max-width: 600px) {
+  .hero .hero-snow i:nth-child(n + 41) { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero .hero-snow { display: none; }
+}
