@@ -11,7 +11,6 @@ import {
   loadCSS,
   createOptimizedPicture,
 } from './aem.js';
-import holidaySeason from './holiday.js';
 
 // Site-wide extras, authored in DA at /fragments/banner and fetched once per
 // page view:
@@ -204,18 +203,6 @@ function splitHeroSection(main) {
   first.after(rest);
 }
 
-// Holiday season (scripts/holiday.js): the homepage gets a greeting banner
-// right under the hero.
-function addHolidayBanner(main) {
-  const hero = main.querySelector(':scope > div > .hero');
-  if (!hero || !holidaySeason()) return;
-  const banner = document.createElement('div');
-  banner.className = 'holiday-banner';
-  const followup = main.querySelector(':scope > .hero-followup');
-  if (followup) followup.prepend(banner);
-  else hero.after(banner);
-}
-
 // Shared modules each block imports. Blocks in a section load one after
 // another, and a block's imports are only discovered once its script runs,
 // so the first section would otherwise wait on a chain of round trips.
@@ -264,7 +251,6 @@ function preloadSection(section) {
 // eslint-disable-next-line import/prefer-default-export
 export function decorateMain(main) {
   splitHeroSection(main);
-  addHolidayBanner(main);
   buildJumpNav(main);
   fixBlockNames(main);
   decorateIcons(main);
