@@ -290,3 +290,131 @@
   .header-title { font-size: 1.2rem; }
   .header-subtitle { font-size: 0.7rem; }
 }
+
+
+/* Holiday look (header.js, Dec 1 - Jan 6): lights strung along the top edge
+   and a Santa hat on the logo. Both sit on top of the header without taking
+   up space, so the header keeps its height. */
+.header-mark {
+  position: relative;
+  display: flex;
+  flex-shrink: 0;
+}
+
+.header .holiday-hat {
+  position: absolute;
+  top: -12px;
+  left: -13px;
+  width: 40px;
+  height: 30px;
+  transform: rotate(-18deg);
+  filter: drop-shadow(0 2px 3px rgb(0 0 0 / 45%));
+  pointer-events: none;
+}
+
+.header .holiday-lights {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 22px;
+  display: flex;
+  padding: 0 6px;
+  pointer-events: none;
+  z-index: 2;
+  overflow: hidden;
+}
+
+.header .holiday-lights i {
+  --bulb: #ff3b3b;
+
+  position: relative;
+  flex: 1;
+  height: 100%;
+}
+
+/* the wire: one sagging span per bulb */
+.header .holiday-lights i::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -5px;
+  height: 10px;
+  border-bottom: 2px solid #3d7a52;
+  border-radius: 0 0 50% 50% / 0 0 100% 100%;
+}
+
+/* the bulb, hanging from the low point of the wire */
+.header .holiday-lights i::after {
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: 50%;
+  width: 7px;
+  height: 11px;
+  margin-left: -3.5px;
+  border-radius: 45% 45% 50% 50% / 35% 35% 65% 65%;
+  background: linear-gradient(#2a2f36 0 3px, var(--bulb) 3px);
+  box-shadow: 0 3px 8px 1px var(--bulb);
+  transform-origin: 50% 0;
+
+  /* a bright pulse runs down the string, with a slow sway of the bulbs */
+  animation:
+    holiday-chase 3s ease-in-out infinite calc(var(--i, 0) * -0.125s),
+    holiday-sway 4s ease-in-out infinite calc(var(--i, 0) * -0.37s);
+}
+
+.header .holiday-lights i:nth-child(5n + 2) { --bulb: #2ee05a; }
+.header .holiday-lights i:nth-child(5n + 3) { --bulb: #ffd23f; }
+.header .holiday-lights i:nth-child(5n + 4) { --bulb: #45b0ff; }
+.header .holiday-lights i:nth-child(5n + 5) { --bulb: #ff8c1a; }
+
+@keyframes holiday-chase {
+  0%, 100% {
+    opacity: 0.45;
+    box-shadow: 0 2px 3px 0 var(--bulb);
+  }
+
+  50% {
+    opacity: 1;
+    box-shadow: 0 3px 12px 3px var(--bulb);
+  }
+}
+
+@keyframes holiday-sway {
+  0%, 100% { transform: rotate(-7deg); }
+  50% { transform: rotate(7deg); }
+}
+
+.header-logo:hover .holiday-hat {
+  animation: holiday-hat-wiggle 0.6s ease-in-out;
+}
+
+@keyframes holiday-hat-wiggle {
+  0%, 100% { transform: rotate(-18deg); }
+  30% { transform: rotate(-26deg); }
+  65% { transform: rotate(-12deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .header .holiday-lights i::after,
+  .header-logo:hover .holiday-hat { animation: none; }
+}
+
+@media (max-width: 1199px) {
+  .header .holiday-lights i:nth-child(n + 33) { display: none; }
+}
+
+@media (max-width: 899px) {
+  .header .holiday-lights i:nth-child(n + 25) { display: none; }
+}
+
+@media (max-width: 600px) {
+  .header .holiday-lights i:nth-child(n + 17) { display: none; }
+
+  .header .holiday-hat {
+    top: -8px;
+    left: -11px;
+    width: 36px;
+    height: 27px;
+  }
+}
